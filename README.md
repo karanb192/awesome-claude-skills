@@ -329,6 +329,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [identify-song](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/identify-song) | Identify a track from a link or audio file through Song Finder. |
 | [keyword-icons](https://github.com/ruthless-coder-ai/keyword-icons) | Create several simple SVG icon concepts and inspect transparent PNG renders at small sizes. |
 | [kugu-screenshots](https://github.com/kugu-ai/kugu-cli/tree/main/skills/kugu-screenshots) | Generate 1320x2868 iPhone App Store screenshots from an App Store URL or three captures through Kugu's paid service ($0.97 per image). |
+| [launch-film](https://github.com/EminBudak/launch-film/tree/main/skills/launch-film) | Turn a website or App Store link into a 20 to 40 second launch film, rendered on your machine. |
 | [ltx2-video](https://github.com/patraxo/ltx2-vidgen-skill/tree/main/skills/ltx2-video) | Generate clips from text, images, or video through an LTX-2.3 backend deployed to the user Modal account. |
 | [make-faceless-video](https://github.com/airdropfi/autoshort-skills/tree/main/skills/make-faceless-video) | Draft, price-check and render faceless short videos through the AutoShort or StoryShort MCP server; needs an account with credits. |
 | [memecub](https://github.com/liyupi/memecub/tree/master/skills/memecub) | Find reaction memes, GIFs and Chinese 表情包 by feeling through the hosted memecub API and insert them into articles; past 20 searches a day needs a key. |
