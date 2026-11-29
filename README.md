@@ -586,6 +586,9 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [Agent Skills Hub](https://agentskillshub.top): Open directory of 288K+ agent
+  skills and MCP servers with 44-rule static security grades, remote MCP, and
+  [public source](https://github.com/zhuyansen/agent-skills-hub).
 
 <a id="contributors"></a>
 
