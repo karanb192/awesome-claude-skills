@@ -40,6 +40,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
+| [tosea-pptx-convert](https://github.com/ToseaAI/editable-pptx-skill/tree/main/skills/pptx-convert) | Rebuild PDFs and slide images as editable PowerPoint text boxes and shapes through the Reslide API using an API key and credits. |
 | [equalang](https://github.com/equalang/equalang-skill) | Translate files or transcribe recordings through Equalang using an API key and credits. |
 | [humanpen](https://github.com/humanpen/humanpen-skill) | Rewrite, translate, shorten, and restyle citations in files through paid HumanPen APIs. |
 | [mubu-integration](https://github.com/liuboacean/mubu-integration) | Import, export, and organize Mubu outlines and Markdown through an unofficial API. |
