@@ -186,6 +186,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [tree-ring-memory](https://github.com/TerminallyLazy/tree-ring-memory-skill) | Recall, capture, audit, and forget durable project memory through Tree Ring Memory. |
 | [unflat](https://github.com/merturl4576/unflat) | Add visual depth to web marketing pages through a bounded CSS treatment. |
 | [web-artifacts-builder][artifacts] | Build web artifacts with React, Tailwind CSS, and shadcn/ui. |
+| [whatishipped](https://github.com/selan-ai/whatishipped/tree/main/skills/whatishipped) | Recreate an iOS or Android app's UI from its code: every screen, state, component and journey, checked against the app's own screenshots. |
 
 <a id="-security--performance"></a>
 
