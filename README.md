@@ -587,6 +587,9 @@ Some entries now live inside other skills or use a different name.
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
 
+- [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) - Free, client-side converter between `SKILL.md`, Cursor `.mdc`, Windsurf rules, `AGENTS.md`, GitHub Copilot instructions, and Cline with automatic YAML frontmatter completion.
+- [SkillSignal Security & Permission Linter](https://skill-signal.org/tools/scanner) - Browser-only static risk scanner for `SKILL.md` and agent rules (flags destructive shell commands, credential reads, outbound requests, and prompt injection).
+
 <a id="contributors"></a>
 
 ## Contributing
