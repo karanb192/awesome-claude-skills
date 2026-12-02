@@ -586,6 +586,8 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [Why Claude Code Felt Dumber Than Codex](https://mm7382.github.io/pec-ai-agent-training/journal-why-claude-code-felt-dumber.html): explains why skills were
+  not triggering and how a UserPromptSubmit hook enforces skill routing.
 
 <a id="contributors"></a>
 
