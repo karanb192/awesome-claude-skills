@@ -586,6 +586,9 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [skills-hub.ai](https://skills-hub.ai): Free directory of agent skills for
+  Claude Code, Codex, Cursor, and others, with install commands and an MCP
+  server.
 
 <a id="contributors"></a>
 
