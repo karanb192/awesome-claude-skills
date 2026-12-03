@@ -586,6 +586,9 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [Claude Code skills from MCP servers](https://terminalblog.com/blog/claude-code-skills-from-mcp-servers-setup-approvals/):
+  Explains the beta that lets MCP servers supply skills: finding them,
+  approval and deny rules, which frontmatter is ignored, and troubleshooting.
 
 <a id="contributors"></a>
 
