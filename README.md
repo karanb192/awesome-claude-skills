@@ -585,6 +585,7 @@ Some entries now live inside other skills or use a different name.
 - [PolySkill](https://polyskill.ai): Skill registry and CLI with [public
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
+- [SpecStream](https://specstream.ai): Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
   for Claude skills and plugins.
 
 <a id="contributors"></a>
