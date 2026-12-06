@@ -586,6 +586,9 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [skills.pub](https://skills.pub): Search about 8,400 public skills, with
+  pattern checks on SKILL.md and an estimated context cost per skill. Also an
+  [MCP server](https://skills.pub/en/mcp) for looking skills up from the agent.
 
 <a id="contributors"></a>
 
