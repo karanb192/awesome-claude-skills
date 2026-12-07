@@ -39,6 +39,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
+| [structmint-automation](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/skills/structmint-automation) | Scanned PDF/receipt RapidOCR, deterministic PDF table diffs, Whisper transcription, bulk R2/S3 WebP downloads, Google Sheets sync, dataset dedupe & PageSpeed CWV audits via Streamable HTTP or zero-dep npx MCP. |
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
 | [equalang](https://github.com/equalang/equalang-skill) | Translate files or transcribe recordings through Equalang using an API key and credits. |
 | [humanpen](https://github.com/humanpen/humanpen-skill) | Rewrite, translate, shorten, and restyle citations in files through paid HumanPen APIs. |
