@@ -264,6 +264,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Fetch transcripts, video search results, and playlists through the YouTube Transcript API. |
 
 <a id="-data--analysis"></a>
+| [popost](https://github.com/PopostAI/popost/tree/main/skills/popost) | Remake viral social videos and image carousels from social links with editable projects and MP4/CapCut export. |
 
 ### Data & Analysis
 
