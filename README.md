@@ -143,6 +143,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [workflow-design](https://github.com/ghorbanies/workflow-design) | Model workflow states, test guards, analyze transition logs, and plan safe flow changes. |
 | [working-memory](https://github.com/ikotelkin/claude-skills/tree/main/skills/working-memory) | Preserve a bounded work checkpoint across context compaction. |
 | [writing-plans][writing-plans] | Break a specification into implementation steps. |
+| [yolo-merge](https://github.com/huytieu/decision-model-leaderboard/tree/main/plugins/yolo-merge/skills/yolo-merge) | Read a pull request diff and get YOLO or NO YOLO, with risk by area and likely bug types at file and line. |
 
 <a id="️-development--architecture"></a>
 
