@@ -73,6 +73,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [test-checklist](https://github.com/Ifeanyiejindu/qarunbook/tree/main/plugins/qarunbook/skills/test-checklist) | Derive a QA plan from app code with steps and expected results for each platform. |
 | [test-driven-development][tdd] | Write a failing test, implement the change, then refactor. |
 | [test-master](https://github.com/jeffallan/claude-skills/tree/main/skills/test-master) | Plan and implement unit, integration, performance, and security tests with coverage and defect analysis. |
+| [warden](https://github.com/sarangmaney/warden/tree/main/skills/warden) | Census every file and function of an AI-built codebase to find idle, copied and broken code and promised features never built. |
 | [webapp-testing][webapp-testing] | Exercise a local web app with Playwright and inspect its behavior. |
 | [what-could-break](https://github.com/stas4000/what-could-break/tree/main/what-could-break) | Trace a change through consumers, stored data and duplicated rules, then design a concrete check for the critical assumption. |
 | [wreck-it](https://github.com/miyannishar/wreck-it/tree/main/skills/wreck-it) | Test a local web app like real users and chaos monkeys, then report reproduced bugs with screenshots, source locations and regression tests. |
