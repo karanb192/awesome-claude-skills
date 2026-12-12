@@ -384,6 +384,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [writing-skills][writing-skills] | Write and test skill instructions before distributing them. |
 
 [Back to categories ↑](#browse-skills)
+- [mcpmails-physical](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Send real physical USPS mail (photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM drops) via Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe or HTTP x402 Base USDC settlement.
+
 
 ## Skill Collections
 
