@@ -520,6 +520,7 @@ Browse these repositories when you want a related set of skills.
 
 | Collection | Focus |
 | --- | --- |
+| [academic-translation-toolkit](https://github.com/Koloyaaa/academic-translation-toolkit) | Translate foreign academic handouts into Chinese HTML, DOCX or PPTX in four editions, keeping formulas; term lookups send single terms to Wikidata. |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
 | [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills) | App Store and Google Play keyword research, ranks, competitor keywords, reviews and listing audits; data skills need a paid ASOScan API plan. |
