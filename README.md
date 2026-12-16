@@ -464,6 +464,7 @@ Browse these repositories when you want a related set of skills.
 | [Learn Magic skills](https://github.com/learnmagic-ai/skills) | Eight beginner skills: plan checks (premortem, stress-test, canopy), project briefs, output checks, feedback lists, fact checks and page SEO. |
 | [Marketing Prompt Hub Skills](https://github.com/zaraonrecord/claude-marketing-skills) | Brand voice, SERP briefs, competitor teardowns, performance readouts, and slop and claims checks for marketers. |
 | [Paid Media Skills](https://github.com/SHAHINOOOO/claude-paid-media-skills) | Ad account audits, wasted spend, budget pacing, tracking QA, creative fatigue, cross-platform transfers, and weekly reports. |
+| [PersonaXpand Social Media Skills](https://github.com/hayat-nextoriainfotech/social-media-skills) | Draft comment and DM replies in your voice, triage an inbox, and plan posts from pasted text; the PersonaXpand connector is optional. |
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Presales deal work: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. |
 | [Superpowers](https://github.com/obra/superpowers) | Planning, testing, debugging, and development workflows. |
 | [adologyai/content-intelligence-plugin](https://github.com/adologyai/content-intelligence-plugin) | Competitive ad research, brand tracking, and audience analysis through Adology hosted MCP tools. |
