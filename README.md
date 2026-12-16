@@ -360,6 +360,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [converly](https://github.com/converlyio/converly-agent) | Configure Converly conversion flows and inspect test events and delivered conversions. |
 | [databuddy-mcp](https://github.com/databuddy-analytics/skills/tree/main/skills/databuddy-mcp) | Query and manage Databuddy analytics, funnels, goals, flags, errors, Web Vitals and replays through its MCP server; needs a Databuddy account. |
 | [datawebot](https://github.com/datawebot/datawebot-mcp/tree/main/skills/datawebot) | Find products across online shops and every seller's price with direct links through the hosted datawebot MCP server. |
+| [difftorule](https://github.com/codercor/difftorule/tree/main/skills/difftorule) | Learn recurring edit rules from before-and-after CSV or Excel files, ask about ambiguous cases, apply them to the next file, and export SQL. |
 | [find-outliers](https://github.com/postoncehq/sortviral-skills/tree/main/skills/find-outliers) | Score a TikTok, Instagram, YouTube or Facebook creator's posts against their usual views to find viral outliers; needs the SortViral Chrome extension. |
 | [fitatu-diary](https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary) | Log meals and check calories and macros left, weight, and water in Fitatu, a Polish calorie counter, through an unofficial MCP server. |
 | [formo-analytics](https://github.com/getformo/cli/tree/main/skills/formo-analytics) | Query Formo product and onchain analytics through MCP, CLI, or REST. |
