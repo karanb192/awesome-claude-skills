@@ -312,6 +312,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
+| [wavegrain](https://github.com/wavegrain/wavegrain-mcp/tree/main/skills/wavegrain) | Make, schedule and post TikTok slideshows and Instagram carousels for a brand through the Wavegrain MCP server; needs a paid Wavegrain plan. |
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Fetch transcripts, video search results, and playlists through the YouTube Transcript API. |
 | [youtube-transcripts](https://github.com/haljishi/vidwords-mcp/tree/main/skills/youtube-transcripts) | Search and cite YouTube transcripts for one video or a whole channel via the VidWords MCP server; needs a VidWords account, paid plan for channels. |
 
