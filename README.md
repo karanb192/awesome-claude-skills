@@ -387,6 +387,7 @@ Browse these repositories when you want a related set of skills.
 
 | Collection | Focus |
 | --- | --- |
+| [AdKit Ads Skills](https://github.com/adkit/ads-skills) | Create, edit, and report on Meta, Google, TikTok, LinkedIn, Microsoft, Reddit, X, and Pinterest ad campaigns via AdKit; requires an AdKit account. |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Superpowers](https://github.com/obra/superpowers) | Planning, testing, debugging, and development workflows. |
 | [adologyai/content-intelligence-plugin](https://github.com/adologyai/content-intelligence-plugin) | Competitive ad research, brand tracking, and audience analysis through Adology hosted MCP tools. |
