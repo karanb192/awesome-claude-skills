@@ -431,6 +431,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [no-slop](https://github.com/Byk3y/no-slop) | Review prose for vague attribution, promotional phrasing, repetitive structures, and other writing patterns. |
 | [paperflow](https://github.com/jdfiss/zotero-obsidian-paperflow/tree/main/skills/paperflow) | Turn papers in a Zotero "To read" collection into Obsidian notes with your highlights, and add daily arXiv picks to Zotero. |
 | [plain-spoken-american](https://github.com/williamcolegithub/plain-spoken-american) | Write in plain spoken American English: short sentences, common words, no British words or buzzwords. |
+| [postemi-writing](https://github.com/norbertlevente/postemi-agent/tree/main/skills/postemi-writing) | Write social posts with ideas, hooks and each network's rules, check them, then schedule them with Postemi, which needs an account. AGPL-3.0. |
 | [proposal-writer](https://github.com/aemt200-ux/proposal-writer) | Turn a client brief, call notes, or an email thread into a one-page proposal with scope, price options, timeline, and exclusions. |
 | [prospeak](https://github.com/giorgiozamboni/prospeak) | Rewrite existing text for professional audiences with English and Italian register controls. |
 | [proxmox-writing-style](https://github.com/msoltanov/Proxmox-Technical-Writing-Style-Skill/tree/master/skills/proxmox-writing-style) | Write, edit, and review Proxmox documentation with the Proxmox Technical Writing Style Guide rules. Unofficial. |
