@@ -421,6 +421,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [long-form-distribution](https://github.com/mrowean/long-form-distribution/tree/main/skills/distribute) | Cut LinkedIn, X, and Substack Notes posts from a published essay's own sentences and check each against the source. |
 | [niubiskill](https://github.com/nathanskill/niubiskill/tree/main/skills/niubiskill) | Review business ideas and choose a next monetization test with explicit evidence and assumptions. |
 | [no-slop](https://github.com/Byk3y/no-slop) | Review prose for vague attribution, promotional phrasing, repetitive structures, and other writing patterns. |
+| [paperflow](https://github.com/jdfiss/zotero-obsidian-paperflow/tree/main/skills/paperflow) | Turn papers in a Zotero "To read" collection into Obsidian notes with your highlights, and add daily arXiv picks to Zotero. |
 | [plain-spoken-american](https://github.com/williamcolegithub/plain-spoken-american) | Write in plain spoken American English: short sentences, common words, no British words or buzzwords. |
 | [proposal-writer](https://github.com/aemt200-ux/proposal-writer) | Turn a client brief, call notes, or an email thread into a one-page proposal with scope, price options, timeline, and exclusions. |
 | [prospeak](https://github.com/giorgiozamboni/prospeak) | Rewrite existing text for professional audiences with English and Italian register controls. |
