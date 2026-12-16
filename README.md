@@ -427,6 +427,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [claim-source-checker](https://github.com/sensai-academy/sensai-free-skills/tree/main/.claude/skills/claim-source-checker) | Check draft claims against supplied excerpts and report each claim's verdict, supporting quote and evidence gaps. |
 | [court](https://github.com/alexyc9381/court-skill/tree/main/skills/court) | Put an idea on trial: prosecutor and defense Claudes argue it, 12 juror Claudes vote alone, and a judge lists what would flip the verdict. |
 | [diasporic-intelligence](https://github.com/MinistaJazz/diasporic-intelligence/tree/main/skills/diasporic-intelligence) | Apply an attribution and consent framework to writing about cultural and lineage knowledge. |
+| [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) | Build email flows and segments, write copy, fix deliverability and run an ESP via MCP; seed tests go to you, audience sends wait for "send it". |
 | [fact-check-x-complete](https://github.com/ASI2030/Fact-Check-X/tree/main/skills/fact-check-x-complete) | Capture AI answers and citations, compare atomic claims, and preserve evidence during verification. |
 | [feynman-pdf](https://github.com/TadTheFisherman/feynman-it) | Create illustrated PDF explainers with plain-language analogies and rendered-page checks. |
 | [goethecoach](https://github.com/janosszaboaipm-design/goethecoach-claude-skill/tree/main/goethecoach) | Practise Goethe exam writing, reading, and speaking with rubric-based feedback. |
