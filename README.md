@@ -212,6 +212,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mcp-builder][mcp-builder] | Build Model Context Protocol servers that connect tools and APIs to Claude. |
 | [microinteraction-polish](https://github.com/henriquegpb/microkit/tree/main/plugins/microkit/skills/microinteraction-polish) | Audit React UIs for missing interaction feedback and fix each gap with MicroKit's accessible shadcn components. |
 | [modelport-skill](https://github.com/forkadarshp/modelport) | Migrate LLM code to a newer model, apply its breaking-change fixes, and verify with tests and a smoke check. |
+| [moordeck](https://github.com/moordeck/skills/tree/main/moordeck) | Run isolated Chromium workspaces with Zero-CDP Native IPC, 12-tool Local MCP, mdk CLI, and HTTP 423 human takeover; free local tier. |
 | [multi-layer-seo-governance](https://github.com/rider159159/multi-layer-seo-governance) | Govern technical SEO across edge, API, SSR, and data layers with a zero-dependency HTTP/SSR checker. |
 | [multi-stack-mcp](https://github.com/VovikP/multi-stack-mcp) | Generate hero, pricing, features, and CTA sections for Next.js, Flutter, WordPress, or Vue from shared tokens. |
 | [nopekit](https://github.com/neuman/nopekit/tree/main/skills/nopekit) | Turn physical design claims into checks that must prove they can fail, for CAD, 3D printing, structures, and thermal. |
