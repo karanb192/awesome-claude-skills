@@ -140,6 +140,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mindpalace](https://github.com/aashutosh396/mindpalace-skill) | Organize a local knowledge vault around resources, project pointers, logs, and runbooks. |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Inspect recorded agent runs and replay or fork them through Orca MCP. |
 | [orchestrating-subagents](https://github.com/PapiScholz/symphony/tree/main/skills/orchestrating-subagents) | Choose model tiers for delegated work and review dispatch cost and duration. |
+| [parallel-worktree-pr-merge-end-to-end](https://github.com/mestrecs/skills/tree/main/skills/parallel-worktree-pr-merge-end-to-end) | Run several agent chats on one repo: a worktree per chat, shared test queue, PR, cross-model review and one-at-a-time merge. |
 | [perisclaw-whatsapp](https://github.com/periskope-org/perisclaw-plugin/tree/main/skills/perisclaw-whatsapp) | Catch up on your own WhatsApp, search chats and send approved replies through the Perisclaw MCP server; needs a Perisclaw account. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files) | Persist plans, findings, and progress across long tasks and context resets. |
 | [plan-to-agent-handoff](https://github.com/unio207/plan-to-agent-handoff/tree/main/skills/plan-to-agent-handoff) | Turn a planning chat into one paste-ready kickoff prompt for a fresh coding-agent session, with a requirements audit and a stop checkpoint. |
@@ -393,6 +394,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [restosignals](https://github.com/paperandbeyond23-gif/restosignals-mcp/tree/main/skills/restosignals) | List US restaurants and bars likely to open soon, scored from liquor, permit and business filings via RestoSignals; API key, owner contacts paid. |
 | [shopify-review-triage](https://github.com/alfredtech2026/shopify-app-review-brief/tree/main/docs/skills/shopify-review-triage) | Turn supplied Shopify reviews into source-linked incident, friction, pricing, and feature triage. |
 | [site-traffic-teardown](https://github.com/zhuyansen/site-traffic-teardown/tree/main/skills/site-traffic-teardown) | Find a site's competitors and compare traffic, channel mix, keywords, backlinks, and DR, then name three growth opportunities; paid AIsa data. |
+| [size-tracker](https://github.com/Rileyyy-313/claude-size-tracker/tree/main/size-tracker) | Record clothing and shoe sizes by brand and answer which size to order from your own fit history. |
 | [sql-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/sql-pro) | Write and optimize SQL queries, inspect execution plans, and compare database dialects. |
 | [weread-trial-card-list](https://github.com/C-s-salute/weread-trial-card-list) | Scrape WeRead category and rank pages into a deduplicated list of trial-card readable books, exported as HTML and Excel. |
 | [youtube-full](https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full) | Fetch YouTube transcripts, search results, channel data, and playlists through TranscriptAPI; requires an API key. |
@@ -539,6 +541,7 @@ Browse these repositories when you want a related set of skills.
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
 | [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills) | App Store and Google Play keyword research, ranks, competitor keywords, reviews and listing audits; data skills need a paid ASOScan API plan. |
+| [Attritect AI kit](https://github.com/khaledkamara/attritect-ai-kit) | Build .NET 10 CRUD apps on Attritect: pages, lookups, rules, security, multi-tenancy, and Arabic/English translations. |
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
 | [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) | 50 MIT-licensed business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates. |
 | [Car Rental Business Skills](https://github.com/sergebulaev/car-rental-skills) | Price exotic and Turo cars and scan competitors with the free CarRentalList MCP server; draft agreements, inspections, listings, review replies. |
