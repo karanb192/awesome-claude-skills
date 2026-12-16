@@ -466,6 +466,7 @@ Browse these repositories when you want a related set of skills.
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
 | [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) | 50 MIT-licensed business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates. |
 | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) | Local video editing: cut, caption, grade, mix and deliver reels, vlogs and podcasts with FFmpeg and Whisper. |
+| [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
