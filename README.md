@@ -524,6 +524,7 @@ Browse these repositories when you want a related set of skills.
 | [Learn Magic skills](https://github.com/learnmagic-ai/skills) | Eight beginner skills: plan checks (premortem, stress-test, canopy), project briefs, output checks, feedback lists, fact checks and page SEO. |
 | [lookbk-skills](https://github.com/lookbkdev/lookbk-skills) | Title videos, an 8-bit promo, a slide deck, OG images, a diagram, and landing pages, rendered locally. |
 | [Marketing Prompt Hub Skills](https://github.com/zaraonrecord/claude-marketing-skills) | Brand voice, SERP briefs, competitor teardowns, performance readouts, and slop and claims checks for marketers. |
+| [Materials Simulation Skills](https://github.com/HeshamFS/materials-simulation-skills) | 24 skills for computational materials science, numerical stability, solvers, meshing, V&V, and HPC workflows. |
 | [OutcomeKit free skills](https://github.com/webshark/outcomekit-free-agent-skills) | Meeting prep briefs, weekly founder updates, and weekly metrics summaries for founders and small teams. |
 | [Paid Media Skills](https://github.com/SHAHINOOOO/claude-paid-media-skills) | Ad account audits, wasted spend, budget pacing, tracking QA, creative fatigue, cross-platform transfers, and weekly reports. |
 | [PersonaXpand Social Media Skills](https://github.com/hayat-nextoriainfotech/social-media-skills) | Draft comment and DM replies in your voice, triage an inbox, and plan posts from pasted text; the PersonaXpand connector is optional. |
