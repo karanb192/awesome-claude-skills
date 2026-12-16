@@ -263,6 +263,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [collage-design](https://github.com/polgarp/collage-design) | Compose collage artwork from licensed or supplied imagery and keep an attribution ledger. |
 | [comment-to-dm-cta](https://github.com/commentkeyword/agent-toolkit/tree/main/skills/comment-to-dm-cta) | Plan the "comment KEYWORD" CTA of an Instagram Reel and create its auto-DM in CommentKeyword, which requires an account and API token. |
 | [easybrandkit](https://github.com/EminBudak/easybrandkit/tree/main/skills/easybrandkit) | Save a website's real logo files, colors and fonts as a brand kit before making a page, video or deck. |
+| [edit-video-with-valmera](https://github.com/ABO3SKRALMASAOODI/valmera-mcp/tree/main/skills/edit-video-with-valmera) | Cut and caption uploaded footage, review a preview, and export the approved MP4 through Valmera MCP. Editing requires a paid plan. |
 | [harmonic-mixing](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing) | Look up tempo and musical key to plan playlists and DJ transitions. |
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
 | [how-to](https://github.com/mykhailus/how-to-skill/tree/main/skills/how-to) | Build a one-page interactive instruction: steps plus an ink drawing the reader operates by hand. |
