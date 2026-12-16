@@ -417,6 +417,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [sales-framework](https://github.com/KudoMetrics-Techologies-Private-Limited/sales-framework/tree/main/skills/sales-framework) | Review sales copy, pitches, and objections against a published persuasion framework. |
 | [Say it plainly](https://github.com/adjustleads/provenskills-free-packs/tree/main/plain-writing/say-it-plainly) | Rewrite prose for a reader without changing its claims. Noncommercial license. |
 | [seo-translator](https://github.com/Skillproofdev/seo-translator) | Localize content with market-specific registers while preserving keywords, links, and structure. |
+| [shiji-tongjian-decisions](https://github.com/zhuyep/shiji-tongjian-decisions/tree/main/skills/shiji-tongjian-decisions) | Weigh a career or life choice against cited Shiji and Zizhi Tongjian cases, with quotes checked against the source text; written in Chinese. |
 | [signs-of-ai](https://github.com/peopleworks/SignsofAI) | Edit English and Spanish writing patterns and interpret optional analysis-tool results with limits. |
 | [small-business-seo-aeo](https://github.com/NomzS/small-business-seo-aeo/tree/main/skills/small-business-seo-aeo) | Diagnose why a small business site is missing from Google or AI search and get a prioritized, source-backed fix list. |
 | [structured-gist](https://github.com/domattioli/structured-gist/tree/main/skills/structured-gist) | Format explanations and process recaps as nested outlines for skimming. |
