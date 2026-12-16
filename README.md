@@ -78,6 +78,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
 | [sim (interview-sim)](https://github.com/chrisjacksonn/interview-sim/tree/main/skills/sim) | Practice timed coding interviews with script-managed clocks and hidden-test grading. |
+| [takhrij](https://github.com/codercor/takhrij) | Check Quran verses, hadith quotes and citation numbers offline against bundled texts via Rust CLI or MCP; bundled translations are non-commercial. |
 | [test-case-generator](https://github.com/WST2002/claude-code-skills/tree/main/skills/test-case-generator) | Turn a requirement or user story into prioritized positive, negative, boundary and permission test cases with a coverage table. |
 | [test-checklist](https://github.com/Ifeanyiejindu/qarunbook/tree/main/plugins/qarunbook/skills/test-checklist) | Derive a QA plan from app code with steps and expected results for each platform. |
 | [test-driven-development][tdd] | Write a failing test, implement the change, then refactor. |
@@ -229,6 +230,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [trayui](https://github.com/VladislavKorzh/trayui/tree/main/system/dist/skills/trayui) | Build and fix pages and app screens with Tray UI's HTML and CSS components and blocks, then run its bundled markup checker. |
 | [tree-ring-memory](https://github.com/TerminallyLazy/tree-ring-memory-skill) | Recall, capture, audit, and forget durable project memory through Tree Ring Memory. |
 | [unflat](https://github.com/merturl4576/unflat) | Add visual depth to web marketing pages through a bounded CSS treatment. |
+| [vibe-gaming](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook/tree/main/plugin/skills/vibe-gaming) | Make a small 3D browser game with three.js and Vite step by step; 3D models come from Tripo, which needs an account and paid credits. |
 | [web-artifacts-builder][artifacts] | Build web artifacts with React, Tailwind CSS, and shadcn/ui. |
 
 <a id="-security--performance"></a>
@@ -508,6 +510,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [emulo](https://github.com/ohad6k/emulo/tree/main/.agents/skills/emulo) | Mine local agent-session history into a personal working profile after approving the scope and cost. |
 | [feedback](https://github.com/luchasarie/feedback-loop/tree/main/skills/feedback) | Turn frustration with an agent into an evidence-backed improvement plan that changes nothing until you approve it. |
 | [harness-retro](https://github.com/timini/harness-retro/tree/main/plugin/skills/harness-retro) | Mine past Claude Code transcripts for corrections and error loops, then propose CLAUDE.md, memory or hook fixes you approve. |
+| [harness-stocktake](https://github.com/shimo4228/harness-stocktake) | Audit your Claude Code harness (skills, rules, agents, hooks, CLAUDE.md, ADRs) for stale or contradictory content and change only what you approve. |
 | [prime-worker](https://github.com/alperiox/prime-worker) | Delegate multi-turn tasks to persistent local prime-agent worker sessions. |
 | [prompt-sensei](https://github.com/Bloomurian/prompt-sensei/tree/main/prompt-sensei) | Review a prompt before it runs, pause costly requests and offer a cheaper rewrite plus one habit to practice. |
 | [reap (skillreaper)](https://github.com/thousandflowers/skillreaper/tree/main/plugins/skillreaper/skills/reap) | Measure unused loaded context from local agent transcripts and review reversible cleanup. |
