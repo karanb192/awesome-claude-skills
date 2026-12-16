@@ -181,6 +181,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [AuraKit](https://github.com/smorky850612/Aurakit/tree/main/skills/aura) | Coordinate build, fix, review, and deployment modes with state snapshots and optional local hooks. |
 | [auteur](https://github.com/agiwhitelist/auteur) | Build websites from a written art direction and check design consistency and rendered output. |
 | [awt-accessible-wordpress-site-builder](https://github.com/useawt/awt-skills/tree/main/skills/awt-accessible-wordpress-site-builder) | Build accessible WordPress pages with the free AWT theme and blocks over SSH and WP-CLI, checking each draft and publishing only on the owner's yes. |
+| [aymu-motion-website](https://github.com/aymu-dev/motion-website-skill/tree/main/plugins/motion-website/skills/aymu-motion-website) | Build Next.js, React or Astro landing pages around a WebGL scroll hero and screenshot the scroll; bundled heroes are proprietary, no redistribution. |
 | [backoffice](https://github.com/tabishhassan5121472/backoffice-skill/tree/main/skills/backoffice) | Build a running multi-tenant admin system with roles, workflows, rules and demo data from one sentence about a business. |
 | [birdview](https://github.com/Qiuner/birdview) | Map architecture, constraints, and planned changes back to source evidence. |
 | [brewpage-publish](https://github.com/kochetkov-ma/claude-brewcode/tree/main/skills/brewpage-publish) | Publish text, Markdown, HTML, a file or a folder as a site to brewpage.app and return a shareable link, no account. |
