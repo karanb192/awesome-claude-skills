@@ -143,6 +143,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [shipreel](https://github.com/theBstar/shipreel/tree/main/plugins/shipreel/skills/shipreel) | Render a narrated PR walkthrough with diagrams, code panels, and optional app recordings. |
 | [simple-man](https://github.com/Maksim-Burtsev/simple-man/tree/master/skills/simple-man) | Shorten agent replies while preserving findings, fixes, checks, and required facts. |
 | [slop-post](https://github.com/useslop/claude-plugins/tree/main/plugins/slop/skills/slop-post) | Create a private Slop draft from a session with a receipt of model, tools, and commits. |
+| [syndesy](https://github.com/jwexler10/syndesy-skill/tree/main/skills/syndesy) | Choose between competing approaches using shared criteria, decisive evidence, tradeoffs, and explicit reversal conditions. |
 | [tlgr](https://github.com/tlgrcli/tlgr/tree/main/plugin/skills/tlgr) | Read, search, and manage a personal Telegram account through a JSON CLI. |
 | [unpaid-intern](https://github.com/kevinmmiddleton/unpaid-intern/tree/main/skills/unpaid-intern) | Turn meeting transcripts, docs, and tickets into a morning briefing, meeting prep, and follow-ups in plain files you own. |
 | [using-git-worktrees][worktrees] | Work in isolated checkouts for separate development tasks. |
@@ -159,6 +160,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [abap-coding-rules](https://github.com/abapforagents/abap-for-agents-lite/tree/main/skills/abap-coding-rules) | Write SAP ABAP against the target release, without invented objects or unguarded FOR ALL ENTRIES. |
+| [anti-ai-slop-ui](https://github.com/CarGod/ai-ui-design-skills/tree/main/skills/anti-ai-slop-ui) | Enforce 14 concrete layout, concentric radius, typography, and surface rules to avoid generic AI-looking UI. |
 | [anti-slop-design](https://github.com/wwewtech/anti-slop-design/tree/main/skills/anti-slop-design) | Review and refine UI typography, color tokens, interactions, and accessibility. |
 | [anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop) | Define product-specific UI decisions, cover required states, and review rendered interfaces. |
 | [api-designer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/api-designer) | Design REST and GraphQL contracts with resource models, OpenAPI specifications, and validation. |
@@ -220,6 +222,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [k8s-security-audit](https://github.com/k8s-security-pro/k8s-audit-skill/tree/main/skills/k8s-security-audit) | Audit a Kubernetes cluster, manifests or Helm charts read-only and get prioritized YAML fixes mapped to CIS, SOC 2 and ISO 27001. |
 | [regulatory-threat-model](https://github.com/Ansvar-Systems/regulatory-threat-model-skill) | Build evidence-cited threat models and selected EU obligation screens through Ansvar Gateway. |
 | [safetycard](https://github.com/safetycard/safetycard/tree/main/skills/safetycard) | Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them. |
+| [scan-before-install](https://github.com/spellwarden-ai/agent-plugin/tree/main/plugins/spellwarden/skills/scan-before-install) | Scan a skill, plugin or MCP server with the open-source Spellwarden scanner before installing it. |
 | [seatbelt](https://github.com/HYDERMAA/seatbelt/tree/main/skills/seatbelt) | Check an AI-built app for exposed keys and open database rules before launch, with plain-English fixes for non-developers. |
 | [SecHelix](https://github.com/omarmohelal/SecHelix/tree/main/skills/sechelix) | Review authorized local code for security issues with evidence and a refutation pass. |
 | [secure-code-guardian](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/secure-code-guardian) | Implement authentication, authorization, input validation, and secure coding controls. |
@@ -264,6 +267,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [collage-design](https://github.com/polgarp/collage-design) | Compose collage artwork from licensed or supplied imagery and keep an attribution ledger. |
 | [comment-to-dm-cta](https://github.com/commentkeyword/agent-toolkit/tree/main/skills/comment-to-dm-cta) | Plan the "comment KEYWORD" CTA of an Instagram Reel and create its auto-DM in CommentKeyword, which requires an account and API token. |
 | [easybrandkit](https://github.com/EminBudak/easybrandkit/tree/main/skills/easybrandkit) | Save a website's real logo files, colors and fonts as a brand kit before making a page, video or deck. |
+| [edit-video-with-valmera](https://github.com/ABO3SKRALMASAOODI/valmera-mcp/tree/main/skills/edit-video-with-valmera) | Cut and caption uploaded footage, review a preview, and export the approved MP4 through Valmera MCP. Editing requires a paid plan. |
 | [harmonic-mixing](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing) | Look up tempo and musical key to plan playlists and DJ transitions. |
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
 | [how-to](https://github.com/mykhailus/how-to-skill/tree/main/skills/how-to) | Build a one-page interactive instruction: steps plus an ink drawing the reader operates by hand. |
@@ -288,6 +292,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [tabretake](https://github.com/gnawbit/tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from JSON steps or recordings. |
+| [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Fetch transcripts, video search results, and playlists through the YouTube Transcript API. |
@@ -356,6 +361,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [b2b-marketing-playbooks](https://github.com/zachbrown29/lintel-marketing-playbooks) | Diagnose a B2B software marketing problem, then answer from the one framework that owns it, with build steps and benchmarks. |
 | [berlin-job-search](https://github.com/umutyesildal/berlin-job-search/tree/main/skills/berlin-job-search) | Search Berlin and German job boards, check German and Blue Card requirements, and draft a Lebenslauf or English CV without inventing claims. |
 | [blog-pipeline](https://github.com/kingadow/blog-md/tree/main/skills/blog-pipeline) | Pick blog topics from search data, then brief, fact-check, draft and illustrate each post in the voice set in BLOG.md. |
+| [blue-pencil](https://github.com/danjdewhurst/blue-pencil/tree/main/skills/blue-pencil) | Edit, review and draft prose so it reads clear, specific and human, without inventing facts. |
 | [brand-guidelines][brand-guidelines] | Apply Anthropic's brand colors and typography to artifacts. |
 | [business-name-fit](https://github.com/Elham-Farajnejad/business-name-fit) | Assess a business name across cultures, languages, and target markets. |
 | [buyer-eval-skill](https://github.com/salespeak-ai/buyer-eval-skill) | Evaluate B2B software vendors by checking claims, contradictions, unanswered questions, and purchase requirements. |
@@ -369,6 +375,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [grill](https://github.com/mtangoz/grill/tree/main/skills/grill) | Challenge a decision with an outside model and name tests that could settle the doubts. |
 | [grill-my-work](https://github.com/Minerva67/grill-my-work) | Interview you about your own work to surface decision logic and rejected options, then write retrospective notes. |
 | [grounded](https://github.com/jostelzer/grounded/tree/main/skills/grounded) | Draft scientific literature reviews with live source discovery and citation checks. |
+| [humanize](https://github.com/nudarofficial/humanize/tree/main/skills/humanize) | Rewrite or review AI-sounding text in English, Spanish or Chinese, keeping every fact, number and name. |
 | [humanize-chinese](https://github.com/swaylq/humanize-chinese) | Edit Chinese prose with rewriting, phrase cleanup, and local checks; non-commercial license. |
 | [humanize-pro](https://github.com/msdanyg/humanize-pro) | Rewrite or audit prose against a saved voice profile and publishing-channel rules. |
 | [humanizer-ru](https://github.com/ilyautov/humanizer-ru) | Edit Russian prose for its audience while preserving facts, voice, and protected text. |
@@ -382,6 +389,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [niubiskill](https://github.com/nathanskill/niubiskill/tree/main/skills/niubiskill) | Review business ideas and choose a next monetization test with explicit evidence and assumptions. |
 | [no-slop](https://github.com/Byk3y/no-slop) | Review prose for vague attribution, promotional phrasing, repetitive structures, and other writing patterns. |
 | [plain-spoken-american](https://github.com/williamcolegithub/plain-spoken-american) | Write in plain spoken American English: short sentences, common words, no British words or buzzwords. |
+| [proposal-writer](https://github.com/aemt200-ux/proposal-writer) | Turn a client brief, call notes, or an email thread into a one-page proposal with scope, price options, timeline, and exclusions. |
 | [prospeak](https://github.com/giorgiozamboni/prospeak) | Rewrite existing text for professional audiences with English and Italian register controls. |
 | [proxmox-writing-style](https://github.com/msoltanov/Proxmox-Technical-Writing-Style-Skill/tree/master/skills/proxmox-writing-style) | Write, edit, and review Proxmox documentation with the Proxmox Technical Writing Style Guide rules. Unofficial. |
 | [publora-post-ideas](https://github.com/publora-team/publora-post-ideas/tree/main/skills/publora-post-ideas) | Choose among three social-post angles, then draft the one the user selects. |
@@ -438,8 +446,10 @@ Browse these repositories when you want a related set of skills.
 | --- | --- |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
+| [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
+| [Marketing Prompt Hub Skills](https://github.com/zaraonrecord/claude-marketing-skills) | Brand voice, SERP briefs, competitor teardowns, performance readouts, and slop and claims checks for marketers. |
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Presales deal work: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. |
 | [Superpowers](https://github.com/obra/superpowers) | Planning, testing, debugging, and development workflows. |
 | [adologyai/content-intelligence-plugin](https://github.com/adologyai/content-intelligence-plugin) | Competitive ad research, brand tracking, and audience analysis through Adology hosted MCP tools. |
@@ -488,6 +498,7 @@ Browse these repositories when you want a related set of skills.
 | [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) | Code quality, design, marketing, and shipping. |
 | [superseo-skills](https://github.com/inhouseseo/superseo-skills) | SEO audits, content writing, and link building. |
 | [Systematic Review Skills](https://github.com/pinjun99/systematic-review-skills) | Health-intervention systematic reviews from protocol to PRISMA reporting, with human approval at five milestones. |
+| [taste-engineering](https://github.com/frde4c/taste-engineering) | Record your defaults, put irreversible actions behind checks, agree on a goal brief, keep a failure ledger, and test which instructions to delete. |
 | [Vibe Coding Rules skills](https://github.com/getvibekits/vibe-coding-rules/tree/main/skills) | Explain errors, add a page, commit, review changes, apply design rules, guard database changes, and run an SEO check. |
 | [VibeFounder](https://github.com/useCallback/vibefounder-skills) | Customer discovery, pricing, sales, fundraising, hiring, and US company setup for startup founders. |
 | [Wondel.ai Skills](https://github.com/wondelai/skills) | Apply product, UX, marketing, and software frameworks from published books and style guides. |
