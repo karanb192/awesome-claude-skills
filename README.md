@@ -469,6 +469,7 @@ Browse these repositories when you want a related set of skills.
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
+| [Language Learning Skills](https://github.com/liknenS/language-learning-skills) | Vocabulary with spaced repetition, pronunciation drills, role-play, lessons, study plans, and exam prep; optional Talkfirst connector. |
 | [Learn Magic skills](https://github.com/learnmagic-ai/skills) | Eight beginner skills: plan checks (premortem, stress-test, canopy), project briefs, output checks, feedback lists, fact checks and page SEO. |
 | [Marketing Prompt Hub Skills](https://github.com/zaraonrecord/claude-marketing-skills) | Brand voice, SERP briefs, competitor teardowns, performance readouts, and slop and claims checks for marketers. |
 | [OutcomeKit free skills](https://github.com/webshark/outcomekit-free-agent-skills) | Meeting prep briefs, weekly founder updates, and weekly metrics summaries for founders and small teams. |
