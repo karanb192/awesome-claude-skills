@@ -523,6 +523,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [skill-skill](https://github.com/jack-reson8/skill-skill/tree/main/plugins/skill-skill/skills/skill-skill) | Write skills that change the output, then lint them against the Agent Skills spec with a health score. |
 | [skill-stocktake](https://github.com/shimo4228/skill-stocktake/tree/main/skills/skill-stocktake) | Audit installed skills and propose Keep, Improve, Update, Retire or Merge verdicts in one report you approve before any change is applied. |
 | [skill-tuner](https://github.com/DENGYUFAN0/skill-forge/tree/main/skill-tuner) | Refine an installed skill through a small baseline, focused edits, and a rollback decision. |
+| [skillwise](https://github.com/FoxOn2222/skillwise) | Pick the right skills per task and skip heavy ones (full methodologies, critic loops, long planning interviews) when they are not worth the tokens. |
 | [subagent-driven-development][subagents] | Implement a plan through delegated tasks and review steps. |
 | [task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Capture task friction and propose reviewed changes to reusable skills. |
 | [template-skill][template] | Start a skill from a minimal `SKILL.md` template. |
