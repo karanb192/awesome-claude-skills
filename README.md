@@ -140,6 +140,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mindpalace](https://github.com/aashutosh396/mindpalace-skill) | Organize a local knowledge vault around resources, project pointers, logs, and runbooks. |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Inspect recorded agent runs and replay or fork them through Orca MCP. |
 | [orchestrating-subagents](https://github.com/PapiScholz/symphony/tree/main/skills/orchestrating-subagents) | Choose model tiers for delegated work and review dispatch cost and duration. |
+| [parallel-worktree-pr-merge-end-to-end](https://github.com/mestrecs/skills/tree/main/skills/parallel-worktree-pr-merge-end-to-end) | Run several agent chats on one repo: a worktree per chat, shared test queue, PR, cross-model review and one-at-a-time merge. |
 | [perisclaw-whatsapp](https://github.com/periskope-org/perisclaw-plugin/tree/main/skills/perisclaw-whatsapp) | Catch up on your own WhatsApp, search chats and send approved replies through the Perisclaw MCP server; needs a Perisclaw account. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files) | Persist plans, findings, and progress across long tasks and context resets. |
 | [plan-to-agent-handoff](https://github.com/unio207/plan-to-agent-handoff/tree/main/skills/plan-to-agent-handoff) | Turn a planning chat into one paste-ready kickoff prompt for a fresh coding-agent session, with a requirements audit and a stop checkpoint. |
@@ -539,6 +540,7 @@ Browse these repositories when you want a related set of skills.
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
 | [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills) | App Store and Google Play keyword research, ranks, competitor keywords, reviews and listing audits; data skills need a paid ASOScan API plan. |
+| [Attritect AI kit](https://github.com/khaledkamara/attritect-ai-kit) | Build .NET 10 CRUD apps on Attritect: pages, lookups, rules, security, multi-tenancy, and Arabic/English translations. |
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
 | [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) | 50 MIT-licensed business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates. |
 | [Car Rental Business Skills](https://github.com/sergebulaev/car-rental-skills) | Price exotic and Turo cars and scan competitors with the free CarRentalList MCP server; draft agreements, inspections, listings, review replies. |
