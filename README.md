@@ -353,6 +353,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [listing-writer-lite](https://github.com/Temperbyte/temperbyte-skills./tree/main/skills/listing-writer-lite) | Turn rough property notes into MLS remarks and headlines with a fair housing language check. |
 | [niubiskill](https://github.com/nathanskill/niubiskill/tree/main/skills/niubiskill) | Review business ideas and choose a next monetization test with explicit evidence and assumptions. |
 | [no-slop](https://github.com/Byk3y/no-slop) | Review prose for vague attribution, promotional phrasing, repetitive structures, and other writing patterns. |
+| [prof-correcteur-excalidraw](https://github.com/PommeDev/prof-correcteur-excalidraw) | Grade handwritten assignments in Excalidraw with hand-drawn annotations and vector SVG LaTeX formulas. |
 | [prospeak](https://github.com/giorgiozamboni/prospeak) | Rewrite existing text for professional audiences with English and Italian register controls. |
 | [publora-post-ideas](https://github.com/publora-team/publora-post-ideas/tree/main/skills/publora-post-ideas) | Choose among three social-post angles, then draft the one the user selects. |
 | [reading-analysis](https://github.com/shenquan520/reading-analysis) | Analyse English exam passages, answer choices, and recurring errors. Noncommercial license. |
