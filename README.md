@@ -369,6 +369,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [official-rates](https://github.com/AllRates-Today/claude-code-plugin/tree/main/skills/official-rates) | Fetch official central-bank and tax-authority exchange rates (ECB, HMRC, RBI and more) through the AllRatesToday API; past dates need a paid key. |
 | [open-finance-skills](https://github.com/levelcfo/open-finance-skills) | Review SMB month-end closes, bank reconciliations, 13-week cash forecasts, and 1099 readiness with 20 finance skills. |
 | [simmer-tennis-live-gate](https://github.com/livetennisapi/simmer-tennis-live-gate) | Gate simulated tennis market entries on live match state without placing orders. |
+| [start-a-business](https://github.com/bragoatski/foundit-business-fees/tree/main/skills/start-a-business) | Look up US state formation and annual fees, due dates and official links for LLCs, corporations and nonprofits; suggests services via affiliate links. |
 | [stipend](https://github.com/stipend-sh/stipend) | Manage a self-custodied USDC wallet and x402 payments with configurable spending policies. |
 | [stock-analysis](https://github.com/AlenSarangSatheesh/Indian-Stocks-Fundamental-Analysis-SKILL/tree/main/stock-analysis) | Analyze listed companies using primary filings, sector comparisons, and accounting-quality checks. |
 | [value-investor-skill](https://github.com/AhaSignals/value-investor-skill) | Test per-share valuation scenarios, review source cutoffs, and preserve research revisions when evidence changes. |
