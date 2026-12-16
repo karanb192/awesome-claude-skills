@@ -144,6 +144,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [shipreel](https://github.com/theBstar/shipreel/tree/main/plugins/shipreel/skills/shipreel) | Render a narrated PR walkthrough with diagrams, code panels, and optional app recordings. |
 | [simple-man](https://github.com/Maksim-Burtsev/simple-man/tree/master/skills/simple-man) | Shorten agent replies while preserving findings, fixes, checks, and required facts. |
 | [slop-post](https://github.com/useslop/claude-plugins/tree/main/plugins/slop/skills/slop-post) | Create a private Slop draft from a session with a receipt of model, tools, and commits. |
+| [swarm-coordinator](https://github.com/JwP-O7O/swarm-coordinator-oss) | Coordinate parallel subagents on a file-locked JSONL message board with #seq citations, @mentions, channels, and stall detection. |
 | [syndesy](https://github.com/jwexler10/syndesy-skill/tree/main/skills/syndesy) | Choose between competing approaches using shared criteria, decisive evidence, tradeoffs, and explicit reversal conditions. |
 | [tlgr](https://github.com/tlgrcli/tlgr/tree/main/plugin/skills/tlgr) | Read, search, and manage a personal Telegram account through a JSON CLI. |
 | [unpaid-intern](https://github.com/kevinmmiddleton/unpaid-intern/tree/main/skills/unpaid-intern) | Turn meeting transcripts, docs, and tickets into a morning briefing, meeting prep, and follow-ups in plain files you own. |
@@ -161,6 +162,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [abap-coding-rules](https://github.com/abapforagents/abap-for-agents-lite/tree/main/skills/abap-coding-rules) | Write SAP ABAP against the target release, without invented objects or unguarded FOR ALL ENTRIES. |
+| [agentic-ux-atlas](https://github.com/himanshuvedgupta-debug/agentic-ux-atlas) | Pick and review UX patterns for AI agent screens: approvals, autonomy, citations, memory, cost and errors, from 233 patterns. |
 | [anti-ai-slop-ui](https://github.com/CarGod/ai-ui-design-skills/tree/main/skills/anti-ai-slop-ui) | Enforce 14 concrete layout, concentric radius, typography, and surface rules to avoid generic AI-looking UI. |
 | [anti-slop-design](https://github.com/wwewtech/anti-slop-design/tree/main/skills/anti-slop-design) | Review and refine UI typography, color tokens, interactions, and accessibility. |
 | [anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop) | Define product-specific UI decisions, cover required states, and review rendered interfaces. |
@@ -281,6 +283,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ltx2-video](https://github.com/patraxo/ltx2-vidgen-skill/tree/main/skills/ltx2-video) | Generate clips from text, images, or video through an LTX-2.3 backend deployed to the user Modal account. |
 | [make-faceless-video](https://github.com/airdropfi/autoshort-skills/tree/main/skills/make-faceless-video) | Draft, price-check and render faceless short videos through the AutoShort or StoryShort MCP server; needs an account with credits. |
 | [meshy-pose-rigging](https://github.com/rickyworld/rigmeshy-by-ricky/tree/master/meshy-pose-rigging) | Prepare character references and work through Meshy auto-rigging and export troubleshooting. |
+| [opencanviz-json](https://github.com/opencanviz/opencanviz-skills-repo/tree/main/plugins/opencanviz/skills/opencanviz-json) | Write and validate openCanviz explainer video JSON; importing requires a free openCanviz account, MP4 download a plan or one-time purchase. |
 | [printresize](https://github.com/ivanvolt-labs/printresize-skill/tree/main/skills/printresize) | Resize an image to an exact print size in cm, upscale to 8K, or make a seamless tile through the PrintResize API; needs an API key and credits. |
 | [pro-motion](https://github.com/jack-reson8/pro-motion/tree/main/plugins/pro-motion/skills/pro-motion) | Audio-first motion-graphics launch, brand and TVC films rendered to MP4 in code, cut to a planned music track. |
 | [publishport](https://github.com/karuha-m/publishport-skill/tree/main/skills/publishport) | Publish and cross-post through connected accounts in the user's PublishPort browser app. |
@@ -453,6 +456,7 @@ Browse these repositories when you want a related set of skills.
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
+| [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) | 50 MIT-licensed business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates. |
 | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) | Local video editing: cut, caption, grade, mix and deliver reels, vlogs and podcasts with FFmpeg and Whisper. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
@@ -516,6 +520,7 @@ Browse these repositories when you want a related set of skills.
 | [writing-with-agents](https://github.com/Jeffallan/writing-with-agents) | Draft, structure, edit, and review prose with the Madman, Architect, Carpenter, Judge method; includes SEO, rubric, and research intake skills. |
 | [YouTube Skills](https://github.com/sergebulaev/youtube-skills) | Draft YouTube titles, descriptions, hooks, thumbnail briefs, and upload plans; optional Publora publishing. |
 | [YYLO skills](https://github.com/yylo-dev/yylo-skills) | Manage tasks, artifacts, benchmarks, and durable work records through the YYLO CLI. |
+| [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Zabbix status, incident history, host investigation, graphs, reports, capacity, and audits through the Zabbix MCP Server. |
 | [ziva-sh/godot-skills](https://github.com/ziva-sh/godot-skills) | Godot 4 skills: Godot 3 to 4 API pitfalls, TileMapLayer, Control layout, signals, scene organization, and checking GDScript with Godot's CLI. |
 
 <a id="how-to-install-skills"></a>
