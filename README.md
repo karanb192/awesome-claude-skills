@@ -398,6 +398,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [size-tracker](https://github.com/Rileyyy-313/claude-size-tracker/tree/main/size-tracker) | Record clothing and shoe sizes by brand and answer which size to order from your own fit history. |
 | [sql-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/sql-pro) | Write and optimize SQL queries, inspect execution plans, and compare database dialects. |
 | [weread-trial-card-list](https://github.com/C-s-salute/weread-trial-card-list) | Scrape WeRead category and rank pages into a deduplicated list of trial-card readable books, exported as HTML and Excel. |
+| [where-to-stay](https://github.com/Cupid0320/where-to-stay/tree/main/skills/where-to-stay) | Rank shortlisted hotels by door-to-door transit time to every stop on a trip, plus reviews and price, on one EN/中文 map page. |
 | [youtube-full](https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full) | Fetch YouTube transcripts, search results, channel data, and playlists through TranscriptAPI; requires an API key. |
 
 <a id="-finance--tax"></a>
