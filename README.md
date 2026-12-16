@@ -268,6 +268,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [sketchbook-style](https://github.com/Keith-CY/sketchbook-style) | Draw any object as an industrial designer's sketchbook page in four ink looks with open image models on ComfyUI or locally; no API keys. |
 | [slack-gif-creator][slack-gif-creator] | Make animated GIFs sized for Slack. |
 | [SocialClaw](https://github.com/ndesv21/socialclaw/tree/main/skill) | Schedule and publish social posts through SocialClaw; requires a configured workspace and active plan. |
+| [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
