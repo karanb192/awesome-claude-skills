@@ -181,6 +181,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [AuraKit](https://github.com/smorky850612/Aurakit/tree/main/skills/aura) | Coordinate build, fix, review, and deployment modes with state snapshots and optional local hooks. |
 | [auteur](https://github.com/agiwhitelist/auteur) | Build websites from a written art direction and check design consistency and rendered output. |
 | [awt-accessible-wordpress-site-builder](https://github.com/useawt/awt-skills/tree/main/skills/awt-accessible-wordpress-site-builder) | Build accessible WordPress pages with the free AWT theme and blocks over SSH and WP-CLI, checking each draft and publishing only on the owner's yes. |
+| [aymu-astro](https://github.com/aymu-dev/aymu-agent-kit/tree/main/skills/aymu-astro) | Search the Aymu library of Astro + Tailwind sections and templates over MCP and install one with its CLI; needs an Aymu account, some designs paid. |
 | [aymu-motion-website](https://github.com/aymu-dev/motion-website-skill/tree/main/plugins/motion-website/skills/aymu-motion-website) | Build Next.js, React or Astro landing pages around a WebGL scroll hero and screenshot the scroll; bundled heroes are proprietary, no redistribution. |
 | [backoffice](https://github.com/tabishhassan5121472/backoffice-skill/tree/main/skills/backoffice) | Build a running multi-tenant admin system with roles, workflows, rules and demo data from one sentence about a business. |
 | [birdview](https://github.com/Qiuner/birdview) | Map architecture, constraints, and planned changes back to source evidence. |
@@ -308,6 +309,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [make-faceless-video](https://github.com/airdropfi/autoshort-skills/tree/main/skills/make-faceless-video) | Draft, price-check and render faceless short videos through the AutoShort or StoryShort MCP server; needs an account with credits. |
 | [meshy-pose-rigging](https://github.com/rickyworld/rigmeshy-by-ricky/tree/master/meshy-pose-rigging) | Prepare character references and work through Meshy auto-rigging and export troubleshooting. |
 | [opencanviz-json](https://github.com/opencanviz/opencanviz-skills-repo/tree/main/plugins/opencanviz/skills/opencanviz-json) | Write and validate openCanviz explainer video JSON; importing requires a free openCanviz account, MP4 download a plan or one-time purchase. |
+| [post-everywhere](https://github.com/postoncehq/postonce-skills/tree/main/skills/post-everywhere) | Adapt one post or video for TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest and Bluesky and publish; needs a paid PostOnce plan. |
 | [printresize](https://github.com/ivanvolt-labs/printresize-skill/tree/main/skills/printresize) | Resize an image to an exact print size in cm, upscale to 8K, or make a seamless tile through the PrintResize API; needs an API key and credits. |
 | [pro-motion](https://github.com/jack-reson8/pro-motion/tree/main/plugins/pro-motion/skills/pro-motion) | Audio-first motion-graphics launch, brand and TVC films rendered to MP4 in code, cut to a planned music track. |
 | [publishport](https://github.com/karuha-m/publishport-skill/tree/main/skills/publishport) | Publish and cross-post through connected accounts in the user's PublishPort browser app. |
@@ -356,7 +358,9 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [claude-persona](https://github.com/takechanman1228/claude-persona/tree/main/skills/persona) | Simulate persona panels and concept interviews, then summarize themes and comparisons for exploratory research. |
 | [computefirst](https://github.com/321zz321/computefirst-skill/tree/main/skills/computefirst) | Run exact checks and conversions (IBAN, dates, CSV, units, statistics) by sending inputs to ComputeFirst's free, no-key hosted MCP or API. |
 | [converly](https://github.com/converlyio/converly-agent) | Configure Converly conversion flows and inspect test events and delivered conversions. |
+| [databuddy-mcp](https://github.com/databuddy-analytics/skills/tree/main/skills/databuddy-mcp) | Query and manage Databuddy analytics, funnels, goals, flags, errors, Web Vitals and replays through its MCP server; needs a Databuddy account. |
 | [datawebot](https://github.com/datawebot/datawebot-mcp/tree/main/skills/datawebot) | Find products across online shops and every seller's price with direct links through the hosted datawebot MCP server. |
+| [difftorule](https://github.com/codercor/difftorule/tree/main/skills/difftorule) | Learn recurring edit rules from before-and-after CSV or Excel files, ask about ambiguous cases, apply them to the next file, and export SQL. |
 | [find-outliers](https://github.com/postoncehq/sortviral-skills/tree/main/skills/find-outliers) | Score a TikTok, Instagram, YouTube or Facebook creator's posts against their usual views to find viral outliers; needs the SortViral Chrome extension. |
 | [fitatu-diary](https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary) | Log meals and check calories and macros left, weight, and water in Fitatu, a Polish calorie counter, through an unofficial MCP server. |
 | [formo-analytics](https://github.com/getformo/cli/tree/main/skills/formo-analytics) | Query Formo product and onchain analytics through MCP, CLI, or REST. |
@@ -388,6 +392,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [furusato-nozei](https://github.com/tahodev/kurashi-skill/tree/main/furusato-nozei) | Estimate Japan's hometown-tax donation cap with stated assumptions and official sources. |
 | [ipo-offer-document-review](https://github.com/parinshahAIbuilder/ipo-offer-document-review) | Review Indian IPO offer documents (DRHP/RHP) against SEBI ICDR, LODR, Companies Act and Ind AS for disclosure gaps. |
 | [itr-wala](https://github.com/karanb192/itr-wala) | Prepare Indian income-tax returns using document extraction and Python calculations. |
+| [office-bookkeeping](https://github.com/Tonymathewz/office-claude-skills/tree/main/skills/office-bookkeeping) | Check supplier invoices, issue invoices, reconcile bank statements and build an accountant's month-end pack, approve-first, with 25 country profiles. |
 | [official-rates](https://github.com/AllRates-Today/claude-code-plugin/tree/main/skills/official-rates) | Fetch official central-bank and tax-authority exchange rates (ECB, HMRC, RBI and more) through the AllRatesToday API; past dates need a paid key. |
 | [open-finance-skills](https://github.com/levelcfo/open-finance-skills) | Review SMB month-end closes, bank reconciliations, 13-week cash forecasts, and 1099 readiness with 20 finance skills. |
 | [simmer-tennis-live-gate](https://github.com/livetennisapi/simmer-tennis-live-gate) | Gate simulated tennis market entries on live match state without placing orders. |
@@ -525,6 +530,7 @@ Browse these repositories when you want a related set of skills.
 | [Plugin Stack](https://github.com/theopenapps/plugin-stack) | Submission checks, listing copy, discoverability audits, widget critique and competitor tracking for AI plugins on OpenApps data; Pro adds history. |
 | [rstack](https://github.com/robfold/rstack) | Claude Code workflow skills for specs, debugging with a failing test, PR proof and decisions, plus Korean writing skills. |
 | [SaaS Marketing Agents](https://github.com/shalintripathi/saas-marketing-agents) | Plan B2B SaaS marketing campaigns and review assets with 97 role agents and one orchestrator; unproven claims come back as `[NEEDS INPUT]`. |
+| [Sadaaaaa/asomap-claude-plugins](https://github.com/Sadaaaaa/asomap-claude-plugins) | App Store Optimization workflows on your keyword ranks, competitors and reviews through ASOMap's hosted MCP tools; needs an ASOMap account. |
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Presales deal work: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. |
 | [SEO Skills](https://github.com/mirackacmazcom/seo-skills) | Answer SEO questions from the Google leak, patents, Search docs and Google staff statements, with citations; searches run on the seoskills.io API. |
 | [Superpowers](https://github.com/obra/superpowers) | Planning, testing, debugging, and development workflows. |
