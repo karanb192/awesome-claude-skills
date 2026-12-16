@@ -370,6 +370,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [ai-tell-detector](https://github.com/aragossa/ai-tell-detector/tree/main/en/ai-tell-detector) | Audit English or Russian drafts for generic writing patterns and suggest precise edits. |
+| [ask-human-expert](https://github.com/Instant-Expert/skills/tree/main/skills/ask-human-expert) | Ask executives and domain experts a question for a written answer or short call through paid Instant Expert; free test mode. |
 | [b2b-marketing-playbooks](https://github.com/zachbrown29/lintel-marketing-playbooks) | Diagnose a B2B software marketing problem, then answer from the one framework that owns it, with build steps and benchmarks. |
 | [berlin-job-search](https://github.com/umutyesildal/berlin-job-search/tree/main/skills/berlin-job-search) | Search Berlin and German job boards, check German and Blue Card requirements, and draft a Lebenslauf or English CV without inventing claims. |
 | [blog-pipeline](https://github.com/kingadow/blog-md/tree/main/skills/blog-pipeline) | Pick blog topics from search data, then brief, fact-check, draft and illustrate each post in the voice set in BLOG.md. |
