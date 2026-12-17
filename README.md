@@ -331,6 +331,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [puzzlegenio](https://github.com/fruitwyatt/puzzlegenio-claude-skill) | Choose a puzzle type and build prefilled links to PuzzleGenio browser tools for creating printable puzzles. |
 | [reels-setup](https://github.com/VishiATChoudhary/reels/tree/main/skills/reels-setup) | Install and verify a Remotion studio that builds 9:16 story reels cut to a song's drop. |
 | [reference-to-video-prompts](https://github.com/refvid/awesome-reference-to-video-prompts/tree/main/skills/reference-to-video-prompts) | Write multi-shot Kling, Seedance, Wan or Vidu prompts that keep the same person, pet or product from reference photos. |
+| [resolve-delivery-qc](https://github.com/ArvtekEarn/resolve-delivery-qc/tree/main/skill/resolve-delivery-qc) | Check a DaVinci Resolve Studio timeline before export (offline media, black gaps, flash frames, review markers) and a render's loudness. |
 | [roundimals](https://github.com/rofldark/roundimals/tree/main/roundimals) | Draw flat, rounded animal mascots as SVG for quiz hosts, game guides and chat avatars, in ten poses and natural or fantasy colors (never gray). |
 | [runapi-cli](https://github.com/runapi-ai/cli-skill/tree/main/skills/runapi-cli) | Generate media and run model jobs through the RunAPI CLI; requires configured billing and authentication. |
 | [ruxi-skill](https://github.com/swaylq/ruxi-skill) | Build a single-file visual novel from selected book scenes with source-linked choices. |
