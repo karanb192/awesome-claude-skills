@@ -493,6 +493,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [shiji-tongjian-decisions](https://github.com/zhuyep/shiji-tongjian-decisions/tree/main/skills/shiji-tongjian-decisions) | Weigh a career or life choice against cited Shiji and Zizhi Tongjian cases, with quotes checked against the source text; written in Chinese. |
 | [signs-of-ai](https://github.com/peopleworks/SignsofAI) | Edit English and Spanish writing patterns and interpret optional analysis-tool results with limits. |
 | [small-business-seo-aeo](https://github.com/NomzS/small-business-seo-aeo/tree/main/skills/small-business-seo-aeo) | Diagnose why a small business site is missing from Google or AI search and get a prioritized, source-backed fix list. |
+| [spider-web](https://github.com/JardiniTsai/spider-web/tree/main/skills/spider-web) | Expand an idea across Speed, Altitude, Depth, and Range into a network of options, then grill the chosen branch. |
 | [storytelling-for-startups](https://github.com/BSanroma/storytelling-for-startups/tree/main/skills/storytelling-for-startups) | Interview a founder one question at a time to find what changes for their users, then write startup narratives for each audience. |
 | [structured-gist](https://github.com/domattioli/structured-gist/tree/main/skills/structured-gist) | Format explanations and process recaps as nested outlines for skimming. |
 | [swedish_mentor](https://github.com/mh-mansouri/help_with_swedish/tree/master/swedish_mentor) | Plan Swedish practice with level-matched video, podcast, and speaking exercises. |
