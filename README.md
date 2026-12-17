@@ -286,6 +286,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [project-planning-journaling](https://github.com/mh-mansouri/Project-Planning-Journaling/tree/main/project-planning-journaling) | Scope a project and maintain a resumable journal of decisions, progress, and open work. |
 | [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) | Scan Terraform, CDK, or CloudFormation for RDS PostgreSQL 11 to 14 and estimate Extended Support surcharges. |
 | [readme-atlas](https://github.com/chromoany/readme-atlas) | Write, rewrite, review, and translate project READMEs from repository evidence, dropping claims the repository cannot support. |
+| [shopify-jan1-audit](https://github.com/stephanet88/shopify-jan1-audit) | Check a Shopify app repo against 2027 deadlines: network_access origins, webhook API versions, and expiring offline tokens. |
 | [swarmvault](https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault) | Maintain a local Markdown knowledge vault with graph navigation, search, review, and optional model-backed synthesis. |
 | [trace-my-code](https://github.com/kgohil/trace-my-code/tree/main/skills/trace-my-code) | Maintain domain flows, architecture notes, and reuse patterns with code-drift checks. |
 
