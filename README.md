@@ -636,6 +636,7 @@ Browse these repositories when you want a related set of skills.
 | [YYLO skills](https://github.com/yylo-dev/yylo-skills) | Manage tasks, artifacts, benchmarks, and durable work records through the YYLO CLI. |
 | [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Zabbix status, incident history, host investigation, graphs, reports, capacity, and audits through the Zabbix MCP Server. |
 | [ZeroBounce skills](https://github.com/zerobounce/zerobounce-mcp/tree/main/skills) | Validate and clean email lists, find business emails, and run inbox placement and warmup through ZeroBounce's MCP server; spends paid account credits. |
+| [zh-skills](https://github.com/attnstack/zh-skills) | Fourteen Chinese-language developer writing skills: weekly reports, PR and commit messages, code review, SQL tuning, postmortems and official notices. |
 | [ziva-sh/godot-skills](https://github.com/ziva-sh/godot-skills) | Godot 4 skills: Godot 3 to 4 API pitfalls, TileMapLayer, Control layout, signals, scene organization, and checking GDScript with Godot's CLI. |
 
 <a id="how-to-install-skills"></a>
