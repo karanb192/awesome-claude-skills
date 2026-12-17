@@ -389,6 +389,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [invoice-winning-numbers](https://github.com/tahodev/baodao-skill/tree/main/invoice-winning-numbers) | Look up Taiwan invoice winning numbers by period from official sources. |
 | [market-mirror](https://github.com/DarkWorldCoder/market-mirror/tree/main/plugin/skills/market-mirror) | Test ads, prices and sales pitches on simulated buyers and get a go / iterate / no-go report. |
 | [octav-api](https://github.com/Octav-Labs/octav-api-skill) | Integrate wallet balances, history and DeFi positions using an API key; selected agent endpoints also support x402 payments. |
+| [packopt](https://github.com/bittee/packopt-mcp/tree/main/skills/packopt) | Solve 3D carton packing, 2027 UPS/FedEx/USPS DIM rates, pallet Ti-Hi, and EU PPWR Art. 24 void audits via PackOpt MCP (free sandbox). |
 | [pandas-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/pandas-pro) | Clean, join, aggregate, and transform pandas DataFrames and time-series data. |
 | [polymarket-tennis](https://github.com/livetennisapi/polymarket-tennis/tree/main/skills/polymarket-tennis) | Build an observe-only tennis market watcher joining market prices to live match scores. |
 | [pulse-crowd](https://github.com/SamuelCoreLabs/pulse-crowd) | Run a seeded Monte Carlo of 1,000+ synthetic personas over your funnel assumptions to estimate UX drop-off, pricing risk and break-even CPC. |
