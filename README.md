@@ -42,6 +42,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
 | [equalang](https://github.com/equalang/equalang-skill) | Translate files or transcribe recordings through Equalang using an API key and credits. |
 | [humanpen](https://github.com/humanpen/humanpen-skill) | Rewrite, translate, shorten, and restyle citations in files through paid HumanPen APIs. |
+| [ios-build-and-test](https://github.com/MacSwarm/ios-agent-kit/tree/main/skills/ios-build-and-test) | Build and test an iOS app on a Simulator, then launch it and attach screenshots and test results to the pull request. |
 | [kordoc](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) | Convert HWP, HWPX, and PDF files to Markdown, fill Korean form templates, and generate official HWPX documents from Markdown. |
 | [md-to-word](https://github.com/ls-open/md-to-word) | Convert Markdown to Word (.docx) in journal or thesis formats: three-line tables, right-aligned equation numbers, section page numbering. |
 | [mubu-integration](https://github.com/liuboacean/mubu-integration) | Import, export, and organize Mubu outlines and Markdown through an unofficial API. |
