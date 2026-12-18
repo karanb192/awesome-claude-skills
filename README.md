@@ -270,6 +270,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 | Skill | Use it to |
 | --- | --- |
+| [aplai](https://github.com/knat01/aplai-free-job-agent) | Free job-application skill (apl.ai): finds live ATS roles, tailors verified PDFs, submits on approval, and sends Gmail receipts. |
 | [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html) | Answer a question as one self-contained HTML page with diagrams, tables and charts, drafted in Markdown and rendered by a bundled Node CLI. |
 | [brickwise](https://github.com/JCPetrelli/brickwise) | Explain a codebase or topic as an interactive 3D brick model in one HTML page. |
 | [code-documenter](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/code-documenter) | Write docstrings, API specifications, documentation portals, and developer guides. |
