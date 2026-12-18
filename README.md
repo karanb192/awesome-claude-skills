@@ -350,6 +350,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
 | [wavegrain](https://github.com/wavegrain/wavegrain-mcp/tree/main/skills/wavegrain) | Make, schedule and post TikTok slideshows and Instagram carousels for a brand through the Wavegrain MCP server; needs a paid Wavegrain plan. |
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Fetch transcripts, video search results, and playlists through the YouTube Transcript API. |
+| [youtube-transcript (Plainprobe)](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) | Pull YouTube video, playlist, channel or search transcripts as text, timestamped segments and RAG chunks; needs an Apify token, paid per transcript. |
 | [youtube-transcripts](https://github.com/haljishi/vidwords-mcp/tree/main/skills/youtube-transcripts) | Search and cite YouTube transcripts for one video or a whole channel via the VidWords MCP server; needs a VidWords account, paid plan for channels. |
 
 <a id="-data--analysis"></a>
