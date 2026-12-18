@@ -233,6 +233,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [unflat](https://github.com/merturl4576/unflat) | Add visual depth to web marketing pages through a bounded CSS treatment. |
 | [vibe-gaming](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook/tree/main/plugin/skills/vibe-gaming) | Make a small 3D browser game with three.js and Vite step by step; 3D models come from Tripo, which needs an account and paid credits. |
 | [web-artifacts-builder][artifacts] | Build web artifacts with React, Tailwind CSS, and shadcn/ui. |
+| [whatishipped](https://github.com/selan-ai/whatishipped/tree/main/skills/whatishipped) | Recreate an iOS or Android app's UI from its code: every screen, state, component and journey, checked against the app's own screenshots. |
 
 <a id="-security--performance"></a>
 
