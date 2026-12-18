@@ -279,6 +279,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [folio-wiki](https://github.com/evergreen-it-dev/folio/tree/main/skills/folio-wiki) | Search, read and carefully update a Folio team wiki (pages, data tables, whiteboards) through its MCP server. |
 | [githubcard](https://github.com/ghcardhq/skills/tree/main/plugins/githubcard/skills/githubcard) | Publish GitHub profile and repo card images on GitHubCard's hosted service with the ghcard CLI and embed them in READMEs; needs an API key. |
 | [html-docs](https://github.com/raunaqbn/html-docs-skill/tree/main/html-docs) | Turn sources into cited HTML docs, narrated explainers (ElevenLabs if you set a key) and courses, then upload them to the author's html-docs.com. |
+| [jops-for-jenkins](https://github.com/PerrinYong/jops-for-jenkins) | Delegate Jenkins CI/CD setup, builds, failure diagnosis, and artifact checks in plain task requests via a Go CLI with minimal tokens. |
 | [linkedin-outreach](https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach) | Research prospects, draft outreach, and inspect campaigns through Omentir MCP. |
 | [llm-wiki](https://github.com/praneybehl/llm-wiki-plugin/tree/main/skills/llm-wiki) | Ingest sources into a linked Markdown wiki, answer with citations, and check consistency across sessions. |
 | [okf](https://github.com/mattjoyce/okf-skill/tree/master/skills/okf) | Author and validate Open Knowledge Format bundles of linked Markdown concept files. |
