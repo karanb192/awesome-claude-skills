@@ -63,6 +63,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ai-website-audit](https://github.com/philippkant/kant-dev-skills/tree/main/skills/ai-website-audit) | Run four free kant.dev checks on a public URL (AI visibility, AI crawler access, JavaScript rendering, agent readiness) and report the fixes. |
 | [align](https://github.com/ggrigo/align/tree/main/skills/align) | Collect structured feedback on generated claims in an HTML form and archive corrections for later review. |
 | [benchmark-yylo](https://github.com/yylo-dev/yylo-skills/tree/main/skills/benchmark-yylo) | Prepare reusable cases, compare models/harnesses and independently evaluate retained outputs. |
+| [check-setup](https://github.com/machinebout/claude-setup-lint/tree/main/plugin/skills/check-setup) | Check a project's .mcp.json, permission rules, subagents and skills for mistakes that fail quietly; needs the setup-lint plugin it ships in. |
 | [checkup](https://github.com/agentvitals/checkup/tree/main/checkup) | Run hosted probes and retrieve server-scored results; full mode uploads approved conversation logs. |
 | [clean-code](https://github.com/jonax1337/clean-code-skill/tree/main/skills/clean-code) | Keep agent diffs in scope and tested, applying Clean Code where it fits and the codebase's conventions where they differ. |
 | [clousd](https://github.com/Clousd-Android/clousd-sdk/tree/main/skills/clousd) | Test Android apps on cloud phones: run plain-language tasks or drive the screen step by step. |
