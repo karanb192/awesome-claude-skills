@@ -299,6 +299,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [admakeai-api](https://github.com/mesmerlord/admakeai-agent-skills/tree/main/skills/admakeai-api) | Make Meta ad images and UGC videos, pull competitors' Meta ads and draft Meta campaigns via AdMakeAI; needs an account, paid plan for video and Meta. |
 | [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head/tree/main/skills/aigent-talking-head) | Turn a phone clip into a captioned 9:16 talking-head reel with word-timed captions, planned graphics and Reels exports. |
 | [ai-pet-short-video-director](https://github.com/Balance0014/ai-pet-short-video-director/tree/main/plugin/skills/ai-pet-short-video-director) | Plan an AI pet video shot by shot (story, animal blocking, camera) before spending generation credits. |
+| [ai-video-director](https://github.com/ViralioAI/ai-video-director-skill/tree/main/ai-video-director) | Turn a one-line idea into a shot-by-shot AI video plan with prompts for Veo 3.1, Kling, Seedance, Wan, Hailuo and Runway. |
 | [algorithmic-art][algorithmic-art] | Create generative art with p5.js. |
 | [bria-ai](https://github.com/Bria-AI/bria-skill/tree/dev/skills/bria-ai) | Generate and edit images or remove backgrounds through the Bria API. |
 | [canvas-design][canvas-design] | Create visual designs as PNG and PDF files. |
