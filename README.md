@@ -319,6 +319,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [identify-song](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/identify-song) | Identify a track from a link or audio file through Song Finder. |
 | [keyword-icons](https://github.com/ruthless-coder-ai/keyword-icons) | Create several simple SVG icon concepts and inspect transparent PNG renders at small sizes. |
 | [ltx2-video](https://github.com/patraxo/ltx2-vidgen-skill/tree/main/skills/ltx2-video) | Generate clips from text, images, or video through an LTX-2.3 backend deployed to the user Modal account. |
+| [make-animation](https://github.com/xiaoyu5242/tweenlo-claude-plugin/tree/main/skills/make-animation) | Turn a story or article into a narrated cartoon explainer with characters, maps and subtitles via Tweenlo; needs an account. |
 | [make-faceless-video](https://github.com/airdropfi/autoshort-skills/tree/main/skills/make-faceless-video) | Draft, price-check and render faceless short videos through the AutoShort or StoryShort MCP server; needs an account with credits. |
 | [meshy-pose-rigging](https://github.com/rickyworld/rigmeshy-by-ricky/tree/master/meshy-pose-rigging) | Prepare character references and work through Meshy auto-rigging and export troubleshooting. |
 | [og-images](https://github.com/abdiraimov-otabek/claude-code-og-image-skill/tree/main/skills/og-images) | Make link previews, a Product Hunt gallery and an X header from an app's real UI, checked for size and contrast; ends with a Gold Master Kit link. |
