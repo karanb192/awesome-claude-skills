@@ -474,6 +474,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [long-form-distribution](https://github.com/mrowean/long-form-distribution/tree/main/skills/distribute) | Cut LinkedIn, X, and Substack Notes posts from a published essay's own sentences and check each against the source. |
 | [niubiskill](https://github.com/nathanskill/niubiskill/tree/main/skills/niubiskill) | Review business ideas and choose a next monetization test with explicit evidence and assumptions. |
 | [no-slop](https://github.com/Byk3y/no-slop) | Review prose for vague attribution, promotional phrasing, repetitive structures, and other writing patterns. |
+| [oh-my-jiwon](https://github.com/SaintEvilKim/oh-my-jiwon/tree/main/skills/oh-my-jiwon) | Draft a Korean government grant business plan field by field from interview answers, leaving unknown facts blank. |
 | [paperflow](https://github.com/jdfiss/zotero-obsidian-paperflow/tree/main/skills/paperflow) | Turn papers in a Zotero "To read" collection into Obsidian notes with your highlights, and add daily arXiv picks to Zotero. |
 | [plain-spoken-american](https://github.com/williamcolegithub/plain-spoken-american) | Write in plain spoken American English: short sentences, common words, no British words or buzzwords. |
 | [postemi-writing](https://github.com/norbertlevente/postemi-agent/tree/main/skills/postemi-writing) | Write social posts with ideas, hooks and each network's rules, check them, then schedule them with Postemi, which needs an account. AGPL-3.0. |
