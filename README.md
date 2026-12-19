@@ -119,6 +119,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [brainstorming][brainstorming] | Work through requirements and design choices before implementation. |
 | [breather](https://github.com/ilandahan/breather/tree/main/skills/breather) | Offer session stopping points with attended-time context and a written handoff. |
 | [call-me](https://github.com/radres/call-me/tree/main/skill) | Call or text the user's iPhone to ask or report, then act on the reply; needs the paid /call-me iPhone app. |
+| [claude-subagent](https://github.com/Luckycat133/claude-subagent/tree/main/skills/claude-subagent) | Delegate parallel headless Claude Code tasks in isolated git worktrees with numbered sessions (`#1`, `#2`) and clean process-group stop. |
 | [clueless](https://github.com/ADanMan/clueless/tree/main/skills/clueless) | Name assumptions, irreversible steps, and review gaps when a user needs extra guidance. |
 | [cockney](https://github.com/Kadajett/cockney/tree/master/skills/cockney) | Reply tersely in a Cockney voice, make the smallest correct change, and flag risky steps in plain English. |
 | [communication-protocol-setup](https://github.com/cez0060405/communication-protocol-setup) | Agree on assistant communication preferences and export a reusable protocol. |
