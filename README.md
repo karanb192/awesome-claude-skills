@@ -781,6 +781,8 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [Iconik AI](https://www.iconikai.com/skills): Registry of versioned skills;
+  each version is scanned and tested before install in Claude Code, Codex or Cursor.
 
 <a id="contributors"></a>
 
