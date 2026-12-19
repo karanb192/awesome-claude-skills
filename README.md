@@ -140,6 +140,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mindpalace](https://github.com/aashutosh396/mindpalace-skill) | Organize a local knowledge vault around resources, project pointers, logs, and runbooks. |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Inspect recorded agent runs and replay or fork them through Orca MCP. |
 | [orchestrating-subagents](https://github.com/PapiScholz/symphony/tree/main/skills/orchestrating-subagents) | Choose model tiers for delegated work and review dispatch cost and duration. |
+| [otterly-lucky-lite](https://github.com/magnolooo/otterly-lucky-lite/tree/master/skills/otterly-lucky-lite) | Read today's fortune deterministically from BaZi × zodiac × almanac, with love/career/money/health scores and Lenormand/Tarot draws. |
 | [parallel-worktree-pr-merge-end-to-end](https://github.com/mestrecs/skills/tree/main/skills/parallel-worktree-pr-merge-end-to-end) | Run several agent chats on one repo: a worktree per chat, shared test queue, PR, cross-model review and one-at-a-time merge. |
 | [perisclaw-whatsapp](https://github.com/periskope-org/perisclaw-plugin/tree/main/skills/perisclaw-whatsapp) | Catch up on your own WhatsApp, search chats and send approved replies through the Perisclaw MCP server; needs a Perisclaw account. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files) | Persist plans, findings, and progress across long tasks and context resets. |
