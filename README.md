@@ -230,6 +230,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [tastegate](https://github.com/stas4000/tastegate/tree/main/tastegate) | Build a frontend from a design brief, then check layout, contrast and other visible defects with a bundled Playwright browser gate. |
 | [trayui](https://github.com/VladislavKorzh/trayui/tree/main/system/dist/skills/trayui) | Build and fix pages and app screens with Tray UI's HTML and CSS components and blocks, then run its bundled markup checker. |
 | [tree-ring-memory](https://github.com/TerminallyLazy/tree-ring-memory-skill) | Recall, capture, audit, and forget durable project memory through Tree Ring Memory. |
+| [uikit-expert](https://github.com/ivan-magda/uikit-expert-skill/tree/main/uikit-expert) | Review, improve or write UIKit code: lifecycle, Auto Layout, diffable data sources, memory and SwiftUI interop. |
 | [unflat](https://github.com/merturl4576/unflat) | Add visual depth to web marketing pages through a bounded CSS treatment. |
 | [vibe-gaming](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook/tree/main/plugin/skills/vibe-gaming) | Make a small 3D browser game with three.js and Vite step by step; 3D models come from Tripo, which needs an account and paid credits. |
 | [web-artifacts-builder][artifacts] | Build web artifacts with React, Tailwind CSS, and shadcn/ui. |
