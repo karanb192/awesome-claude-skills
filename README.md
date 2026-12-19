@@ -142,6 +142,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [orchestrating-subagents](https://github.com/PapiScholz/symphony/tree/main/skills/orchestrating-subagents) | Choose model tiers for delegated work and review dispatch cost and duration. |
 | [parallel-worktree-pr-merge-end-to-end](https://github.com/mestrecs/skills/tree/main/skills/parallel-worktree-pr-merge-end-to-end) | Run several agent chats on one repo: a worktree per chat, shared test queue, PR, cross-model review and one-at-a-time merge. |
 | [perisclaw-whatsapp](https://github.com/periskope-org/perisclaw-plugin/tree/main/skills/perisclaw-whatsapp) | Catch up on your own WhatsApp, search chats and send approved replies through the Perisclaw MCP server; needs a Perisclaw account. |
+| [pitstop-brief](https://github.com/jackpas23/pitstop/tree/main/skills/pitstop-brief) | Inspect the current Pitstop task or a paused Claude Code checkpoint without advancing the queue. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files) | Persist plans, findings, and progress across long tasks and context resets. |
 | [plan-to-agent-handoff](https://github.com/unio207/plan-to-agent-handoff/tree/main/skills/plan-to-agent-handoff) | Turn a planning chat into one paste-ready kickoff prompt for a fresh coding-agent session, with a requirements audit and a stop checkpoint. |
 | [pr-review](https://github.com/priyank766/OpenSource-SKILL) | Filter a pull request review down to actionable findings. |
