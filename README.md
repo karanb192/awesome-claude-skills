@@ -315,6 +315,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [harmonic-mixing](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing) | Look up tempo and musical key to plan playlists and DJ transitions. |
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
 | [how-to](https://github.com/mykhailus/how-to-skill/tree/main/skills/how-to) | Build a one-page interactive instruction: steps plus an ink drawing the reader operates by hand. |
+| [huragok](https://github.com/jorgoose/huragok/tree/main/skills/huragok) | Compare 3D game props from multiple paid APIs using one prompt or image, or shrink existing GLBs locally. |
 | [i2v-models](https://github.com/i2v-ai/i2v-skills/tree/main/i2v-models) | Generate images and videos through the paid i2v.ai API, with a USD quote before each task; needs an i2v.ai API key or MCP sign-in. |
 | [identify-song](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/identify-song) | Identify a track from a link or audio file through Song Finder. |
 | [keyword-icons](https://github.com/ruthless-coder-ai/keyword-icons) | Create several simple SVG icon concepts and inspect transparent PNG renders at small sizes. |
