@@ -579,6 +579,7 @@ Browse these repositories when you want a related set of skills.
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Presales deal work: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. |
 | [SEO Skills](https://github.com/mirackacmazcom/seo-skills) | Answer SEO questions from the Google leak, patents, Search docs and Google staff statements, with citations; searches run on the seoskills.io API. |
 | [Superpowers](https://github.com/obra/superpowers) | Planning, testing, debugging, and development workflows. |
+| [TalkGenAI SEO skills](https://github.com/TalkGenAI/claude-seo-skills) | Find where ChatGPT and Google AI recommend competitors, then draft articles and Reddit replies; free lite mode, full mode needs a TalkGenAI account. |
 | [adologyai/content-intelligence-plugin](https://github.com/adologyai/content-intelligence-plugin) | Competitive ad research, brand tracking, and audience analysis through Adology hosted MCP tools. |
 | [Affiliate Skills](https://github.com/Affitor/affiliate-skills) | Affiliate research, content, distribution, and analytics. |
 | [Agent Skills English Productivity Pack](https://github.com/alapha888/agent-skills-en) | Meeting notes, proofreading, research, code review, and commit messages. |
