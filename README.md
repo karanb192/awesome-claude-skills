@@ -36,6 +36,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 ### Document & File Processing
 
+- [RedesignPDF](https://redesignpdf.com/beautify-pdf) - Browser-based AI PDF visual editor for layout restyling, scan shadow removal, and 0-credit local PDF tools.
+
 | Skill | Use it to |
 | --- | --- |
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
