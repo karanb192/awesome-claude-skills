@@ -428,6 +428,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [stock-analysis](https://github.com/AlenSarangSatheesh/Indian-Stocks-Fundamental-Analysis-SKILL/tree/main/stock-analysis) | Analyze listed companies using primary filings, sector comparisons, and accounting-quality checks. |
 | [value-investor-skill](https://github.com/AhaSignals/value-investor-skill) | Test per-share valuation scenarios, review source cutoffs, and preserve research revisions when evidence changes. |
 | [verify-polish-company](https://github.com/bartosz-kuc/skanfirmy-mcp/tree/main/skill) | Look up Polish company registrations, VAT status, bank accounts, and EU VAT numbers. |
+| [xswap](https://github.com/sagteam-dev/xswap/tree/main/skills/xswap) | Execute non-custodial, no-account, no-KYC crypto swaps, cross-chain crypto bridges, and payment links across 575+ currencies (crypto swap by MCP & crypto swap by API). |
 
 <a id="️-writing--research"></a>
 
