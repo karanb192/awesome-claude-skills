@@ -469,6 +469,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [internal-comms][internal-comms] | Draft updates, newsletters, and other internal communications. |
 | [jd-decoder](https://github.com/landedjobs/ai-job-hunt-os/tree/main/skills/jd-decoder) | Read a job posting for real requirements, salary signals, and ghost-listing risk before applying. |
 | [keenable-web](https://github.com/keenableai/keenable-claude-plugin/tree/main/plugins/keenable/skills/keenable-web) | Search the web and read pages as markdown with cited sources through Keenable's hosted MCP server; keyless but rate-limited. |
+| [kill-or-build](https://github.com/ahmedelakkad/kill-or-build/tree/main/skills/kill-or-build) | Check a business idea before you build it: rivals with links and prices, platforms, rules and gaps, then a script gives the verdict. |
 | [kochab](https://github.com/btmoriarty/kochab/tree/main/skills/kochab) | Run a resume-based job search with tailored drafts, interview preparation, and pipeline tracking. |
 | [listing-writer-lite](https://github.com/Temperbyte/temperbyte-skills./tree/main/skills/listing-writer-lite) | Turn rough property notes into MLS remarks and headlines with a fair housing language check. |
 | [long-form-distribution](https://github.com/mrowean/long-form-distribution/tree/main/skills/distribute) | Cut LinkedIn, X, and Substack Notes posts from a published essay's own sentences and check each against the source. |
