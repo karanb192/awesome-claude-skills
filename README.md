@@ -310,6 +310,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ai-pet-short-video-director](https://github.com/Balance0014/ai-pet-short-video-director/tree/main/plugin/skills/ai-pet-short-video-director) | Plan an AI pet video shot by shot (story, animal blocking, camera) before spending generation credits. |
 | [algorithmic-art][algorithmic-art] | Create generative art with p5.js. |
 | [bria-ai](https://github.com/Bria-AI/bria-skill/tree/dev/skills/bria-ai) | Generate and edit images or remove backgrounds through the Bria API. |
+| [bulk-bg-remove](https://github.com/Btike/bulk-bg-remove) | Remove image backgrounds in bulk locally with BiRefNet or lighter ONNX models, auto-certify clean cut-outs, and export white square shop JPEGs. |
 | [canvas-design][canvas-design] | Create visual designs as PNG and PDF files. |
 | [cliptalk-motion-graphics](https://github.com/Cliptalk/claude-motion-graphics/tree/main/skills/cliptalk-motion-graphics) | Make code-built motion graphics in 64 styles taken from widely shared AI-made videos, as one HTML file checked frame by frame and rendered to MP4. |
 | [cliptude-plan](https://github.com/cliptude/cliptude/tree/main/mcp_server/skills/cliptude-plan) | Plan every shot of a YouTube documentary, then have Cliptude voice, source and render it. |
