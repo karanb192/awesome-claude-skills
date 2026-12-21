@@ -414,6 +414,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [cambio-uruguay](https://github.com/eduair94/cambio-uruguay/tree/main/skills/cambio-uruguay) | Find the best Uruguayan casa de cambio for dollars, convert currencies, and check rents, used-car prices and fuel via cambio-uruguay.com's free API. |
 | [creditable](https://github.com/FlicLabs/creditable-mcp/tree/main/skills/creditable) | Find pre-seed and seed pitch routes, then validate or submit a founder-approved application to Creditable's equity-taking program via its MCP. |
 | [file-itr](https://github.com/shivprime94/file-itr) | Follow a guided walkthrough of India's income-tax filing portal. |
+| [fomo-trading-memecoin-hunter](https://github.com/ilovecrypt0/fomo-trading-memecoin-hunter/tree/main/skills/fomo-trading-memecoin-hunter) | Screen Fomo app clans for sub-$1M tokens several members hold, then pick buy, watch or skip; places no orders. Links carry a referral code. |
 | [furusato-nozei](https://github.com/tahodev/kurashi-skill/tree/main/furusato-nozei) | Estimate Japan's hometown-tax donation cap with stated assumptions and official sources. |
 | [ipo-offer-document-review](https://github.com/parinshahAIbuilder/ipo-offer-document-review) | Review Indian IPO offer documents (DRHP/RHP) against SEBI ICDR, LODR, Companies Act and Ind AS for disclosure gaps. |
 | [itr-wala](https://github.com/karanb192/itr-wala) | Prepare Indian income-tax returns using document extraction and Python calculations. |
