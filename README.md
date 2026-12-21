@@ -587,6 +587,7 @@ Browse these repositories when you want a related set of skills.
 | [Leadsets GTM skills](https://github.com/leadsets/leadsets-skills) | Build prospect lists, enrich and verify work emails, and research accounts via the Leadsets API; site scraping needs a paid add-on. |
 | [Learn Magic skills](https://github.com/learnmagic-ai/skills) | Eight beginner skills: plan checks (premortem, stress-test, canopy), project briefs, output checks, feedback lists, fact checks and page SEO. |
 | [lookbk-skills](https://github.com/lookbkdev/lookbk-skills) | Title videos, an 8-bit promo, a slide deck, OG images, a diagram, and landing pages, rendered locally. |
+| [Magic Hour Skills](https://github.com/magichourhq/skills) | 22 MIT-licensed skills for AI video, image, lip sync, talking video, and ad workflows via the Magic Hour MCP or API; requires an API key. |
 | [Marketing Prompt Hub Skills](https://github.com/zaraonrecord/claude-marketing-skills) | Brand voice, SERP briefs, competitor teardowns, performance readouts, and slop and claims checks for marketers. |
 | [Materials Simulation Skills](https://github.com/HeshamFS/materials-simulation-skills) | 24 skills for computational materials science, numerical stability, solvers, meshing, V&V, and HPC workflows. |
 | [npmscan-skills](https://github.com/salemalem/npmscan-mcp-plugin/tree/main/skills) | Audit npm dependencies, vet packages, gate dependency PRs, and run incident playbooks; sends manifests, lockfiles, or SBOMs to npmscan.com's free MCP. |
