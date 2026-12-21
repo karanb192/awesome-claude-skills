@@ -80,6 +80,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
 | [sim (interview-sim)](https://github.com/chrisjacksonn/interview-sim/tree/main/skills/sim) | Practice timed coding interviews with script-managed clocks and hidden-test grading. |
+| [still-signed-in](https://github.com/mandalarules/still-signed-in/tree/main/skills/still-signed-in) | Test whether Claude Code or Codex stay signed in after a restart, refresh, revoke, or early expiry, using the repo's local reference OAuth server. |
 | [takhrij](https://github.com/codercor/takhrij) | Check Quran verses, hadith quotes and citation numbers offline against bundled texts via Rust CLI or MCP; bundled translations are non-commercial. |
 | [test-case-generator](https://github.com/WST2002/claude-code-skills/tree/main/skills/test-case-generator) | Turn a requirement or user story into prioritized positive, negative, boundary and permission test cases with a coverage table. |
 | [test-checklist](https://github.com/Ifeanyiejindu/qarunbook/tree/main/plugins/qarunbook/skills/test-checklist) | Derive a QA plan from app code with steps and expected results for each platform. |
@@ -284,6 +285,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [famulor-assistants-history](https://github.com/bekservice/Famulor-Skill/tree/main/claude-store/skills/famulor-assistants-history) | Read Famulor assistant settings and interaction history through its restricted MCP profile. |
 | [folio-wiki](https://github.com/evergreen-it-dev/folio/tree/main/skills/folio-wiki) | Search, read and carefully update a Folio team wiki (pages, data tables, whiteboards) through its MCP server. |
 | [githubcard](https://github.com/ghcardhq/skills/tree/main/plugins/githubcard/skills/githubcard) | Publish GitHub profile and repo card images on GitHubCard's hosted service with the ghcard CLI and embed them in READMEs; needs an API key. |
+| [handhold](https://github.com/bharv410/handhold/tree/main/skills/handhold) | Do browser or desktop setup tasks with computer-control tools, handing the user one step at a time for 2FA, password or payment blockers. |
 | [html-docs](https://github.com/raunaqbn/html-docs-skill/tree/main/html-docs) | Turn sources into cited HTML docs, narrated explainers (ElevenLabs if you set a key) and courses, then upload them to the author's html-docs.com. |
 | [linkedin-outreach](https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach) | Research prospects, draft outreach, and inspect campaigns through Omentir MCP. |
 | [llm-wiki](https://github.com/praneybehl/llm-wiki-plugin/tree/main/skills/llm-wiki) | Ingest sources into a linked Markdown wiki, answer with citations, and check consistency across sessions. |
@@ -575,6 +577,7 @@ Browse these repositories when you want a related set of skills.
 | [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
+| [Firmable GTM skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Account briefs, lookalike prospect lists, CRM hygiene and market sizing across 22 skills; needs a Firmable account, some lookups spend credits. |
 | [GABBE](https://github.com/andreibesleaga/GABBE) | Take a feature from spec to tested code through gated lifecycle phases, with human approval points. Skills are CC BY-SA 4.0. |
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
 | [iArt Motion Skills](https://github.com/iart-ai/motion-skills) | Make explainer, chart, infographic, lower-third, b-roll, Remotion and launch videos in code, plus motion timing and art-direction guides; 10 skills. |
