@@ -151,6 +151,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [puzzle-activity-planner](https://github.com/fruitwyatt/puzzle-activity-planner) | Plan puzzle-based activities with timing, difficulty, preparation steps, and links to printable puzzle tools. |
 | [receiving-code-review][receiving-review] | Evaluate review feedback and work through requested changes. |
 | [requesting-code-review][requesting-review] | Request a review before work proceeds or merges. |
+| [roomtalk-setup](https://github.com/mvkozyrev-star/claude-messenger/tree/main/plugin/roomtalk) | Publish a private team-chat artifact in your Claude account; calls open on the author's hosted page and buttons can use your Gmail and Calendar. |
 | [Satori](https://github.com/MetcalfSolutions/Satori) | Guide reflective conversations about emotions, relationships, and purpose, with professional-care boundaries. |
 | [session-handoff](https://github.com/alapha888/session-handoff-kit) | Toolkit for coding agents providing a SKILL.md protocol, context-hygiene checklist, and handoff-note template for structured session transitions. |
 | [shipreel](https://github.com/theBstar/shipreel/tree/main/plugins/shipreel/skills/shipreel) | Render a narrated PR walkthrough with diagrams, code panels, and optional app recordings. |
@@ -249,6 +250,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [gedik](https://github.com/onur-kesim/gedik/tree/main/skills/gedik) | Audit authorized project surfaces and attach reproducible evidence to security findings. |
 | [incident-reporting-navigator](https://github.com/Ansvar-Systems/incident-reporting-navigator-skill) | Map EU incident-notification questions to cited duties, authorities, and deadlines through Ansvar Gateway. |
 | [k8s-security-audit](https://github.com/k8s-security-pro/k8s-audit-skill/tree/main/skills/k8s-security-audit) | Audit a Kubernetes cluster, manifests or Helm charts read-only and get prioritized YAML fixes mapped to CIS, SOC 2 and ISO 27001. |
+| [kuron-security](https://github.com/shirokun20/kuron-security) | Scan a codebase or diff for vulnerabilities with taint-path evidence and a three-lens verifier panel, then write SARIF reports and patches. |
 | [priorart](https://github.com/KhomDev/priorart/tree/main/skills/priorart) | Check a smart-contract audit finding against saved prior audits, known issues and bounty scope with the priorart CLI or MCP, quoting evidence. |
 | [realism-gate](https://github.com/KhomDev/realism-gate/tree/main/skills/realism-gate) | Check whether a Foundry smart-contract exploit PoC supports the claims in its audit finding, using the realism-gate CLI. |
 | [regulatory-threat-model](https://github.com/Ansvar-Systems/regulatory-threat-model-skill) | Build evidence-cited threat models and selected EU obligation screens through Ansvar Gateway. |
@@ -275,6 +277,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [docs-to-book](https://github.com/EliaTolin/docs-to-book-skills/tree/main/docs-to-book) | Crawl technical documentation and compile an offline PDF book with Typst, optionally translated. |
 | [famulor-assistants-history](https://github.com/bekservice/Famulor-Skill/tree/main/claude-store/skills/famulor-assistants-history) | Read Famulor assistant settings and interaction history through its restricted MCP profile. |
 | [folio-wiki](https://github.com/evergreen-it-dev/folio/tree/main/skills/folio-wiki) | Search, read and carefully update a Folio team wiki (pages, data tables, whiteboards) through its MCP server. |
+| [githubcard](https://github.com/ghcardhq/skills/tree/main/plugins/githubcard/skills/githubcard) | Publish GitHub profile and repo card images on GitHubCard's hosted service with the ghcard CLI and embed them in READMEs; needs an API key. |
 | [html-docs](https://github.com/raunaqbn/html-docs-skill/tree/main/html-docs) | Turn sources into cited HTML docs, narrated explainers (ElevenLabs if you set a key) and courses, then upload them to the author's html-docs.com. |
 | [linkedin-outreach](https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach) | Research prospects, draft outreach, and inspect campaigns through Omentir MCP. |
 | [llm-wiki](https://github.com/praneybehl/llm-wiki-plugin/tree/main/skills/llm-wiki) | Ingest sources into a linked Markdown wiki, answer with citations, and check consistency across sessions. |
@@ -391,9 +394,12 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [pulse-crowd](https://github.com/SamuelCoreLabs/pulse-crowd) | Run a seeded Monte Carlo of 1,000+ synthetic personas over your funnel assumptions to estimate UX drop-off, pricing risk and break-even CPC. |
 | [pvr-inox-radar](https://github.com/karanb192/pvr-inox-radar/tree/main/skills/pvr-inox-radar) | Map PVR INOX showtimes in India with seats-together counts and travel-time estimates. |
 | [restosignals](https://github.com/paperandbeyond23-gif/restosignals-mcp/tree/main/skills/restosignals) | List US restaurants and bars likely to open soon, scored from liquor, permit and business filings via RestoSignals; API key, owner contacts paid. |
+| [road-trip-planner](https://github.com/zhanggangyi1224/legwise/tree/main/plugins/legwise/skills/road-trip-planner) | Plan a multi-day road trip with OpenStreetMap Nominatim and OSRM distances, then check each day for sunset, fuel range, opening hours and bookings. |
 | [shopify-review-triage](https://github.com/alfredtech2026/shopify-app-review-brief/tree/main/docs/skills/shopify-review-triage) | Turn supplied Shopify reviews into source-linked incident, friction, pricing, and feature triage. |
 | [site-traffic-teardown](https://github.com/zhuyansen/site-traffic-teardown/tree/main/skills/site-traffic-teardown) | Find a site's competitors and compare traffic, channel mix, keywords, backlinks, and DR, then name three growth opportunities; paid AIsa data. |
+| [size-tracker](https://github.com/Rileyyy-313/claude-size-tracker/tree/main/size-tracker) | Record clothing and shoe sizes by brand and answer which size to order from your own fit history. |
 | [sql-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/sql-pro) | Write and optimize SQL queries, inspect execution plans, and compare database dialects. |
+| [website-traffic-lookup](https://github.com/vaneform/vaneform-mcp/tree/main/skills/website-traffic-lookup) | Look up third-party estimates of a site's monthly visits, traffic sources and top countries, or compare domains, via Vaneform's API (free key). |
 | [weread-trial-card-list](https://github.com/C-s-salute/weread-trial-card-list) | Scrape WeRead category and rank pages into a deduplicated list of trial-card readable books, exported as HTML and Excel. |
 | [youtube-full](https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full) | Fetch YouTube transcripts, search results, channel data, and playlists through TranscriptAPI; requires an API key. |
 
@@ -520,6 +526,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [skill-skill](https://github.com/jack-reson8/skill-skill/tree/main/plugins/skill-skill/skills/skill-skill) | Write skills that change the output, then lint them against the Agent Skills spec with a health score. |
 | [skill-stocktake](https://github.com/shimo4228/skill-stocktake/tree/main/skills/skill-stocktake) | Audit installed skills and propose Keep, Improve, Update, Retire or Merge verdicts in one report you approve before any change is applied. |
 | [skill-tuner](https://github.com/DENGYUFAN0/skill-forge/tree/main/skill-tuner) | Refine an installed skill through a small baseline, focused edits, and a rollback decision. |
+| [skillwise](https://github.com/FoxOn2222/skillwise) | Pick the right skills per task and skip heavy ones (full methodologies, critic loops, long planning interviews) when they are not worth the tokens. |
 | [subagent-driven-development][subagents] | Implement a plan through delegated tasks and review steps. |
 | [task-observer](https://github.com/rebelytics/one-skill-to-rule-them-all) | Capture task friction and propose reviewed changes to reusable skills. |
 | [template-skill][template] | Start a skill from a minimal `SKILL.md` template. |
@@ -544,6 +551,7 @@ Browse these repositories when you want a related set of skills.
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
 | [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) | 50 MIT-licensed business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates. |
 | [Car Rental Business Skills](https://github.com/sergebulaev/car-rental-skills) | Price exotic and Turo cars and scan competitors with the free CarRentalList MCP server; draft agreements, inspections, listings, review replies. |
+| [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) | 22 Chinese-language skills for code review, READMEs, changelogs, API tests and skill translation, plus a list of 470+ skills, agents and plugins. |
 | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) | Local video editing: cut, caption, grade, mix and deliver reels, vlogs and podcasts with FFmpeg and Whisper. |
 | [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
@@ -563,6 +571,7 @@ Browse these repositories when you want a related set of skills.
 | [PersonaXpand Social Media Skills](https://github.com/hayat-nextoriainfotech/social-media-skills) | Draft comment and DM replies in your voice, triage an inbox, and plan posts from pasted text; the PersonaXpand connector is optional. |
 | [Personify Video Skills](https://github.com/personify-gg/personify-video-skills) | Plan short-form video from a brand's site: 5-hook UGC matrices, creator scripts, HTML/CSS overlays, reel QA; optional paid Personify rendering. |
 | [Plugin Stack](https://github.com/theopenapps/plugin-stack) | Submission checks, listing copy, discoverability audits, widget critique and competitor tracking for AI plugins on OpenApps data; Pro adds history. |
+| [pm-os](https://github.com/avinashgaurav/pm-os/tree/main/plugin) | PRDs, user stories, OKRs, prioritization, funnel reads, competitor profiles, launch checklists and exec updates; prompts label assumed figures. |
 | [roamseo](https://github.com/roamseo/roamseo-plugins) | 13 SEO skills: keyword research, site audits, Google rank tracking and link prospects through RoamSEO's hosted MCP; needs an account and paid credits. |
 | [rstack](https://github.com/robfold/rstack) | Claude Code workflow skills for specs, debugging with a failing test, PR proof and decisions, plus Korean writing skills. |
 | [Rush skills](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud/skills) | Hand tasks to agents in Rush's hosted cloud for PRs, reviews, reports or files; needs a Rush account and, after a free trial, your own model account. |
@@ -623,6 +632,7 @@ Browse these repositories when you want a related set of skills.
 | [VibeFounder](https://github.com/useCallback/vibefounder-skills) | Customer discovery, pricing, sales, fundraising, hiring, and US company setup for startup founders. |
 | [Wondel.ai Skills](https://github.com/wondelai/skills) | Apply product, UX, marketing, and software frameworks from published books and style guides. |
 | [writing-with-agents](https://github.com/Jeffallan/writing-with-agents) | Draft, structure, edit, and review prose with the Madman, Architect, Carpenter, Judge method; includes SEO, rubric, and research intake skills. |
+| [Yazhi skills](https://github.com/yazhi-lem/yazhi-skills) | 144 skills for a Tamil-first, self-hosted stack: engineering pipeline, Tamil language, security review, design, and ops workflows. |
 | [YouTube Skills](https://github.com/sergebulaev/youtube-skills) | Draft YouTube titles, descriptions, hooks, thumbnail briefs, and upload plans; optional Publora publishing. |
 | [YYLO skills](https://github.com/yylo-dev/yylo-skills) | Manage tasks, artifacts, benchmarks, and durable work records through the YYLO CLI. |
 | [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Zabbix status, incident history, host investigation, graphs, reports, capacity, and audits through the Zabbix MCP Server. |
