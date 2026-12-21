@@ -344,6 +344,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [tabretake](https://github.com/gnawbit/tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from JSON steps or recordings. |
+| [tryh3](https://github.com/lilike/tryh3-skill) | Create viral AI videos from 100+ meme, dance, and transformation templates or generate MiniMax H3 & Seedance clips via the TryH3 remote MCP server; requires a TryH3 account with credits. |
 | [vidmoat-editing](https://github.com/fredabila/vidmoat-skill) | Edit existing footage in the hosted Vidmoat video editor over MCP: pacing, captions, motion and sound; needs a Vidmoat account with credits. |
 | [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
