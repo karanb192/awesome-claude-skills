@@ -404,6 +404,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [genaya-daily-briefing](https://github.com/genaya-app/genaya-claude-plugins/tree/main/plugins/genaya/skills/genaya-daily-briefing) | Brief a service business on today's appointments, overdue invoices, yesterday's calls and due tasks from its Genaya account; 40 credits a run. |
 | [healthcare-job-search](https://github.com/yumaheymans/carejobs-mcp/tree/main/skills/healthcare-job-search) | Find open US healthcare jobs and their posted hourly pay through the hosted CareJobs.Now MCP server; its JSON files give only pay and job counts. |
 | [invoice-winning-numbers](https://github.com/tahodev/baodao-skill/tree/main/invoice-winning-numbers) | Look up Taiwan invoice winning numbers by period from official sources. |
+| [json-repair](https://github.com/tidybytetools/json-repair-skill/tree/main/skills/json-repair) | Repair broken JSON from AI chats, logs and exports (trailing commas, smart quotes, cut-off brackets). |
 | [market-mirror](https://github.com/DarkWorldCoder/market-mirror/tree/main/plugin/skills/market-mirror) | Test ads, prices and sales pitches on simulated buyers and get a go / iterate / no-go report. |
 | [octav-api](https://github.com/Octav-Labs/octav-api-skill) | Integrate wallet balances, history and DeFi positions using an API key; selected agent endpoints also support x402 payments. |
 | [pandas-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/pandas-pro) | Clean, join, aggregate, and transform pandas DataFrames and time-series data. |
