@@ -48,6 +48,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mubu-integration](https://github.com/liuboacean/mubu-integration) | Import, export, and organize Mubu outlines and Markdown through an unofficial API. |
 | [pdf][pdf] | Extract text and tables, combine PDFs, and fill forms. |
 | [pptx][pptx] | Create, edit, and inspect PowerPoint presentations. |
+| [read-documents](https://github.com/arpitpatel25/ReadAnyDoc/tree/main/plugins/readanydoc/skills/read-documents) | Parse PDFs, scans and Office files into Markdown or JSON fields with page citations via a local ReadAnyDoc MCP server and your Anthropic key. |
 | [rtl-slides](https://github.com/darajoukar/reveal-rtl/tree/main/plugins/reveal-rtl/skills/rtl-slides) | Build right-to-left Persian and Arabic reveal.js presentations with localized digits, Jalali/Hijri dates, and PDF/PNG export. |
 | [translate-book](https://github.com/kcy4334-lgtm/translate-book-arxiv) | Translate papers and books with a LaTeX-source route for preserving arXiv equations and tables. |
 | [xlsx][xlsx] | Build and edit spreadsheets with formulas and formatting. |
@@ -84,6 +85,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [test-checklist](https://github.com/Ifeanyiejindu/qarunbook/tree/main/plugins/qarunbook/skills/test-checklist) | Derive a QA plan from app code with steps and expected results for each platform. |
 | [test-driven-development][tdd] | Write a failing test, implement the change, then refactor. |
 | [test-master](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/test-master) | Plan and implement unit, integration, performance, and security tests with coverage and defect analysis. |
+| [triage-visual-changes](https://github.com/uiverify/uiverify/tree/main/packages/skills/skills/triage-visual-changes) | Sort a UI Verify build's screenshot diffs into regressions, intended changes and noise, then summarize or accept; needs a UI Verify account. |
 | [verify](https://github.com/timini/agentic-verification/tree/main/plugin/skills/verify) | Mutation-test the lines Claude changed in a pytest project, add tests for surviving mutants, and report what the tests catch and what is left. |
 | [webapp-testing][webapp-testing] | Exercise a local web app with Playwright and inspect its behavior. |
 | [what-could-break](https://github.com/stas4000/what-could-break/tree/main/what-could-break) | Trace a change through consumers, stored data and duplicated rules, then design a concrete check for the critical assumption. |
@@ -330,6 +332,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [og-images](https://github.com/abdiraimov-otabek/claude-code-og-image-skill/tree/main/skills/og-images) | Make link previews, a Product Hunt gallery and an X header from an app's real UI, checked for size and contrast; ends with a Gold Master Kit link. |
 | [opencanviz-json](https://github.com/opencanviz/opencanviz-skills-repo/tree/main/plugins/opencanviz/skills/opencanviz-json) | Write and validate openCanviz explainer video JSON; importing requires a free openCanviz account, MP4 download a plan or one-time purchase. |
 | [papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer) | Turn a link into a 25-30 s cut-paper explainer reel: hook, script, storyboard, voice, Remotion scenes, sound and render. |
+| [podcast-agent-skill](https://github.com/JinghaoZhao/podcast-agent-skill) | Transcribe podcast episodes locally with MLX or faster-whisper, write structured notes, and export to Obsidian, Notion, Readwise, Logseq or Anki. |
 | [popost](https://github.com/PopostAI/popost/tree/main/skills/popost) | Remake social videos and carousels as editable projects with MP4/CapCut export; paid cloud steps; outputs auto-sync to popost.ai; custom licence. |
 | [postbarrel-scripts](https://github.com/lagudafuadtosin/postbarrel-scripts/tree/main/skills/postbarrel-scripts) | Interview a creator, then write short-form video scripts in their voice; opinions come only from their answers, and many types add web-searched facts. |
 | [post-everywhere](https://github.com/postoncehq/postonce-skills/tree/main/skills/post-everywhere) | Adapt one post or video for TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest and Bluesky and publish; needs a paid PostOnce plan. |
@@ -653,6 +656,7 @@ Browse these repositories when you want a related set of skills.
 | [YYLO skills](https://github.com/yylo-dev/yylo-skills) | Manage tasks, artifacts, benchmarks, and durable work records through the YYLO CLI. |
 | [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Zabbix status, incident history, host investigation, graphs, reports, capacity, and audits through the Zabbix MCP Server. |
 | [ZeroBounce skills](https://github.com/zerobounce/zerobounce-mcp/tree/main/skills) | Validate and clean email lists, find business emails, and run inbox placement and warmup through ZeroBounce's MCP server; spends paid account credits. |
+| [zh-skills](https://github.com/attnstack/zh-skills) | Fourteen Chinese-language developer writing skills: weekly reports, PR and commit messages, code review, SQL tuning, postmortems and official notices. |
 | [ziva-sh/godot-skills](https://github.com/ziva-sh/godot-skills) | Godot 4 skills: Godot 3 to 4 API pitfalls, TileMapLayer, Control layout, signals, scene organization, and checking GDScript with Godot's CLI. |
 
 <a id="how-to-install-skills"></a>
