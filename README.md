@@ -74,6 +74,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mobilebox](https://github.com/mobilebox-dev/mobilebox/tree/main/skills/mobilebox) | Test an Android or iOS app on a paid Mobilebox cloud phone or iOS simulator: install, read the screen, tap, screenshot; needs an account. |
 | [negative-test-first](https://github.com/Bra1nZ/negative-test-first) | Cover every product claim with the test that tries to violate it: refusal classification, side-effect checks, migration reruns, A/B baselines. |
 | [never-again](https://github.com/malaysherasia-ai/claude-never-again/tree/main/skills/never-again) | Capture repaired bugs as enforceable hooks or brief lessons for future sessions. |
+| [no-more-ugly](https://github.com/MSamebain/no-more-ugly) | Review product UI and UX against measured thresholds and refuse unproven screens, with a P0-P3 report. |
 | [pdp-audit](https://github.com/llizell/pdp-audit) | Audit ecommerce product pages with desktop/mobile evidence and prioritized UX findings. |
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
