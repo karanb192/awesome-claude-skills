@@ -355,6 +355,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [sfxmint](https://github.com/flreey/sfxmint-mcp/tree/master/skills/sfxmint) | Find CC0 sound effects by app or game event via the SFXMint API; downloads need a free key capped at 3 sounds a day, paid credits for more. |
 | [sketchbook-style](https://github.com/Keith-CY/sketchbook-style) | Draw any object as an industrial designer's sketchbook page in four ink looks with open image models on ComfyUI or locally; no API keys. |
 | [slack-gif-creator][slack-gif-creator] | Make animated GIFs sized for Slack. |
+| [slates-start-here](https://github.com/EricDisero/slates-mcp/tree/main/plugins/slates/skills/slates-start-here) | Turn a script into a shot list and storyboard with Claude Code. Requires the Slates desktop app and MCP server. |
 | [SocialClaw](https://github.com/ndesv21/socialclaw/tree/main/skill) | Schedule and publish social posts through SocialClaw; requires a configured workspace and active plan. |
 | [songguo-wechat-formatter](https://github.com/co-pine/songguo-skills/tree/main/skills/songguo-wechat-formatter) | Format Markdown into WeChat Official Account inline HTML with 14 themes, callouts and footnoted links, using the author's songguo npm CLI. |
 | [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
