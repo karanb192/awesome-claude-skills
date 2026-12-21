@@ -350,6 +350,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [rubato](https://github.com/andreolf/rubato/tree/main/skills/rubato) | Vary a video's speed by content with ffmpeg: faster through dull stretches and pauses, slower for key parts. |
 | [runapi-cli](https://github.com/runapi-ai/cli-skill/tree/main/skills/runapi-cli) | Generate media and run model jobs through the RunAPI CLI; requires configured billing and authentication. |
 | [ruxi-skill](https://github.com/swaylq/ruxi-skill) | Build a single-file visual novel from selected book scenes with source-linked choices. |
+| [science-video-kit](https://github.com/ying-hua/claude-science-video) | Render animated science explainer videos locally in Python: canvas, captions, synthesized SFX and music, numeric QA, upload encode. |
 | [screenbrowser](https://github.com/screenbrowser/skill/tree/main/skills/screenbrowser) | Produce narrated web-app tutorials through the Screen Browser MCP service. |
 | [seedance-25-prompting](https://github.com/gbeyrouti/seedance-prompting-claude-skill/tree/main/seedance-25-prompting) | Write and troubleshoot Seedance video prompts, reference roles, audio, and shot timing. |
 | [sfxmint](https://github.com/flreey/sfxmint-mcp/tree/master/skills/sfxmint) | Find CC0 sound effects by app or game event via the SFXMint API; downloads need a free key capped at 3 sounds a day, paid credits for more. |
