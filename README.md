@@ -228,6 +228,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [struq](https://github.com/struqapp/struq-design/tree/main/skills/struq) | Build Next.js marketing sites from Struq blocks, palettes, type pairings and CC0 photos with GSAP and Lenis motion; adds a removable Struq credit. |
 | [swiftui-guided-design](https://github.com/zbkkkkz/swiftui-guided-design/tree/main/skills/swiftui-guided-design) | Show rendered SwiftUI design options before coding, build only approved items, and pixel-diff screens you've frozen. |
 | [tastegate](https://github.com/stas4000/tastegate/tree/main/tastegate) | Build a frontend from a design brief, then check layout, contrast and other visible defects with a bundled Playwright browser gate. |
+| [traceroot-instrument-repo](https://github.com/traceroot-ai/traceroot-skills/tree/main/skills/traceroot-instrument-repo) | Add traceroot tracing to a Python or TypeScript AI agent repo, with spans for agent steps, tool calls and LLM calls. |
 | [trayui](https://github.com/VladislavKorzh/trayui/tree/main/system/dist/skills/trayui) | Build and fix pages and app screens with Tray UI's HTML and CSS components and blocks, then run its bundled markup checker. |
 | [tree-ring-memory](https://github.com/TerminallyLazy/tree-ring-memory-skill) | Recall, capture, audit, and forget durable project memory through Tree Ring Memory. |
 | [unflat](https://github.com/merturl4576/unflat) | Add visual depth to web marketing pages through a bounded CSS treatment. |
