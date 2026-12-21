@@ -280,6 +280,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html) | Answer a question as one self-contained HTML page with diagrams, tables and charts, drafted in Markdown and rendered by a bundled Node CLI. |
 | [brickwise](https://github.com/JCPetrelli/brickwise) | Explain a codebase or topic as an interactive 3D brick model in one HTML page. |
+| [browser](https://github.com/phnx-labs/browser-cli/tree/main/skills/browser) | Read, click, type and take screenshots in the user's own signed-in Chrome, Arc, Brave, Edge or Firefox through the browser CLI. |
 | [code-documenter](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/code-documenter) | Write docstrings, API specifications, documentation portals, and developer guides. |
 | [devops-engineer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/devops-engineer) | Configure CI/CD, containers, infrastructure templates, deployment checks, and rollback plans. |
 | [docs-to-book](https://github.com/EliaTolin/docs-to-book-skills/tree/main/docs-to-book) | Crawl technical documentation and compile an offline PDF book with Typst, optionally translated. |
