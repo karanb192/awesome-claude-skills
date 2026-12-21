@@ -449,6 +449,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [ai-interview-practice](https://github.com/DPWonder/ai-interview-practice/tree/main/skills/ai-interview-practice) | Practise an AI screening interview for a developer role in English or Spanish, with each answer checked and quoted back; ends with one Aethel link. |
 | [ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker/tree/main/plugins/ai-science-tracker/skills/ai-science-tracker) | Look up AI-enabled scientific discoveries, AI model releases and recent critical CVEs in the AI Science Tracker catalog, with source links. |
+| [ai-seo-agent](https://github.com/jeremy665/AI-SEO-Agent) | Audit a site's technical SEO and AI-answer visibility, and write or review articles; the plugin also adds the paid The SEO Agent MCP server. |
 | [ai-tell-detector](https://github.com/aragossa/ai-tell-detector/tree/main/en/ai-tell-detector) | Audit English or Russian drafts for generic writing patterns and suggest precise edits. |
 | [ajay-prakash-playbook](https://github.com/thatsheaps/ajay-prakash-playbook/tree/main/ajay-prakash-playbook) | Rewrite Slack and email updates into FYI, Approval, Decision, Action, CTL and Feedback items, using an unofficial digest of Ajay Prakash's writing. |
 | [ask-human-expert](https://github.com/Instant-Expert/skills/tree/main/skills/ask-human-expert) | Ask executives and domain experts a question for a written answer or short call through paid Instant Expert; free test mode. |
