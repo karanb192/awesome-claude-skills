@@ -218,6 +218,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [nopekit](https://github.com/neuman/nopekit/tree/main/skills/nopekit) | Turn physical design claims into checks that must prove they can fail, for CAD, 3D printing, structures, and thermal. |
 | [opc-atlas](https://github.com/AniChikage/opc-harness-skills/tree/main/skills/opc-atlas) | Build or adapt a static resource-directory website from the Atlas template, with search, category filters and bookmarks saved in the browser. |
 | [overhaul](https://github.com/jupiutrera/overhaul/tree/main/skills/overhaul) | Audit every route of a web app in a real browser against a UI/UX rulebook, propose three art directions as working HTML, then restyle and re-audit. |
+| [oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) | Plan and apply Terraform and OpenTofu through oxid with per-resource locks, stale-plan refusal, and SQL over run history. |
 | [pit-stop](https://github.com/Finn763/pit-stop) | Find a small repository maintenance fix, support it with evidence, and review the patch. |
 | [postgres-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/postgres-pro) | Analyze PostgreSQL queries, replication, JSONB, extensions, and database maintenance. |
 | [prodready](https://github.com/human-stuff/prodready/tree/main/skills/prodready) | Take an app from localhost to production with a clean-room Docker check, migration checks, a tested deploy manual, and live checks. |
