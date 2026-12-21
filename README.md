@@ -58,6 +58,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 | Skill | Use it to |
 | --- | --- |
+| [mockatoo](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo) | Wire a hosted mock OAuth provider into local dev and Playwright E2E tests for Google, GitHub, Microsoft, and five other providers. |
 | [aeo-check](https://github.com/pchewlo/aeo-check/tree/main/.claude/skills/aeo-check) | Lint a site's code or live URL for what blocks AI search and agents, fix findings in framework order, then re-run to confirm. |
 | [agent-qa-authoring](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-authoring) | Author and validate agent-qa tests and IDs; source license restricts competing use. |
 | [ai-website-audit](https://github.com/philippkant/kant-dev-skills/tree/main/skills/ai-website-audit) | Run four free kant.dev checks on a public URL (AI visibility, AI crawler access, JavaScript rendering, agent readiness) and report the fixes. |
