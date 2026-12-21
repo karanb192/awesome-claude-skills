@@ -532,6 +532,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [template-skill][template] | Start a skill from a minimal `SKILL.md` template. |
 | [whetstone](https://github.com/TbusOS/whetstone) | Distil session lessons into reviewable skill proposals with evidence and duplication checks. |
 | [writing-skills][writing-skills] | Write and test skill instructions before distributing them. |
+| [ZeroBloat](https://github.com/Etan330/ZeroBloat) | Audit rules and skills across 40+ AI coding tools with a zero-dep read-only scanner, lossless slimming playbooks, and isolated private vault checks. |
 
 [Back to categories ↑](#browse-skills)
 
