@@ -561,6 +561,7 @@ Browse these repositories when you want a related set of skills.
 | [Language Learning Skills](https://github.com/liknenS/language-learning-skills) | Vocabulary with spaced repetition, pronunciation drills, role-play, lessons, study plans, and exam prep; optional Talkfirst connector. |
 | [Leadsets GTM skills](https://github.com/leadsets/leadsets-skills) | Build prospect lists, enrich and verify work emails, and research accounts via the Leadsets API; site scraping needs a paid add-on. |
 | [Learn Magic skills](https://github.com/learnmagic-ai/skills) | Eight beginner skills: plan checks (premortem, stress-test, canopy), project briefs, output checks, feedback lists, fact checks and page SEO. |
+| [LGUI](https://github.com/LumioGames/LGUI) | Author, preview, and test cross-engine game UIs in the browser and export to Unity; source-available (PolyForm Shield 1.0.0). |
 | [lookbk-skills](https://github.com/lookbkdev/lookbk-skills) | Title videos, an 8-bit promo, a slide deck, OG images, a diagram, and landing pages, rendered locally. |
 | [Marketing Prompt Hub Skills](https://github.com/zaraonrecord/claude-marketing-skills) | Brand voice, SERP briefs, competitor teardowns, performance readouts, and slop and claims checks for marketers. |
 | [Materials Simulation Skills](https://github.com/HeshamFS/materials-simulation-skills) | 24 skills for computational materials science, numerical stability, solvers, meshing, V&V, and HPC workflows. |
