@@ -343,6 +343,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [SocialClaw](https://github.com/ndesv21/socialclaw/tree/main/skill) | Schedule and publish social posts through SocialClaw; requires a configured workspace and active plan. |
 | [songguo-wechat-formatter](https://github.com/co-pine/songguo-skills/tree/main/skills/songguo-wechat-formatter) | Format Markdown into WeChat Official Account inline HTML with 14 themes, callouts and footnoted links, using the author's songguo npm CLI. |
 | [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
+| [sprites-marketing](https://github.com/sprites-ai/cursor-plugin/tree/main/plugins/sprites/skills/sprites-marketing) | Check ad accounts, launch campaigns and write SEO posts from chat; every change waits for your approval. Needs a Sprites account. |
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [tabretake](https://github.com/gnawbit/tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from JSON steps or recordings. |
 | [vidmoat-editing](https://github.com/fredabila/vidmoat-skill) | Edit existing footage in the hosted Vidmoat video editor over MCP: pacing, captions, motion and sound; needs a Vidmoat account with credits. |
