@@ -468,6 +468,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [blue-pencil](https://github.com/danjdewhurst/blue-pencil/tree/main/skills/blue-pencil) | Edit, review and draft prose so it reads clear, specific and human, without inventing facts. |
 | [brand-guidelines][brand-guidelines] | Apply Anthropic's brand colors and typography to artifacts. |
 | [business-name-fit](https://github.com/Elham-Farajnejad/business-name-fit) | Assess a business name across cultures, languages, and target markets. |
+| [business-plan-reviewer](https://github.com/SaintEvilKim/business-plan-reviewer/tree/main/skills/business-plan-reviewer) | Review a Korean government grant business plan against the call's evaluation criteria and list likely reviewer questions. |
 | [buyer-eval-skill](https://github.com/salespeak-ai/buyer-eval-skill) | Evaluate B2B software vendors by checking claims, contradictions, unanswered questions, and purchase requirements. |
 | [caveman-marketing](https://github.com/lodar/caveman-marketing) | Simplify ads, landing pages and signup screens with one picture, at most 15 words and one button. |
 | [check-blindspot](https://github.com/AlexanderCato/check-blindspot) | Check a belief against the evidence: argue both sides, name the fact that would settle it, and flag overconfidence. |
