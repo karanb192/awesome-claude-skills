@@ -36,6 +36,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 ### Document & File Processing
 
+- [RedesignPDF](https://redesignpdf.com/beautify-pdf) - Browser-based AI PDF visual editor for layout restyling, scan shadow removal, and 0-credit local PDF tools.
+
 | Skill | Use it to |
 | --- | --- |
 | [claude-slides-skill](https://github.com/jdfiss/claude-slides-skill) | Plan a ghost deck with sourced numbers, then build an animated web deck and editable PPTX. Windows only; in Traditional Chinese. |
