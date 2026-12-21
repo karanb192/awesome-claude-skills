@@ -456,6 +456,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 | Skill | Use it to |
 | --- | --- |
+| [ai-bio](https://github.com/bmacbuilds/aibio-skill) | Write your bio and the knowledge pages AI apps read about you, then prepare updates for your AI Bio site, each on your approval. |
 | [ai-interview-practice](https://github.com/DPWonder/ai-interview-practice/tree/main/skills/ai-interview-practice) | Practise an AI screening interview for a developer role in English or Spanish, with each answer checked and quoted back; ends with one Aethel link. |
 | [ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker/tree/main/plugins/ai-science-tracker/skills/ai-science-tracker) | Look up AI-enabled scientific discoveries, AI model releases and recent critical CVEs in the AI Science Tracker catalog, with source links. |
 | [ai-seo-agent](https://github.com/jeremy665/AI-SEO-Agent) | Audit a site's technical SEO and AI-answer visibility, and write or review articles; the plugin also adds the paid The SEO Agent MCP server. |
