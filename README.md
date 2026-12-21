@@ -74,6 +74,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ironloop](https://github.com/edouard-claude/ironloop/tree/main/skills/engineering/ironloop) | Plan Rust work through specifications, tests, simulation, and authorized security checks. |
 | [lighthouse-optimizer](https://github.com/M-Alaa-Shanwani/lighthouse-optimizer/tree/main/skills/lighthouse-optimizer) | Run closed-loop mobile and desktop Lighthouse audits, then fix Performance, Accessibility, Best Practices, and SEO issues. |
 | [mobilebox](https://github.com/mobilebox-dev/mobilebox/tree/main/skills/mobilebox) | Test an Android or iOS app on a paid Mobilebox cloud phone or iOS simulator: install, read the screen, tap, screenshot; needs an account. |
+| [mutantgate](https://github.com/luckystore1/mutantgate/tree/main/skills/mutantgate) | Scope StrykerJS mutation testing to PR diff lines and generate targeted tests for surviving mutants. |
 | [negative-test-first](https://github.com/Bra1nZ/negative-test-first) | Cover every product claim with the test that tries to violate it: refusal classification, side-effect checks, migration reruns, A/B baselines. |
 | [never-again](https://github.com/malaysherasia-ai/claude-never-again/tree/main/skills/never-again) | Capture repaired bugs as enforceable hooks or brief lessons for future sessions. |
 | [pdp-audit](https://github.com/llizell/pdp-audit) | Audit ecommerce product pages with desktop/mobile evidence and prioritized UX findings. |
