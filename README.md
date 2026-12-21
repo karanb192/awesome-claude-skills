@@ -80,6 +80,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
 | [sim (interview-sim)](https://github.com/chrisjacksonn/interview-sim/tree/main/skills/sim) | Practice timed coding interviews with script-managed clocks and hidden-test grading. |
+| [still-signed-in](https://github.com/mandalarules/still-signed-in/tree/main/skills/still-signed-in) | Test whether Claude Code or Codex stay signed in after a restart, refresh, revoke, or early expiry, using the repo's local reference OAuth server. |
 | [takhrij](https://github.com/codercor/takhrij) | Check Quran verses, hadith quotes and citation numbers offline against bundled texts via Rust CLI or MCP; bundled translations are non-commercial. |
 | [test-case-generator](https://github.com/WST2002/claude-code-skills/tree/main/skills/test-case-generator) | Turn a requirement or user story into prioritized positive, negative, boundary and permission test cases with a coverage table. |
 | [test-checklist](https://github.com/Ifeanyiejindu/qarunbook/tree/main/plugins/qarunbook/skills/test-checklist) | Derive a QA plan from app code with steps and expected results for each platform. |
