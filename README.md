@@ -506,6 +506,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [reading-analysis](https://github.com/shenquan520/reading-analysis) | Analyse English exam passages, answer choices, and recurring errors. Noncommercial license. |
 | [renhua](https://github.com/jack-reson8/renhua/tree/main/plugins/renhua/skills/renhua) | Write Chinese posts in the author's casual voice (swap in your own), strip AI tells and add light humor. |
 | [renwei](https://github.com/dbhosbu-dotcom/renwei) | Edit Chinese manuscripts for syntax, chapter rhythm, factual consistency, and generic prose. |
+| [replica](https://github.com/iridyne/replica/tree/main/skills/replica) | Review or minimally edit Chinese drafts against your own writing corpus, stripping AI clichés while preserving numbers, links, and facts locally with Python. |
 | [research-tracker](https://github.com/zhanglr77/research-tracker) | Track agent research as a question tree, hypotheses, preregistered experiments and an error log in a local HTML dashboard; written in Chinese. |
 | [resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard) | Interviews candidates to lock a verified fact sheet before tailoring resumes to job descriptions. |
 | [resume-studio](https://github.com/Sidgit11/resume-studio) | Maintain a career evidence corpus and tailor resumes to job requirements without inventing claims. |
