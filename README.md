@@ -618,6 +618,7 @@ Browse these repositories when you want a related set of skills.
 | [claude-fable-5-skills](https://github.com/kpab/claude-fable-5-skills) | Effort calibration, scope control, and subagent orchestration. |
 | [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) | Validate a startup idea, research competitor pricing with sources, scope an MVP, and draft a pitch deck. |
 | [Cogny Marketing Skills](https://github.com/cognyai/claude-code-marketing-skills) | Marketing audits and copywriting; live account integrations require a Cogny subscription. |
+| [costa-marcello/repertoire](https://github.com/costa-marcello/repertoire) | Graded skills for Claude Code and Cowork, each one tested against having no skill at all. Targets Claude Code and Cowork. |
 | [Cowork Tasks](https://github.com/sabbah13/cowork-tasks) | Create and triage a local task board from authorized Cowork connectors; includes prioritization and board-review skills. |
 | [CreatorSkills Free Skills](https://github.com/calebvbi/creatorskills-free-skills) | Blog outlines, short-video scripts, show notes, chapters, newsletter planning, and social copy. |
 | [dbhq-uk/marketplace](https://github.com/dbhq-uk/marketplace) | Remote diagnostics, code search, repository checks, research, writing, and work-service integrations. |
