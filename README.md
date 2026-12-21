@@ -309,6 +309,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head/tree/main/skills/aigent-talking-head) | Turn a phone clip into a captioned 9:16 talking-head reel with word-timed captions, planned graphics and Reels exports. |
 | [ai-pet-short-video-director](https://github.com/Balance0014/ai-pet-short-video-director/tree/main/plugin/skills/ai-pet-short-video-director) | Plan an AI pet video shot by shot (story, animal blocking, camera) before spending generation credits. |
 | [algorithmic-art][algorithmic-art] | Create generative art with p5.js. |
+| [behance-case-study](https://github.com/TuneyLunes/behance-case-study) | Turn a design project into a Behance case study: story, 4:3 frames in HTML/CSS, GIFs, a photo cover, field texts. |
 | [bria-ai](https://github.com/Bria-AI/bria-skill/tree/dev/skills/bria-ai) | Generate and edit images or remove backgrounds through the Bria API. |
 | [canvas-design][canvas-design] | Create visual designs as PNG and PDF files. |
 | [cliptalk-motion-graphics](https://github.com/Cliptalk/claude-motion-graphics/tree/main/skills/cliptalk-motion-graphics) | Make code-built motion graphics in 64 styles taken from widely shared AI-made videos, as one HTML file checked frame by frame and rendered to MP4. |
