@@ -419,6 +419,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [sql-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/sql-pro) | Write and optimize SQL queries, inspect execution plans, and compare database dialects. |
 | [website-traffic-lookup](https://github.com/vaneform/vaneform-mcp/tree/main/skills/website-traffic-lookup) | Look up third-party estimates of a site's monthly visits, traffic sources and top countries, or compare domains, via Vaneform's API (free key). |
 | [weread-trial-card-list](https://github.com/C-s-salute/weread-trial-card-list) | Scrape WeRead category and rank pages into a deduplicated list of trial-card readable books, exported as HTML and Excel. |
+| [woo-weekly-store-review](https://github.com/t-nguyen2107/winsols-free-skills/tree/main/woo-weekly-store-review) | Turn a WooCommerce orders CSV into a weekly review: revenue, AOV, problem orders, top products, and actions. |
 | [youtube-full](https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full) | Fetch YouTube transcripts, search results, channel data, and playlists through TranscriptAPI; requires an API key. |
 
 <a id="-finance--tax"></a>
