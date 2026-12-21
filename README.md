@@ -133,6 +133,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [guashuai / junshi](https://github.com/DENGYUFAN0/guashuai-junshi/tree/main/adapters/claude-code/skills) | Coordinate model tiers with either an orchestrator or an occasional expert advisor. |
 | [guided-goal](https://github.com/luchasarie/guided-goal/tree/main/skills/guided-goal) | Turn rough intent into a completion contract with success criteria, verification, boundaries and stop conditions before work starts. |
 | [inbox-envoy](https://github.com/salespeak-ai/inbox-envoy) | Triage an inbox with the agent's mail tools: keep important mail visible, label unsolicited pitches reversibly, and research unfamiliar offers. |
+| [intent-interview](https://github.com/robfold/intent-interview/tree/main/skills/intent-interview) | Ask one multiple-choice question per round, with scenes instead of feature names, until the user confirms what they want built. |
 | [karpathy-guidelines](https://github.com/swarmclawai/andrej-karpathy-skills/tree/main/skills/karpathy-guidelines) | Surface assumptions, keep coding changes small, and define checks before implementation. |
 | [kgai knowledge-graph](https://github.com/kgaidev/kgai) | Capture project decisions and domain knowledge in a linked graph through the kgai CLI. |
 | [lanes](https://github.com/srikondapalli1/contract_lanes_plugin) | Split a repo into lanes, enforce contracts between them with hooks and the lanes CLI, and ship only when checks are green. |
