@@ -150,6 +150,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [product-manager-skills](https://github.com/Digidai/product-manager-skills) | Critique PRDs, diagnose SaaS metrics, plan roadmaps, and run discovery; source license is CC BY-NC-SA 4.0. |
 | [punchcard](https://github.com/Maksim-Burtsev/punchcard/tree/master/skills/punchcard) | Review a code change for module boundaries, dependencies, data models, and error paths. |
 | [puzzle-activity-planner](https://github.com/fruitwyatt/puzzle-activity-planner) | Plan puzzle-based activities with timing, difficulty, preparation steps, and links to printable puzzle tools. |
+| [reask](https://github.com/Nezhinskiy/reask/tree/main/skills/reask) | Makes the agent re-ask a question you could not answer, as a briefing with the lost context, the pros and cons of each option and a recommendation. |
 | [receiving-code-review][receiving-review] | Evaluate review feedback and work through requested changes. |
 | [requesting-code-review][requesting-review] | Request a review before work proceeds or merges. |
 | [roomtalk-setup](https://github.com/mvkozyrev-star/claude-messenger/tree/main/plugin/roomtalk) | Publish a private team-chat artifact in your Claude account; calls open on the author's hosted page and buttons can use your Gmail and Calendar. |
