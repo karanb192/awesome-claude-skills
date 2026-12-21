@@ -35,6 +35,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 <a id="-document--file-processing"></a>
 
 ### Document & File Processing
+- [image-to-excel-ocr-audit](https://github.com/wumuzi918-del/ocrtabcheck/blob/main/SKILL.md) - Audit OCR-extracted spreadsheet tables (`.xlsx`/`.csv`/LaTeX) for column drift, merged headers, and numeric reconciliation from [Image to Excel](https://imagetoexcel.io/).
 
 | Skill | Use it to |
 | --- | --- |
