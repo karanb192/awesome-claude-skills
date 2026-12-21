@@ -807,6 +807,7 @@ Some entries now live inside other skills or use a different name.
   source](https://github.com/MrSpacemann/polyskill).
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
+- [Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills): Curated list of Agent Skills for web scraping, crawling and browser automation.
 
 <a id="contributors"></a>
 
