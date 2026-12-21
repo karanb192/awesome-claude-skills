@@ -532,6 +532,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 | Skill | Use it to |
 | --- | --- |
+| [agentdiet](https://github.com/rktdev/agentdiet/tree/main/skills/agentdiet) | Audit startup context tokens for coding agents, find unused MCP servers and skills, and trim configs with reversible backups. |
 | [CERA Project Memory](https://github.com/miketepUR/cera-reasoning-harness) | Preserve project session maps and curate a shared index for later conversations. |
 | [claude-memory-manager](https://github.com/jau123/claude-memory-manager) | Organize Claude Code auto-memory with placement rules, update guidance, and index-size checks. |
 | [danshari-skill](https://github.com/swaylq/danshari-skill) | Audit installed skills and archive redundant ones after user approval, with a restore path. |
