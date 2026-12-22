@@ -432,6 +432,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift) | Screen and rank stocks across seven markets with the alphasift CLI, replay K-line patterns, and score saved picks T+N days later. In Chinese. |
 | [cambio-uruguay](https://github.com/eduair94/cambio-uruguay/tree/main/skills/cambio-uruguay) | Find the best Uruguayan casa de cambio for dollars, convert currencies, and check rents, used-car prices and fuel via cambio-uruguay.com's free API. |
 | [creditable](https://github.com/FlicLabs/creditable-mcp/tree/main/skills/creditable) | Find pre-seed and seed pitch routes, then validate or submit a founder-approved application to Creditable's equity-taking program via its MCP. |
+| [digital-oracle](https://github.com/komako-workshop/digital-oracle) | Pull Polymarket/Kalshi odds and 34 zero-API-key live macro, rates, credit, positioning, and GPU spot signals. |
 | [factlot](https://github.com/factlot/factlot/tree/main/plugins/factlot) | Size CRE loans and compute lease, CAM, ASC 842, 1031 and return figures through FactLot's free hosted or local MCP calculators. |
 | [file-itr](https://github.com/shivprime94/file-itr) | Follow a guided walkthrough of India's income-tax filing portal. |
 | [frugal](https://github.com/fainir/frugal/tree/main/skills/frugal) | Check free tiers, eligibility programs, promo codes and cheaper alternatives before a purchase, citing a source for each price. |
