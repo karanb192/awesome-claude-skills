@@ -617,6 +617,7 @@ Browse these repositories when you want a related set of skills.
 | [Chisanan232/requirement-zero](https://github.com/Chisanan232/requirement-zero) | Review requirement necessity and audit whether existing code still earns its upkeep. |
 | [claude-fable-5-skills](https://github.com/kpab/claude-fable-5-skills) | Effort calibration, scope control, and subagent orchestration. |
 | [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) | Validate a startup idea, research competitor pricing with sources, scope an MVP, and draft a pitch deck. |
+| [COG Second Brain](https://github.com/huytieu/COG-second-brain) | Capture notes, run daily briefs and weekly reviews, track people, and verify agent work in an Obsidian vault. |
 | [Cogny Marketing Skills](https://github.com/cognyai/claude-code-marketing-skills) | Marketing audits and copywriting; live account integrations require a Cogny subscription. |
 | [Cowork Tasks](https://github.com/sabbah13/cowork-tasks) | Create and triage a local task board from authorized Cowork connectors; includes prioritization and board-review skills. |
 | [CreatorSkills Free Skills](https://github.com/calebvbi/creatorskills-free-skills) | Blog outlines, short-video scripts, show notes, chapters, newsletter planning, and social copy. |
