@@ -449,6 +449,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [stock-analysis](https://github.com/AlenSarangSatheesh/Indian-Stocks-Fundamental-Analysis-SKILL/tree/main/stock-analysis) | Analyze listed companies using primary filings, sector comparisons, and accounting-quality checks. |
 | [value-investor-skill](https://github.com/AhaSignals/value-investor-skill) | Test per-share valuation scenarios, review source cutoffs, and preserve research revisions when evidence changes. |
 | [verify-polish-company](https://github.com/bartosz-kuc/skanfirmy-mcp/tree/main/skill) | Look up Polish company registrations, VAT status, bank accounts, and EU VAT numbers. |
+| [whats-priced-in](https://github.com/finquest-kr/us-stock-mcp/tree/main/skills/whats-priced-in) | Work out the yearly growth a US stock's price already assumes (reverse DCF on SEC filings) and compare it with what the company has delivered. |
 
 <a id="️-writing--research"></a>
 
