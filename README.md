@@ -122,6 +122,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [boss](https://github.com/mefayed/boss-skill/tree/main/skills/boss) | Route coding tasks to Haiku, Sonnet, or Opus subagents by difficulty, review every diff, and report back in a few lines. |
 | [brainstorming][brainstorming] | Work through requirements and design choices before implementation. |
 | [breather](https://github.com/ilandahan/breather/tree/main/skills/breather) | Offer session stopping points with attended-time context and a written handoff. |
+| [browser-sense](https://github.com/Veer376/browser-sense/tree/main/skills/browser-sense) | Let the agent wait on a page: you sign in or a build ends, Claude Code wakes up and carries on. Real Chrome, screenshots, video. |
 | [call-me](https://github.com/radres/call-me/tree/main/skill) | Call or text the user's iPhone to ask or report, then act on the reply; needs the paid /call-me iPhone app. |
 | [clueless](https://github.com/ADanMan/clueless/tree/main/skills/clueless) | Name assumptions, irreversible steps, and review gaps when a user needs extra guidance. |
 | [cockney](https://github.com/Kadajett/cockney/tree/master/skills/cockney) | Reply tersely in a Cockney voice, make the smallest correct change, and flag risky steps in plain English. |
