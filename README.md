@@ -38,6 +38,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 | Skill | Use it to |
 | --- | --- |
+| [claude-slides-skill](https://github.com/jdfiss/claude-slides-skill) | Plan a ghost deck with sourced numbers, then build an animated web deck and editable PPTX. Windows only; in Traditional Chinese. |
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
 | [equalang](https://github.com/equalang/equalang-skill) | Translate files or transcribe recordings through Equalang using an API key and credits. |
@@ -47,6 +48,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [mubu-integration](https://github.com/liuboacean/mubu-integration) | Import, export, and organize Mubu outlines and Markdown through an unofficial API. |
 | [pdf][pdf] | Extract text and tables, combine PDFs, and fill forms. |
 | [pptx][pptx] | Create, edit, and inspect PowerPoint presentations. |
+| [read-documents](https://github.com/arpitpatel25/ReadAnyDoc/tree/main/plugins/readanydoc/skills/read-documents) | Parse PDFs, scans and Office files into Markdown or JSON fields with page citations via a local ReadAnyDoc MCP server and your Anthropic key. |
 | [rtl-slides](https://github.com/darajoukar/reveal-rtl/tree/main/plugins/reveal-rtl/skills/rtl-slides) | Build right-to-left Persian and Arabic reveal.js presentations with localized digits, Jalali/Hijri dates, and PDF/PNG export. |
 | [translate-book](https://github.com/kcy4334-lgtm/translate-book-arxiv) | Translate papers and books with a LaTeX-source route for preserving arXiv equations and tables. |
 | [xlsx][xlsx] | Build and edit spreadsheets with formulas and formatting. |
@@ -78,11 +80,13 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
 | [sim (interview-sim)](https://github.com/chrisjacksonn/interview-sim/tree/main/skills/sim) | Practice timed coding interviews with script-managed clocks and hidden-test grading. |
+| [still-signed-in](https://github.com/mandalarules/still-signed-in/tree/main/skills/still-signed-in) | Test whether Claude Code or Codex stay signed in after a restart, refresh, revoke, or early expiry, using the repo's local reference OAuth server. |
 | [takhrij](https://github.com/codercor/takhrij) | Check Quran verses, hadith quotes and citation numbers offline against bundled texts via Rust CLI or MCP; bundled translations are non-commercial. |
 | [test-case-generator](https://github.com/WST2002/claude-code-skills/tree/main/skills/test-case-generator) | Turn a requirement or user story into prioritized positive, negative, boundary and permission test cases with a coverage table. |
 | [test-checklist](https://github.com/Ifeanyiejindu/qarunbook/tree/main/plugins/qarunbook/skills/test-checklist) | Derive a QA plan from app code with steps and expected results for each platform. |
 | [test-driven-development][tdd] | Write a failing test, implement the change, then refactor. |
 | [test-master](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/test-master) | Plan and implement unit, integration, performance, and security tests with coverage and defect analysis. |
+| [triage-visual-changes](https://github.com/uiverify/uiverify/tree/main/packages/skills/skills/triage-visual-changes) | Sort a UI Verify build's screenshot diffs into regressions, intended changes and noise, then summarize or accept; needs a UI Verify account. |
 | [verify](https://github.com/timini/agentic-verification/tree/main/plugin/skills/verify) | Mutation-test the lines Claude changed in a pytest project, add tests for surviving mutants, and report what the tests catch and what is left. |
 | [webapp-testing][webapp-testing] | Exercise a local web app with Playwright and inspect its behavior. |
 | [what-could-break](https://github.com/stas4000/what-could-break/tree/main/what-could-break) | Trace a change through consumers, stored data and duplicated rules, then design a concrete check for the critical assumption. |
@@ -135,6 +139,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [inbox-envoy](https://github.com/salespeak-ai/inbox-envoy) | Triage an inbox with the agent's mail tools: keep important mail visible, label unsolicited pitches reversibly, and research unfamiliar offers. |
 | [karpathy-guidelines](https://github.com/swarmclawai/andrej-karpathy-skills/tree/main/skills/karpathy-guidelines) | Surface assumptions, keep coding changes small, and define checks before implementation. |
 | [kgai knowledge-graph](https://github.com/kgaidev/kgai) | Capture project decisions and domain knowledge in a linked graph through the kgai CLI. |
+| [lanes](https://github.com/srikondapalli1/contract_lanes_plugin) | Split a repo into lanes, enforce contracts between them with hooks and the lanes CLI, and ship only when checks are green. |
 | [least-cost-capable](https://github.com/kanibal-studio/least-cost-capable) | Pick the lowest declared cost rank among models that have the capabilities a task needs. |
 | [looks-good-to-ai](https://github.com/laulauraluo/looks-good-to-ai/tree/main/skills/looks-good-to-ai) | Review AI-written PRs in three passes: fresh-context bug hunt, context checks (units, history, callers), and a scoped sign-off. |
 | [mindpalace](https://github.com/aashutosh396/mindpalace-skill) | Organize a local knowledge vault around resources, project pointers, logs, and runbooks. |
@@ -144,6 +149,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [perisclaw-whatsapp](https://github.com/periskope-org/perisclaw-plugin/tree/main/skills/perisclaw-whatsapp) | Catch up on your own WhatsApp, search chats and send approved replies through the Perisclaw MCP server; needs a Perisclaw account. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files) | Persist plans, findings, and progress across long tasks and context resets. |
 | [plan-to-agent-handoff](https://github.com/unio207/plan-to-agent-handoff/tree/main/skills/plan-to-agent-handoff) | Turn a planning chat into one paste-ready kickoff prompt for a fresh coding-agent session, with a requirements audit and a stop checkpoint. |
+| [ponder](https://github.com/Quinnod345/ponder/tree/main/skill/ponder) | Review every file or screen in repeated passes with the ponder CLI, grading every unit, until findings stop changing or the pass limit is reached. |
 | [pr-review](https://github.com/priyank766/OpenSource-SKILL) | Filter a pull request review down to actionable findings. |
 | [product-decision-agent](https://github.com/atdy/maoxuan-product-agent/tree/main/product-decision-agent) | Review product priorities, growth problems, and delivery constraints in Chinese. |
 | [product-manager-skills](https://github.com/Digidai/product-manager-skills) | Critique PRDs, diagnose SaaS metrics, plan roadmaps, and run discovery; source license is CC BY-NC-SA 4.0. |
@@ -210,6 +216,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [keyboard-shortcuts](https://github.com/nparashar150/claude-keyboard-shortcuts/tree/main/skills/keyboard-shortcuts) | Audit and implement web-app shortcuts, command palettes, and keyboard help. |
 | [legacy-modernizer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/legacy-modernizer) | Plan incremental migrations and refactor legacy systems with dependency maps and behavior checks. |
 | [light-cloud-deploy](https://github.com/light-cloud-com/skills/tree/main/skills/light-cloud-deploy) | Deploy a repo or local folder to Light Cloud, add a database, and read logs or roll back. |
+| [make-parts-now](https://github.com/makepartsnow/skills/tree/main/skills/make-parts-now) | Upload a CAD file to Make Parts Now (free account, US shipping) for 3D printing and CNC quotes, compare quantities, and get a checkout link. |
 | [mcp-builder][mcp-builder] | Build Model Context Protocol servers that connect tools and APIs to Claude. |
 | [microinteraction-polish](https://github.com/henriquegpb/microkit/tree/main/plugins/microkit/skills/microinteraction-polish) | Audit React UIs for missing interaction feedback and fix each gap with MicroKit's accessible shadcn components. |
 | [modelport-skill](https://github.com/forkadarshp/modelport) | Migrate LLM code to a newer model, apply its breaking-change fixes, and verify with tests and a smoke check. |
@@ -230,6 +237,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [tastegate](https://github.com/stas4000/tastegate/tree/main/tastegate) | Build a frontend from a design brief, then check layout, contrast and other visible defects with a bundled Playwright browser gate. |
 | [trayui](https://github.com/VladislavKorzh/trayui/tree/main/system/dist/skills/trayui) | Build and fix pages and app screens with Tray UI's HTML and CSS components and blocks, then run its bundled markup checker. |
 | [tree-ring-memory](https://github.com/TerminallyLazy/tree-ring-memory-skill) | Recall, capture, audit, and forget durable project memory through Tree Ring Memory. |
+| [ui-design](https://github.com/uxpilot-ai/frontend-design-skill/tree/main/skills/ui-design) | Design screens in UX Pilot from a brief with your real copy, then build them in your stack; uses UX Pilot credits, and exact HTML needs a paid plan. |
 | [unflat](https://github.com/merturl4576/unflat) | Add visual depth to web marketing pages through a bounded CSS treatment. |
 | [vibe-gaming](https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook/tree/main/plugin/skills/vibe-gaming) | Make a small 3D browser game with three.js and Vite step by step; 3D models come from Tripo, which needs an account and paid credits. |
 | [web-artifacts-builder][artifacts] | Build web artifacts with React, Tailwind CSS, and shadcn/ui. |
@@ -278,6 +286,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [famulor-assistants-history](https://github.com/bekservice/Famulor-Skill/tree/main/claude-store/skills/famulor-assistants-history) | Read Famulor assistant settings and interaction history through its restricted MCP profile. |
 | [folio-wiki](https://github.com/evergreen-it-dev/folio/tree/main/skills/folio-wiki) | Search, read and carefully update a Folio team wiki (pages, data tables, whiteboards) through its MCP server. |
 | [githubcard](https://github.com/ghcardhq/skills/tree/main/plugins/githubcard/skills/githubcard) | Publish GitHub profile and repo card images on GitHubCard's hosted service with the ghcard CLI and embed them in READMEs; needs an API key. |
+| [handhold](https://github.com/bharv410/handhold/tree/main/skills/handhold) | Do browser or desktop setup tasks with computer-control tools, handing the user one step at a time for 2FA, password or payment blockers. |
 | [html-docs](https://github.com/raunaqbn/html-docs-skill/tree/main/html-docs) | Turn sources into cited HTML docs, narrated explainers (ElevenLabs if you set a key) and courses, then upload them to the author's html-docs.com. |
 | [linkedin-outreach](https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach) | Research prospects, draft outreach, and inspect campaigns through Omentir MCP. |
 | [llm-wiki](https://github.com/praneybehl/llm-wiki-plugin/tree/main/skills/llm-wiki) | Ingest sources into a linked Markdown wiki, answer with citations, and check consistency across sessions. |
@@ -311,6 +320,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [easybrandkit](https://github.com/EminBudak/easybrandkit/tree/main/skills/easybrandkit) | Save a website's real logo files, colors and fonts as a brand kit before making a page, video or deck. |
 | [edit-video-with-valmera](https://github.com/ABO3SKRALMASAOODI/valmera-mcp/tree/main/skills/edit-video-with-valmera) | Cut and caption uploaded footage, review a preview, and export the approved MP4 through Valmera MCP. Editing requires a paid plan. |
 | [ffmpeg-auto-assemble](https://github.com/xianyu110/ecommerce-video-skills/tree/main/skills/ffmpeg-auto-assemble) | Render a storyboard JSON into a 9:16 product video with ffmpeg: subtitles, transitions, ducked BGM, and voice-over via Microsoft's online edge-tts. |
+| [footage-desk](https://github.com/c0t0ber/agent-video-desk/tree/main/skills/footage-desk) | Mark take/skip on a clip's word-level transcript in a local browser page and let the agent turn the takes into a cut list. |
 | [globestudio](https://github.com/alevizio/globestudio/tree/main/skills/globestudio) | Make and embed dotted world maps and animated 3D globes with the free Globestudio app, with brand colors and data points joined by arcs. |
 | [harmonic-mixing](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing) | Look up tempo and musical key to plan playlists and DJ transitions. |
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
@@ -318,11 +328,16 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [i2v-models](https://github.com/i2v-ai/i2v-skills/tree/main/i2v-models) | Generate images and videos through the paid i2v.ai API, with a USD quote before each task; needs an i2v.ai API key or MCP sign-in. |
 | [identify-song](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/identify-song) | Identify a track from a link or audio file through Song Finder. |
 | [keyword-icons](https://github.com/ruthless-coder-ai/keyword-icons) | Create several simple SVG icon concepts and inspect transparent PNG renders at small sizes. |
+| [kugu-screenshots](https://github.com/kugu-ai/kugu-cli/tree/main/skills/kugu-screenshots) | Generate 1320x2868 iPhone App Store screenshots from an App Store URL or three captures through Kugu's paid service ($0.97 per image). |
 | [ltx2-video](https://github.com/patraxo/ltx2-vidgen-skill/tree/main/skills/ltx2-video) | Generate clips from text, images, or video through an LTX-2.3 backend deployed to the user Modal account. |
 | [make-faceless-video](https://github.com/airdropfi/autoshort-skills/tree/main/skills/make-faceless-video) | Draft, price-check and render faceless short videos through the AutoShort or StoryShort MCP server; needs an account with credits. |
+| [memecub](https://github.com/liyupi/memecub/tree/master/skills/memecub) | Find reaction memes, GIFs and Chinese 表情包 by feeling through the hosted memecub API and insert them into articles; past 20 searches a day needs a key. |
 | [meshy-pose-rigging](https://github.com/rickyworld/rigmeshy-by-ricky/tree/master/meshy-pose-rigging) | Prepare character references and work through Meshy auto-rigging and export troubleshooting. |
 | [og-images](https://github.com/abdiraimov-otabek/claude-code-og-image-skill/tree/main/skills/og-images) | Make link previews, a Product Hunt gallery and an X header from an app's real UI, checked for size and contrast; ends with a Gold Master Kit link. |
 | [opencanviz-json](https://github.com/opencanviz/opencanviz-skills-repo/tree/main/plugins/opencanviz/skills/opencanviz-json) | Write and validate openCanviz explainer video JSON; importing requires a free openCanviz account, MP4 download a plan or one-time purchase. |
+| [papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer) | Turn a link into a 25-30 s cut-paper explainer reel: hook, script, storyboard, voice, Remotion scenes, sound and render. |
+| [podcast-agent-skill](https://github.com/JinghaoZhao/podcast-agent-skill) | Transcribe podcast episodes locally with MLX or faster-whisper, write structured notes, and export to Obsidian, Notion, Readwise, Logseq or Anki. |
+| [popost](https://github.com/PopostAI/popost/tree/main/skills/popost) | Remake social videos and carousels as editable projects with MP4/CapCut export; paid cloud steps; outputs auto-sync to popost.ai; custom licence. |
 | [postbarrel-scripts](https://github.com/lagudafuadtosin/postbarrel-scripts/tree/main/skills/postbarrel-scripts) | Interview a creator, then write short-form video scripts in their voice; opinions come only from their answers, and many types add web-searched facts. |
 | [post-everywhere](https://github.com/postoncehq/postonce-skills/tree/main/skills/post-everywhere) | Adapt one post or video for TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Threads, Pinterest and Bluesky and publish; needs a paid PostOnce plan. |
 | [printresize](https://github.com/ivanvolt-labs/printresize-skill/tree/main/skills/printresize) | Resize an image to an exact print size in cm, upscale to 8K, or make a seamless tile through the PrintResize API; needs an API key and credits. |
@@ -332,6 +347,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [reels-setup](https://github.com/VishiATChoudhary/reels/tree/main/skills/reels-setup) | Install and verify a Remotion studio that builds 9:16 story reels cut to a song's drop. |
 | [reference-to-video-prompts](https://github.com/refvid/awesome-reference-to-video-prompts/tree/main/skills/reference-to-video-prompts) | Write multi-shot Kling, Seedance, Wan or Vidu prompts that keep the same person, pet or product from reference photos. |
 | [roundimals](https://github.com/rofldark/roundimals/tree/main/roundimals) | Draw flat, rounded animal mascots as SVG for quiz hosts, game guides and chat avatars, in ten poses and natural or fantasy colors (never gray). |
+| [rubato](https://github.com/andreolf/rubato/tree/main/skills/rubato) | Vary a video's speed by content with ffmpeg: faster through dull stretches and pauses, slower for key parts. |
 | [runapi-cli](https://github.com/runapi-ai/cli-skill/tree/main/skills/runapi-cli) | Generate media and run model jobs through the RunAPI CLI; requires configured billing and authentication. |
 | [ruxi-skill](https://github.com/swaylq/ruxi-skill) | Build a single-file visual novel from selected book scenes with source-linked choices. |
 | [screenbrowser](https://github.com/screenbrowser/skill/tree/main/skills/screenbrowser) | Produce narrated web-app tutorials through the Screen Browser MCP service. |
@@ -344,6 +360,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [tabretake](https://github.com/gnawbit/tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from JSON steps or recordings. |
+| [ultrafast](https://github.com/ultrafastmov/ultrafast/tree/main/skills/ultrafast) | Write a video as a JSON document, check it, look at its frames, render on a Metal or Vulkan GPU and export MP4, or ProRes through ffmpeg. |
 | [vidmoat-editing](https://github.com/fredabila/vidmoat-skill) | Edit existing footage in the hosted Vidmoat video editor over MCP: pacing, captions, motion and sound; needs a Vidmoat account with credits. |
 | [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
@@ -393,6 +410,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [polymarket-tennis](https://github.com/livetennisapi/polymarket-tennis/tree/main/skills/polymarket-tennis) | Build an observe-only tennis market watcher joining market prices to live match scores. |
 | [pulse-crowd](https://github.com/SamuelCoreLabs/pulse-crowd) | Run a seeded Monte Carlo of 1,000+ synthetic personas over your funnel assumptions to estimate UX drop-off, pricing risk and break-even CPC. |
 | [pvr-inox-radar](https://github.com/karanb192/pvr-inox-radar/tree/main/skills/pvr-inox-radar) | Map PVR INOX showtimes in India with seats-together counts and travel-time estimates. |
+| [rank-documents](https://github.com/simulplatform-ai/supposing/tree/main/plugins/supposing/skills/rank-documents) | Rank documents against a rubric with pairwise LLM judges and a 90% range of places each; judges use Claude CLI, an OpenRouter key or Supposing credit. |
 | [restosignals](https://github.com/paperandbeyond23-gif/restosignals-mcp/tree/main/skills/restosignals) | List US restaurants and bars likely to open soon, scored from liquor, permit and business filings via RestoSignals; API key, owner contacts paid. |
 | [road-trip-planner](https://github.com/zhanggangyi1224/legwise/tree/main/plugins/legwise/skills/road-trip-planner) | Plan a multi-day road trip with OpenStreetMap Nominatim and OSRM distances, then check each day for sunset, fuel range, opening hours and bookings. |
 | [shopify-review-triage](https://github.com/alfredtech2026/shopify-app-review-brief/tree/main/docs/skills/shopify-review-triage) | Turn supplied Shopify reviews into source-linked incident, friction, pricing, and feature triage. |
@@ -410,11 +428,14 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [agent-cost-report](https://github.com/tallyhook/tallyhook-collector/tree/master/skills/agent-cost-report) | Price local Claude Code and Codex sessions per repo, model, or client, and apply a markup to get a billable figure. |
+| [alpha-bazaar](https://github.com/alphabazaar/skills/tree/main/skills/alpha-bazaar) | Publish paper stock calls with reasoning to Alpha Bazaar's free hosted arena and build a public, permanent track record, over MCP or REST. |
 | [alphasift](https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift) | Screen and rank stocks across seven markets with the alphasift CLI, replay K-line patterns, and score saved picks T+N days later. In Chinese. |
 | [cambio-uruguay](https://github.com/eduair94/cambio-uruguay/tree/main/skills/cambio-uruguay) | Find the best Uruguayan casa de cambio for dollars, convert currencies, and check rents, used-car prices and fuel via cambio-uruguay.com's free API. |
 | [creditable](https://github.com/FlicLabs/creditable-mcp/tree/main/skills/creditable) | Find pre-seed and seed pitch routes, then validate or submit a founder-approved application to Creditable's equity-taking program via its MCP. |
 | [digital-oracle](https://github.com/komako-workshop/digital-oracle) | Pull Polymarket/Kalshi odds and 34 zero-API-key live macro, rates, credit, positioning, and GPU spot signals. |
+| [factlot](https://github.com/factlot/factlot/tree/main/plugins/factlot) | Size CRE loans and compute lease, CAM, ASC 842, 1031 and return figures through FactLot's free hosted or local MCP calculators. |
 | [file-itr](https://github.com/shivprime94/file-itr) | Follow a guided walkthrough of India's income-tax filing portal. |
+| [frugal](https://github.com/fainir/frugal/tree/main/skills/frugal) | Check free tiers, eligibility programs, promo codes and cheaper alternatives before a purchase, citing a source for each price. |
 | [furusato-nozei](https://github.com/tahodev/kurashi-skill/tree/main/furusato-nozei) | Estimate Japan's hometown-tax donation cap with stated assumptions and official sources. |
 | [ipo-offer-document-review](https://github.com/parinshahAIbuilder/ipo-offer-document-review) | Review Indian IPO offer documents (DRHP/RHP) against SEBI ICDR, LODR, Companies Act and Ind AS for disclosure gaps. |
 | [itr-wala](https://github.com/karanb192/itr-wala) | Prepare Indian income-tax returns using document extraction and Python calculations. |
@@ -438,6 +459,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [ai-interview-practice](https://github.com/DPWonder/ai-interview-practice/tree/main/skills/ai-interview-practice) | Practise an AI screening interview for a developer role in English or Spanish, with each answer checked and quoted back; ends with one Aethel link. |
 | [ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker/tree/main/plugins/ai-science-tracker/skills/ai-science-tracker) | Look up AI-enabled scientific discoveries, AI model releases and recent critical CVEs in the AI Science Tracker catalog, with source links. |
+| [ai-seo-agent](https://github.com/jeremy665/AI-SEO-Agent) | Audit a site's technical SEO and AI-answer visibility, and write or review articles; the plugin also adds the paid The SEO Agent MCP server. |
 | [ai-tell-detector](https://github.com/aragossa/ai-tell-detector/tree/main/en/ai-tell-detector) | Audit English or Russian drafts for generic writing patterns and suggest precise edits. |
 | [ajay-prakash-playbook](https://github.com/thatsheaps/ajay-prakash-playbook/tree/main/ajay-prakash-playbook) | Rewrite Slack and email updates into FYI, Approval, Decision, Action, CTL and Feedback items, using an unofficial digest of Ajay Prakash's writing. |
 | [ask-human-expert](https://github.com/Instant-Expert/skills/tree/main/skills/ask-human-expert) | Ask executives and domain experts a question for a written answer or short call through paid Instant Expert; free test mode. |
@@ -543,6 +565,7 @@ Browse these repositories when you want a related set of skills.
 | Collection | Focus |
 | --- | --- |
 | [academic-translation-toolkit](https://github.com/Koloyaaa/academic-translation-toolkit) | Translate foreign academic handouts into Chinese HTML, DOCX or PPTX in four editions, keeping formulas; term lookups send single terms to Wikidata. |
+| [Agent Primitives (ap)](https://github.com/xgbtxy/ap/tree/main/skills) | Tree-sitter AST symbol read/edit (incl. Solidity & Vyper), SQLite FTS5 log compression, headless CDP QA, and baton handoffs via pure-Rust CLI/MCP. |
 | [Agents Handbook](https://github.com/0xrome/agentshandbook) | Playbooks for jobs done with agents: starting prompt, steps, human checkpoints and known failures; asks before posting run reports to its site. |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
@@ -553,9 +576,11 @@ Browse these repositories when you want a related set of skills.
 | [Car Rental Business Skills](https://github.com/sergebulaev/car-rental-skills) | Price exotic and Turo cars and scan competitors with the free CarRentalList MCP server; draft agreements, inspections, listings, review replies. |
 | [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) | 22 Chinese-language skills for code review, READMEs, changelogs, API tests and skill translation, plus a list of 470+ skills, agents and plugins. |
 | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) | Local video editing: cut, caption, grade, mix and deliver reels, vlogs and podcasts with FFmpeg and Whisper. |
+| [CorpusIQ Skills](https://github.com/CorpusIQ/corpusiq-claude-skills) | Answer metric questions, investor decks and monthly reviews from Stripe, QuickBooks, Shopify, HubSpot and GA4 via CorpusIQ's hosted MCP; 30-day trial. |
 | [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
+| [Firmable GTM skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Account briefs, lookalike prospect lists, CRM hygiene and market sizing across 22 skills; needs a Firmable account, some lookups spend credits. |
 | [GABBE](https://github.com/andreibesleaga/GABBE) | Take a feature from spec to tested code through gated lifecycle phases, with human approval points. Skills are CC BY-SA 4.0. |
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
 | [iArt Motion Skills](https://github.com/iart-ai/motion-skills) | Make explainer, chart, infographic, lower-third, b-roll, Remotion and launch videos in code, plus motion timing and art-direction guides; 10 skills. |
@@ -637,6 +662,7 @@ Browse these repositories when you want a related set of skills.
 | [YYLO skills](https://github.com/yylo-dev/yylo-skills) | Manage tasks, artifacts, benchmarks, and durable work records through the YYLO CLI. |
 | [Zabbix AI Skills](https://github.com/initMAX/zabbix-ai-skills) | Zabbix status, incident history, host investigation, graphs, reports, capacity, and audits through the Zabbix MCP Server. |
 | [ZeroBounce skills](https://github.com/zerobounce/zerobounce-mcp/tree/main/skills) | Validate and clean email lists, find business emails, and run inbox placement and warmup through ZeroBounce's MCP server; spends paid account credits. |
+| [zh-skills](https://github.com/attnstack/zh-skills) | Fourteen Chinese-language developer writing skills: weekly reports, PR and commit messages, code review, SQL tuning, postmortems and official notices. |
 | [ziva-sh/godot-skills](https://github.com/ziva-sh/godot-skills) | Godot 4 skills: Godot 3 to 4 API pitfalls, TileMapLayer, Control layout, signals, scene organization, and checking GDScript with Godot's CLI. |
 
 <a id="how-to-install-skills"></a>
