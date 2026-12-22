@@ -306,6 +306,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [3d-logo](https://github.com/hasuwini77/3d-logo-skill/tree/main/skills/3d-logo) | Build a rotating 3D logo component with React Three Fiber. |
 | [admakeai-api](https://github.com/mesmerlord/admakeai-agent-skills/tree/main/skills/admakeai-api) | Make Meta ad images and UGC videos, pull competitors' Meta ads and draft Meta campaigns via AdMakeAI; needs an account, paid plan for video and Meta. |
+| [admuse](https://github.com/Tencent/Admuse) | Turn one product photo plus a one-line prompt into a high-performing video ad with Tencent's skill pack: 123 real outperforming samples, 119 consumer personas, 80+ effects, 6 caption styles; install via `npx skills add tencent/admuse`. |
 | [aigent-talking-head](https://github.com/wrg32786/aigent-talking-head/tree/main/skills/aigent-talking-head) | Turn a phone clip into a captioned 9:16 talking-head reel with word-timed captions, planned graphics and Reels exports. |
 | [ai-pet-short-video-director](https://github.com/Balance0014/ai-pet-short-video-director/tree/main/plugin/skills/ai-pet-short-video-director) | Plan an AI pet video shot by shot (story, animal blocking, camera) before spending generation credits. |
 | [algorithmic-art][algorithmic-art] | Create generative art with p5.js. |
