@@ -579,6 +579,7 @@ Browse these repositories when you want a related set of skills.
 | [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
+| [FeedMCP Skills](https://github.com/FeedMCP/skills) | Social listening, ad-library research and video transcripts across 21 social platforms via FeedMCP's hosted MCP; pay-per-call with $0.10 trial. |
 | [Firmable GTM skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Account briefs, lookalike prospect lists, CRM hygiene and market sizing across 22 skills; needs a Firmable account, some lookups spend credits. |
 | [GABBE](https://github.com/andreibesleaga/GABBE) | Take a feature from spec to tested code through gated lifecycle phases, with human approval points. Skills are CC BY-SA 4.0. |
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
