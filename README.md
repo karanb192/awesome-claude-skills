@@ -584,6 +584,7 @@ Browse these repositories when you want a related set of skills.
 | [Hermoso marketing skills](https://github.com/hermoso-ai/marketing-skills) | Ad hooks, UGC ad scripts, ad copy frameworks, ad-library research, competitor ad teardowns, campaign analysis, and platform specs. |
 | [iArt Motion Skills](https://github.com/iart-ai/motion-skills) | Make explainer, chart, infographic, lower-third, b-roll, Remotion and launch videos in code, plus motion timing and art-direction guides; 10 skills. |
 | [Language Learning Skills](https://github.com/liknenS/language-learning-skills) | Vocabulary with spaced repetition, pronunciation drills, role-play, lessons, study plans, and exam prep; optional Talkfirst connector. |
+| [Laravel Arabic skills](https://github.com/Omar-AAyman/laravel-arabic-skills) | Arabic Laravel apps: RTL Filament/Blade, Saudi and Egyptian IDs, phones and IBANs, Umm al-Qura Hijri dates, and Arabic-aware search. |
 | [Leadsets GTM skills](https://github.com/leadsets/leadsets-skills) | Build prospect lists, enrich and verify work emails, and research accounts via the Leadsets API; site scraping needs a paid add-on. |
 | [Learn Magic skills](https://github.com/learnmagic-ai/skills) | Eight beginner skills: plan checks (premortem, stress-test, canopy), project briefs, output checks, feedback lists, fact checks and page SEO. |
 | [lookbk-skills](https://github.com/lookbkdev/lookbk-skills) | Title videos, an 8-bit promo, a slide deck, OG images, a diagram, and landing pages, rendered locally. |
