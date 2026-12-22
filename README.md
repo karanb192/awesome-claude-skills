@@ -509,6 +509,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [research-tracker](https://github.com/zhanglr77/research-tracker) | Track agent research as a question tree, hypotheses, preregistered experiments and an error log in a local HTML dashboard; written in Chinese. |
 | [resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard) | Interviews candidates to lock a verified fact sheet before tailoring resumes to job descriptions. |
 | [resume-studio](https://github.com/Sidgit11/resume-studio) | Maintain a career evidence corpus and tailor resumes to job requirements without inventing claims. |
+| [resume-tribunal](https://github.com/mohiddin7/resume-tribunal/tree/main/skills/resume-tribunal) | Tailor a resume to a job description from your own facts only, then have an AI from a different company review it blind. |
 | [sales-framework](https://github.com/KudoMetrics-Techologies-Private-Limited/sales-framework/tree/main/skills/sales-framework) | Review sales copy, pitches, and objections against a published persuasion framework. |
 | [Say it plainly](https://github.com/adjustleads/provenskills-free-packs/tree/main/plain-writing/say-it-plainly) | Rewrite prose for a reader without changing its claims. Noncommercial license. |
 | [seo-translator](https://github.com/Skillproofdev/seo-translator) | Localize content with market-specific registers while preserving keywords, links, and structure. |
