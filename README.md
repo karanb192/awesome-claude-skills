@@ -603,6 +603,7 @@ Browse these repositories when you want a related set of skills.
 | [Sadaaaaa/asomap-claude-plugins](https://github.com/Sadaaaaa/asomap-claude-plugins) | App Store Optimization workflows on your keyword ranks, competitors and reviews through ASOMap's hosted MCP tools; needs an ASOMap account. |
 | [Sales Engineering Skills](https://github.com/jacobtop-tcg/sales-engineering-skills) | Presales deal work: Proof of Value plans, MEDDICC qualification, mutual action plans, pre-call plans and stage exit criteria. |
 | [SEO Skills](https://github.com/mirackacmazcom/seo-skills) | Answer SEO questions from the Google leak, patents, Search docs and Google staff statements, with citations; searches run on the seoskills.io API. |
+| [Seonix](https://github.com/seonix-ai/mcp/tree/main/plugins/seonix/skills) | Site audits, Search Console data, keywords and article publishing through Seonix's hosted MCP; needs a Seonix account, free plan available. |
 | [Superpowers](https://github.com/obra/superpowers) | Planning, testing, debugging, and development workflows. |
 | [adologyai/content-intelligence-plugin](https://github.com/adologyai/content-intelligence-plugin) | Competitive ad research, brand tracking, and audience analysis through Adology hosted MCP tools. |
 | [Affiliate Skills](https://github.com/Affitor/affiliate-skills) | Affiliate research, content, distribution, and analytics. |
