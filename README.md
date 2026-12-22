@@ -311,6 +311,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [algorithmic-art][algorithmic-art] | Create generative art with p5.js. |
 | [bria-ai](https://github.com/Bria-AI/bria-skill/tree/dev/skills/bria-ai) | Generate and edit images or remove backgrounds through the Bria API. |
 | [canvas-design][canvas-design] | Create visual designs as PNG and PDF files. |
+| [claude-motion-mcp](https://github.com/tengbot/claude-motion-mcp-starter) | Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP (`https://mcp.nene.video/mcp`), then export 4K/1080p MP4 or transparent VP9 Alpha WebM in browser with 0-credit local Quick Edit (free previews; paid cloud export optional). |
 | [cliptalk-motion-graphics](https://github.com/Cliptalk/claude-motion-graphics/tree/main/skills/cliptalk-motion-graphics) | Make code-built motion graphics in 64 styles taken from widely shared AI-made videos, as one HTML file checked frame by frame and rendered to MP4. |
 | [cliptude-plan](https://github.com/cliptude/cliptude/tree/main/mcp_server/skills/cliptude-plan) | Plan every shot of a YouTube documentary, then have Cliptude voice, source and render it. |
 | [codixel](https://github.com/mankidev/codixel) | Turn a reference image into animated pixel art sprites, and build pixel effects like fire and smoke in code. |
