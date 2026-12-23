@@ -216,6 +216,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [keyboard-shortcuts](https://github.com/nparashar150/claude-keyboard-shortcuts/tree/main/skills/keyboard-shortcuts) | Audit and implement web-app shortcuts, command palettes, and keyboard help. |
 | [legacy-modernizer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/legacy-modernizer) | Plan incremental migrations and refactor legacy systems with dependency maps and behavior checks. |
 | [light-cloud-deploy](https://github.com/light-cloud-com/skills/tree/main/skills/light-cloud-deploy) | Deploy a repo or local folder to Light Cloud, add a database, and read logs or roll back. |
+| [living-ui](https://github.com/astronordic/living-ui/tree/main/skills/living-ui) | Design or animate web UI from a subject-led concept, adapt motion from 11 component registries, and check the page in Chrome or Edge. |
 | [make-parts-now](https://github.com/makepartsnow/skills/tree/main/skills/make-parts-now) | Upload a CAD file to Make Parts Now (free account, US shipping) for 3D printing and CNC quotes, compare quantities, and get a checkout link. |
 | [mcp-builder][mcp-builder] | Build Model Context Protocol servers that connect tools and APIs to Claude. |
 | [microinteraction-polish](https://github.com/henriquegpb/microkit/tree/main/plugins/microkit/skills/microinteraction-polish) | Audit React UIs for missing interaction feedback and fix each gap with MicroKit's accessible shadcn components. |
