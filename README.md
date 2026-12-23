@@ -213,6 +213,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [game-build-team](https://github.com/Varalix-Digitech-Solutions/game-build-team-skill/tree/main/skills/game-build-team) | Build Godot game features with agent roles, headless tests, visual review, and resumable progress. |
 | [i18n-localization](https://github.com/PraiseTechzw/i18n-localization-skill) | Internationalize apps: ICU/CLDR plurals, Intl formatting, RTL-safe layouts, and pseudo-localization QA. |
 | [impresario](https://github.com/Shushant17711/impresario) | Invent a subject-specific concept and build an animated website from one sentence, then screenshot and revise it. |
+| [jarbird-cost-guard](https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/main/skills/jarbird-cost-guard) | Compare live OpenRouter vs. JarBird model spreads, top-up fees, context cliffs, prompt-cache break-even, and ZDR routing safety (read-only). |
 | [keyboard-shortcuts](https://github.com/nparashar150/claude-keyboard-shortcuts/tree/main/skills/keyboard-shortcuts) | Audit and implement web-app shortcuts, command palettes, and keyboard help. |
 | [legacy-modernizer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/legacy-modernizer) | Plan incremental migrations and refactor legacy systems with dependency maps and behavior checks. |
 | [light-cloud-deploy](https://github.com/light-cloud-com/skills/tree/main/skills/light-cloud-deploy) | Deploy a repo or local folder to Light Cloud, add a database, and read logs or roll back. |
