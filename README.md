@@ -129,6 +129,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [cooper-email](https://github.com/cooper-email/cooper-email/tree/main/skills/cooper-email) | Send, read, and search mail from the agent's own inbox, and wait for replies or verification codes, through Cooper Email MCP or HTTP. |
 | [delegate](https://github.com/aayushpokhrel1/delegation-pipeline/tree/master/skills/delegate) | Delegate a precisely specified coding task to a worker, then review its diff and tests. |
 | [dialog-tree](https://github.com/ikotelkin/claude-skills/tree/main/skills/dialog-tree) | Track conversation branches in an interactive dialogue tree. |
+| [email-crm-contact-scorer](https://github.com/neutral-Stage/gmail-mcp-server/tree/main/skills/email-crm-contact-scorer) | Deduplicate Gmail contacts offline, strip bots and teammates, score Tier 1-4 relationships, and export formula-safe CSV. |
+| [email-deliverability-gate](https://github.com/neutral-Stage/gmail-mcp-server/tree/main/skills/email-deliverability-gate) | Score cold-email and reply drafts 0-100 offline to block placeholders, spam triggers, deceptive prefixes, and bad addresses. |
 | [executing-plans][executing-plans] | Carry out an implementation plan with review checkpoints. |
 | [fabling](https://github.com/gncdev/fabling/tree/main/fabling) | Apply a work profile for proportionate investigation, visual checks, and task completion. |
 | [finishing-a-development-branch][finishing] | Decide how to integrate finished work and clean up the branch. |
@@ -256,6 +258,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [deep-security-audit](https://github.com/ravindrakele/claude-skills/tree/main/plugins/deep-security-audit/skills/deep-security-audit) | Map code attack surfaces and review candidate vulnerabilities with independent verification. |
 | [deep-security-check](https://github.com/give-jd/deep-security-check/tree/main/skills/deep-security-check) | Run local static code, dependency, and secret scans and report their evidence and coverage. |
 | [gedik](https://github.com/onur-kesim/gedik/tree/main/skills/gedik) | Audit authorized project surfaces and attach reproducible evidence to security findings. |
+| [gmail-privacy-shield](https://github.com/neutral-Stage/gmail-mcp-server/tree/main/skills/gmail-privacy-shield) | Screen Gmail metadata offline for phishing, prompt injections, and OTP/bank PII before reading bodies, plus MCP setup checks. |
 | [incident-reporting-navigator](https://github.com/Ansvar-Systems/incident-reporting-navigator-skill) | Map EU incident-notification questions to cited duties, authorities, and deadlines through Ansvar Gateway. |
 | [k8s-security-audit](https://github.com/k8s-security-pro/k8s-audit-skill/tree/main/skills/k8s-security-audit) | Audit a Kubernetes cluster, manifests or Helm charts read-only and get prioritized YAML fixes mapped to CIS, SOC 2 and ISO 27001. |
 | [kuron-security](https://github.com/shirokun20/kuron-security) | Scan a codebase or diff for vulnerabilities with taint-path evidence and a three-lens verifier panel, then write SARIF reports and patches. |
