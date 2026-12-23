@@ -648,6 +648,7 @@ Browse these repositories when you want a related set of skills.
 | [Shipwise](https://github.com/harmansidhudev/shipwise) | Plan and review webapp launches across validation, design, architecture, quality, security, and operations. |
 | [sjh9714/skill-receipts](https://github.com/sjh9714/skill-receipts) | Small code-scope and reproduction-first skills with published admission and rejection evidence. |
 | [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) | Code quality, design, marketing, and shipping. |
+| [Sultan Skills](https://github.com/ferhadsultan98/sultan-ai-skills) | Code review, security, UI, debugging, performance and migration skills that report findings with file:line evidence and a way to verify the fix. |
 | [superseo-skills](https://github.com/inhouseseo/superseo-skills) | SEO audits, content writing, and link building. |
 | [Systematic Review Skills](https://github.com/pinjun99/systematic-review-skills) | Health-intervention systematic reviews from protocol to PRISMA reporting, with human approval at five milestones. |
 | [Taskade skills](https://github.com/taskade/skills) | Plan, check and fix Taskade Genesis apps, AI agents and automations through the hosted Taskade MCP server; AI builds need a paid plan's credits. |
