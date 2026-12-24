@@ -615,6 +615,7 @@ Browse these repositories when you want a related set of skills.
 | [Bestax skills](https://github.com/allxsmith/bestax-skills) | Build React apps with Bestax on Bulma v1: forms, layouts, theming, icons, CSS size, and migration, plus a local MCP server. |
 | [ChatCrystal](https://github.com/ZengLiangYi/ChatCrystal/tree/main/skills) | Local memory recall and writeback for coding sessions. |
 | [Chisanan232/requirement-zero](https://github.com/Chisanan232/requirement-zero) | Review requirement necessity and audit whether existing code still earns its upkeep. |
+| [ChordSI](https://github.com/tuantqse90/chordsi) | Token safety checks, holders, charts, wallet PnL, market data, and unsigned swaps the user signs, via the Chord API; free tier, then paid per call. |
 | [claude-fable-5-skills](https://github.com/kpab/claude-fable-5-skills) | Effort calibration, scope control, and subagent orchestration. |
 | [claude-skills-founder](https://github.com/emotixco/claude-skills-founder) | Validate a startup idea, research competitor pricing with sources, scope an MVP, and draft a pitch deck. |
 | [Cogny Marketing Skills](https://github.com/cognyai/claude-code-marketing-skills) | Marketing audits and copywriting; live account integrations require a Cogny subscription. |
