@@ -477,6 +477,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) | Build email flows and segments, write copy, fix deliverability and run an ESP via MCP; seed tests go to you, audience sends wait for "send it". |
 | [fact-check-x-complete](https://github.com/ASI2030/Fact-Check-X/tree/main/skills/fact-check-x-complete) | Capture AI answers and citations, compare atomic claims, and preserve evidence during verification. |
 | [feynman-pdf](https://github.com/TadTheFisherman/feynman-it) | Create illustrated PDF explainers with plain-language analogies and rendered-page checks. |
+| [fore-promote](https://github.com/tatasun-vip/fore-claude-plugin/tree/main/plugins/fore-promote/skills/fore-promote) | Draft a bilingual affiliate post for a hand-drawn Chinese blessing seal, with a tracked link, commission disclosure and channel rules. |
 | [goethecoach](https://github.com/janosszaboaipm-design/goethecoach-claude-skill/tree/main/goethecoach) | Practise Goethe exam writing, reading, and speaking with rubric-based feedback. |
 | [grill](https://github.com/mtangoz/grill/tree/main/skills/grill) | Challenge a decision with an outside model and name tests that could settle the doubts. |
 | [grill-my-work](https://github.com/Minerva67/grill-my-work) | Interview you about your own work to surface decision logic and rejected options, then write retrospective notes. |
