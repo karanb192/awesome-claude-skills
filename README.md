@@ -151,6 +151,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [plan-to-agent-handoff](https://github.com/unio207/plan-to-agent-handoff/tree/main/skills/plan-to-agent-handoff) | Turn a planning chat into one paste-ready kickoff prompt for a fresh coding-agent session, with a requirements audit and a stop checkpoint. |
 | [ponder](https://github.com/Quinnod345/ponder/tree/main/skill/ponder) | Review every file or screen in repeated passes with the ponder CLI, grading every unit, until findings stop changing or the pass limit is reached. |
 | [pr-review](https://github.com/priyank766/OpenSource-SKILL) | Filter a pull request review down to actionable findings. |
+| [pr-video](https://github.com/viik2k/pr-video/tree/main/skills/pr-video) | Run a change's real commands and post the recording at the top of the pull request, with a check for secrets in terminal output. |
 | [product-decision-agent](https://github.com/atdy/maoxuan-product-agent/tree/main/product-decision-agent) | Review product priorities, growth problems, and delivery constraints in Chinese. |
 | [product-manager-skills](https://github.com/Digidai/product-manager-skills) | Critique PRDs, diagnose SaaS metrics, plan roadmaps, and run discovery; source license is CC BY-NC-SA 4.0. |
 | [punchcard](https://github.com/Maksim-Burtsev/punchcard/tree/master/skills/punchcard) | Review a code change for module boundaries, dependencies, data models, and error paths. |
