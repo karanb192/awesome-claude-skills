@@ -79,6 +79,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [pdp-audit](https://github.com/llizell/pdp-audit) | Audit ecommerce product pages with desktop/mobile evidence and prioritized UX findings. |
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
+| [readable-code](https://github.com/giftednko/claude-readable-code/tree/main/skills/readable-code) | Write code people can read: blank lines between steps, clear names, no stray files; a hook flags packed lines after each edit. |
 | [sim (interview-sim)](https://github.com/chrisjacksonn/interview-sim/tree/main/skills/sim) | Practice timed coding interviews with script-managed clocks and hidden-test grading. |
 | [still-signed-in](https://github.com/mandalarules/still-signed-in/tree/main/skills/still-signed-in) | Test whether Claude Code or Codex stay signed in after a restart, refresh, revoke, or early expiry, using the repo's local reference OAuth server. |
 | [takhrij](https://github.com/codercor/takhrij) | Check Quran verses, hadith quotes and citation numbers offline against bundled texts via Rust CLI or MCP; bundled translations are non-commercial. |
