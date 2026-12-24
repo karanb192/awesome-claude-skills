@@ -364,6 +364,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [vidmoat-editing](https://github.com/fredabila/vidmoat-skill) | Edit existing footage in the hosted Vidmoat video editor over MCP: pacing, captions, motion and sound; needs a Vidmoat account with credits. |
 | [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
+| [walkthrough-video](https://github.com/kstd123/walkthrough-video) | Record a web app from a URL and a task and render landscape and portrait demo videos (V2: Apple Silicon). |
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
 | [wavegrain](https://github.com/wavegrain/wavegrain-mcp/tree/main/skills/wavegrain) | Make, schedule and post TikTok slideshows and Instagram carousels for a brand through the Wavegrain MCP server; needs a paid Wavegrain plan. |
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Fetch transcripts, video search results, and playlists through the YouTube Transcript API. |
