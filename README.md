@@ -250,6 +250,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [16-eyes](https://github.com/kigiela/16-eyes/tree/main/skills/16-eyes) | Audit a repository or PR diff through saved investigation lenses and skeptical verification. |
 | [agent-speedup-estimator](https://github.com/hnewcity/agent-speedup-estimator/tree/main/skills/agent-speedup-estimator) | Read local Claude Code and Codex transcripts to split model time from tool time and estimate how much a faster computer would help. |
+| [ariane-triage](https://github.com/DONJELESEIN/recupero-ariane-skills/tree/main/skills/ariane-triage) | Triage crypto incident artifacts via read-only MCP: OFAC/EU/UKSL sanctions, phishing/ENS OSINT, and stablecoin freeze checks. |
 | [awesome-bug-bounty](https://github.com/YangTech-gh/Awesome-Bug-Bounty/tree/main/skills/awesome-bug-bounty) | Plan authorized bug-bounty research with scope checks, vulnerability guides, and report templates. |
 | [cra-vulnerability-obligations](https://github.com/Ansvar-Systems/cra-vulnerability-obligations-skill) | Screen CRA scope and vulnerability-reporting questions using cited provisions through Ansvar Gateway. |
 | [darkmoon-pentest](https://github.com/ASCIT31/darkmoon-mcp-server/tree/main/plugins/darkmoon/skills/darkmoon-pentest) | Run authorized AI pentests on a self-hosted, paid Darkmoon Pro instance over MCP, poll runs, and triage findings. |
