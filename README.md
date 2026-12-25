@@ -42,6 +42,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
 | [equalang](https://github.com/equalang/equalang-skill) | Translate files or transcribe recordings through Equalang using an API key and credits. |
+| [fileverity](https://github.com/Fileverity/fileverity-mcp/tree/main/skills/fileverity) | Check whether text, images, documents or voice recordings are AI-generated or altered via the Fileverity MCP server; needs an account and credits. |
 | [humanpen](https://github.com/humanpen/humanpen-skill) | Rewrite, translate, shorten, and restyle citations in files through paid HumanPen APIs. |
 | [kordoc](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) | Convert HWP, HWPX, and PDF files to Markdown, fill Korean form templates, and generate official HWPX documents from Markdown. |
 | [md-to-word](https://github.com/ls-open/md-to-word) | Convert Markdown to Word (.docx) in journal or thesis formats: three-line tables, right-aligned equation numbers, section page numbering. |
