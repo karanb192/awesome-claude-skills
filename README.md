@@ -566,6 +566,7 @@ Browse these repositories when you want a related set of skills.
 | [academic-translation-toolkit](https://github.com/Koloyaaa/academic-translation-toolkit) | Translate foreign academic handouts into Chinese HTML, DOCX or PPTX in four editions, keeping formulas; term lookups send single terms to Wikidata. |
 | [Agent Primitives (ap)](https://github.com/xgbtxy/ap/tree/main/skills) | Tree-sitter AST symbol read/edit (incl. Solidity & Vyper), SQLite FTS5 log compression, headless CDP QA, and baton handoffs via pure-Rust CLI/MCP. |
 | [Agents Handbook](https://github.com/0xrome/agentshandbook) | Playbooks for jobs done with agents: starting prompt, steps, human checkpoints and known failures; asks before posting run reports to its site. |
+| [AI Transformation Skills](https://github.com/with-native/ai-transformation-skills) | Map a department, rank its workflows, check readiness, set approval rules, and write a business case and 12-month AI roadmap. |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
 | [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills) | App Store and Google Play keyword research, ranks, competitor keywords, reviews and listing audits; data skills need a paid ASOScan API plan. |
