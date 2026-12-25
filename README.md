@@ -102,6 +102,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [debugging-wizard](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/debugging-wizard) | Reproduce failures, test hypotheses, identify root causes, and verify fixes. |
 | [genclass](https://github.com/genclass-dev/genclass-plugin/tree/main/skills/genclass) | Find web-app races with the GenClass MCP: reorder responses, replay the failing order, confirm the fix; its runtime sends telemetry by default. |
 | [solidping-monitoring](https://github.com/fclairamb/solidping-plugin/tree/main/skills/solidping-monitoring) | Find why an uptime check fails, read incidents, and add checks through the SolidPing MCP server. |
+| [routebark-doctor](https://github.com/Leo202403/routebark-doctor) | Probe DNS and anonymous HTTPS for fixed public sites and Claude/OpenAI endpoints. No installer, config writes, credential reads, or telemetry. |
 | [systematic-debugging][debugging] | Investigate a bug's cause before attempting a fix. |
 | [verification-before-completion][verification] | Run checks and inspect their output before calling work done. |
 
