@@ -556,6 +556,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [writing-skills][writing-skills] | Write and test skill instructions before distributing them. |
 
 [Back to categories ↑](#browse-skills)
+- **[visionboard-finance](https://github.com/BergerBerger/visionboard-finance-mcp)** - Query live US macro business-cycle scores, official BLS/BEA/FOMC release dates, S&P 500 11-sector rotation, WTI/Brent & 3-2-1 refinery crack spreads, 18,600+ Phase 2/3 ClinicalTrials.gov biotech catalysts, 100-point NCT protocol audits, options implied moves, and short-squeeze rankings.
 
 ## Skill Collections
 
