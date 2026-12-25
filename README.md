@@ -270,6 +270,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [security-audit](https://github.com/WST2002/claude-code-skills/tree/main/skills/security-audit) | Find exploitable vulnerabilities in any codebase with file:line evidence, an attack request, a fix and a confidence level. |
 | [security-reviewer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/security-reviewer) | Review code and infrastructure for security issues and produce prioritized remediation guidance. |
 | [unthrottled-route-check](https://github.com/edtrackai/ship-ready-skills/tree/main/skills/unthrottled-route-check) | Flag Next.js API routes that call OpenAI, Anthropic or Stripe Checkout with no rate limiter before abuse runs up the bill. |
+| [verifeed-skillguard](https://github.com/formtracklabs/verifeed-apify-integrations/tree/main/skills/verifeed-skillguard) | Scan a third-party agent skill or MCP server repo before install and get PASS, WARN or FAIL with file and line evidence. |
 | [wp-security-audit](https://github.com/mwstech/wp-security-audit-skill) | Audit WordPress configuration, plugin vulnerabilities, and indicators of compromise. |
 
 <a id="-documentation--automation"></a>
