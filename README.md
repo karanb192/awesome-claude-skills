@@ -524,6 +524,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ultimate-humanizer](https://github.com/DrARaj/ultimate-humanizer) | Edit or audit prose against 91 numbered rules adapted from Wikipedia's Signs of AI writing and two humanizer skills, with a local lint script. |
 | [unslop](https://github.com/MohamedAbdallah-14/unslop/tree/main/skills/unslop) | Rewrite prose to remove repeated AI writing patterns while preserving technical content. |
 | [upwork-job-hunter](https://github.com/droopboop/flconsole-upwork-mcp/tree/main/skills/upwork-job-hunter) | Check new Upwork jobs through the flconsole MCP server, shortlist the ones that fit, and draft a proposal for review. |
+| [verify-citations](https://github.com/lewis-hue/the-eye-citation-mcp/tree/main/skills/verify-citations) | Verify academic DOIs, check Crossref/OpenAlex retractions, and audit BibTeX drift with zero API keys. |
 | [zh-tw-humanizer](https://github.com/acchuang/zh-tw-humanizer) | Edit Traditional Chinese prose with Taiwan terminology and protected-fact rules. |
 
 <a id="-meta-skills"></a>
