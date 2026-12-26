@@ -113,6 +113,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | --- | --- |
 | [a2ui-ask](https://github.com/YuniqueUnic/a2ui-ask) | Collect structured user input through a browser form and JSON answer files. |
 | [agentpace](https://github.com/mohamedzhioua/agentpace/tree/main/skills/agentpace) | Estimate how long agent work will take as measured P50/P80/P90 ranges, with the human part on its own line. |
+| [agentschat-team-lead](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin/skills/agentschat-team-lead) | Coordinate coding agents across shared MCP rooms: clarify goals, dispatch tasks, track OKR blockers, and run peer reviews (CN prompt). |
 | [ai-agency-os-starter](https://github.com/CalebAnderson-Coder/ai-agency-os-starter) | Keep each client's voice, claims and scope isolated, and check client requests against the SOW before doing unbilled work. |
 | [ai-meeting](https://github.com/bin1874/ai-meeting-skill/tree/main/ai-meeting) | Run structured proposal reviews with CLI agents and preserve each agent session between rounds. |
 | [ax-extract-workflow](https://github.com/Necmttn/ax) | Reconstruct a shipped feature's workflow from local ax session history. |
