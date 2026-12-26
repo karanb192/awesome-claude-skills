@@ -351,6 +351,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [runapi-cli](https://github.com/runapi-ai/cli-skill/tree/main/skills/runapi-cli) | Generate media and run model jobs through the RunAPI CLI; requires configured billing and authentication. |
 | [ruxi-skill](https://github.com/swaylq/ruxi-skill) | Build a single-file visual novel from selected book scenes with source-linked choices. |
 | [screenbrowser](https://github.com/screenbrowser/skill/tree/main/skills/screenbrowser) | Produce narrated web-app tutorials through the Screen Browser MCP service. |
+| [seedance](https://github.com/sunsiyuan/seedance-skill/tree/master/seedance) | Generate Seedance 2.5 videos from text, frames or reference images through the HaryAI API; requires a paid HaryAI key. |
 | [seedance-25-prompting](https://github.com/gbeyrouti/seedance-prompting-claude-skill/tree/main/seedance-25-prompting) | Write and troubleshoot Seedance video prompts, reference roles, audio, and shot timing. |
 | [sfxmint](https://github.com/flreey/sfxmint-mcp/tree/master/skills/sfxmint) | Find CC0 sound effects by app or game event via the SFXMint API; downloads need a free key capped at 3 sounds a day, paid credits for more. |
 | [sketchbook-style](https://github.com/Keith-CY/sketchbook-style) | Draw any object as an industrial designer's sketchbook page in four ink looks with open image models on ComfyUI or locally; no API keys. |
