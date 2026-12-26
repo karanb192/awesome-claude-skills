@@ -322,6 +322,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ffmpeg-auto-assemble](https://github.com/xianyu110/ecommerce-video-skills/tree/main/skills/ffmpeg-auto-assemble) | Render a storyboard JSON into a 9:16 product video with ffmpeg: subtitles, transitions, ducked BGM, and voice-over via Microsoft's online edge-tts. |
 | [footage-desk](https://github.com/c0t0ber/agent-video-desk/tree/main/skills/footage-desk) | Mark take/skip on a clip's word-level transcript in a local browser page and let the agent turn the takes into a cut list. |
 | [globestudio](https://github.com/alevizio/globestudio/tree/main/skills/globestudio) | Make and embed dotted world maps and animated 3D globes with the free Globestudio app, with brand colors and data points joined by arcs. |
+| [gravewave-audio](https://github.com/Cruz1122/gravewave-audio/tree/main/skills/gravewave-audio) | Synthesize deterministic keyboard/typewriter foley, inspect spectrograms, compare WAVs, and repair audio offline. |
 | [harmonic-mixing](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing) | Look up tempo and musical key to plan playlists and DJ transitions. |
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
 | [how-to](https://github.com/mykhailus/how-to-skill/tree/main/skills/how-to) | Build a one-page interactive instruction: steps plus an ink drawing the reader operates by hand. |
