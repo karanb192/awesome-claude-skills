@@ -577,6 +577,7 @@ Browse these repositories when you want a related set of skills.
 | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) | Local video editing: cut, caption, grade, mix and deliver reels, vlogs and podcasts with FFmpeg and Whisper. |
 | [CorpusIQ Skills](https://github.com/CorpusIQ/corpusiq-claude-skills) | Answer metric questions, investor decks and monthly reviews from Stripe, QuickBooks, Shopify, HubSpot and GA4 via CorpusIQ's hosted MCP; 30-day trial. |
 | [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
+| [defi-agent-skills](https://github.com/adityawirawan002/defi-agent-skills) | Four zero-dependency skills to scan Polymarket whales and perp funding, run Solana rug checks, and quote 59-chain non-custodial swaps; no API keys. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
 | [Firmable GTM skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Account briefs, lookalike prospect lists, CRM hygiene and market sizing across 22 skills; needs a Firmable account, some lookups spend credits. |
