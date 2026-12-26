@@ -18,8 +18,7 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@v1
         with:
-          # 429 is GitHub rate-limiting the runner, not a dead link
-          args: --verbose --no-progress --accept '100..=103,200..=299,429' --max-concurrency 16 --max-retries 4 --retry-wait-time 5 '**/*.md'
+          args: --verbose --no-progress '**/*.md'
           fail: true
         env:
           GITHUB_TOKEN: ${{secrets.GITHUB_TOKEN}}
