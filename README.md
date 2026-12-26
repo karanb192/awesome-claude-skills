@@ -541,6 +541,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [harness-stocktake](https://github.com/shimo4228/harness-stocktake) | Audit your Claude Code harness (skills, rules, agents, hooks, CLAUDE.md, ADRs) for stale or contradictory content and change only what you approve. |
 | [prime-worker](https://github.com/alperiox/prime-worker) | Delegate multi-turn tasks to persistent local prime-agent worker sessions. |
 | [prompt-sensei](https://github.com/Bloomurian/prompt-sensei/tree/main/prompt-sensei) | Review a prompt before it runs, pause costly requests and offer a cheaper rewrite plus one habit to practice. |
+| [quantum-planning](https://github.com/Cruz1122/quantum-planning) | Plan with SDD/ODD, route TDD/EDD/verify tasks, and resume evidence-backed execution. |
 | [reap (skillreaper)](https://github.com/thousandflowers/skillreaper/tree/main/plugins/skillreaper/skills/reap) | Measure unused loaded context from local agent transcripts and review reversible cleanup. |
 | [sijiao-skill](https://github.com/swaylq/sijiao-skill) | Build a stateful learning tutor with researched lessons, exercises, and spaced review. |
 | [skill-creator][creator] | Create skills, evaluate them, and refine their descriptions. |
