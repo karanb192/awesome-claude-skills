@@ -363,6 +363,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ultrafast](https://github.com/ultrafastmov/ultrafast/tree/main/skills/ultrafast) | Write a video as a JSON document, check it, look at its frames, render on a Metal or Vulkan GPU and export MP4, or ProRes through ffmpeg. |
 | [vidmoat-editing](https://github.com/fredabila/vidmoat-skill) | Edit existing footage in the hosted Vidmoat video editor over MCP: pacing, captions, motion and sound; needs a Vidmoat account with credits. |
 | [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
+| [vowel-crypt](https://github.com/Cruz1122/vowel-crypt/tree/main/skills/vowel-crypt) | Generate deterministic speech-like mumbling in nine languages with dialect cadence and timing JSON. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
 | [wavegrain](https://github.com/wavegrain/wavegrain-mcp/tree/main/skills/wavegrain) | Make, schedule and post TikTok slideshows and Instagram carousels for a brand through the Wavegrain MCP server; needs a paid Wavegrain plan. |
