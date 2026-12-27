@@ -249,6 +249,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [16-eyes](https://github.com/kigiela/16-eyes/tree/main/skills/16-eyes) | Audit a repository or PR diff through saved investigation lenses and skeptical verification. |
+| [agent-audit-shield](https://github.com/chaladshop/agent-audit-shield/tree/main/skills/agent-audit-shield) | Audit Claude Code, Cursor, Codex, and MCP configs for leaked secrets and unsafe flags, redact payloads fail-closed, and export SARIF 2.1.0. |
 | [agent-speedup-estimator](https://github.com/hnewcity/agent-speedup-estimator/tree/main/skills/agent-speedup-estimator) | Read local Claude Code and Codex transcripts to split model time from tool time and estimate how much a faster computer would help. |
 | [awesome-bug-bounty](https://github.com/YangTech-gh/Awesome-Bug-Bounty/tree/main/skills/awesome-bug-bounty) | Plan authorized bug-bounty research with scope checks, vulnerability guides, and report templates. |
 | [cra-vulnerability-obligations](https://github.com/Ansvar-Systems/cra-vulnerability-obligations-skill) | Screen CRA scope and vulnerability-reporting questions using cited provisions through Ansvar Gateway. |
