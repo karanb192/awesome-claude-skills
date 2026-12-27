@@ -99,6 +99,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | Skill | Use it to |
 | --- | --- |
 | [agenttrace-session-audit](https://github.com/luoyuctl/agenttrace) | Inspect agent sessions for cost, tokens, failures, and latency. |
+| [breaking-changes-check](https://github.com/whereisdw/claude-code-breaking-changes/tree/main/skills/breaking-changes-check) | Check official Claude Code breaking changes, removals, and changed defaults since your installed version before upgrading. |
 | [debugging-wizard](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/debugging-wizard) | Reproduce failures, test hypotheses, identify root causes, and verify fixes. |
 | [genclass](https://github.com/genclass-dev/genclass-plugin/tree/main/skills/genclass) | Find web-app races with the GenClass MCP: reorder responses, replay the failing order, confirm the fix; its runtime sends telemetry by default. |
 | [solidping-monitoring](https://github.com/fclairamb/solidping-plugin/tree/main/skills/solidping-monitoring) | Find why an uptime check fails, read incidents, and add checks through the SolidPing MCP server. |
