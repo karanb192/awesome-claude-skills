@@ -281,8 +281,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html) | Answer a question as one self-contained HTML page with diagrams, tables and charts, drafted in Markdown and rendered by a bundled Node CLI. |
 | [brickwise](https://github.com/JCPetrelli/brickwise) | Explain a codebase or topic as an interactive 3D brick model in one HTML page. |
 | [code-documenter](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/code-documenter) | Write docstrings, API specifications, documentation portals, and developer guides. |
-| [devops-engineer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/devops-engineer) | Configure CI/CD, containers, infrastructure templates, deployment checks, and rollback plans. |
 | [context-library](https://github.com/ryukk15/context-library/tree/main/skills/context-library) | Turn documentation websites and PDFs into an offline Markdown library for an app's agent. |
+| [devops-engineer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/devops-engineer) | Configure CI/CD, containers, infrastructure templates, deployment checks, and rollback plans. |
 | [docs-to-book](https://github.com/EliaTolin/docs-to-book-skills/tree/main/docs-to-book) | Crawl technical documentation and compile an offline PDF book with Typst, optionally translated. |
 | [famulor-assistants-history](https://github.com/bekservice/Famulor-Skill/tree/main/claude-store/skills/famulor-assistants-history) | Read Famulor assistant settings and interaction history through its restricted MCP profile. |
 | [folio-wiki](https://github.com/evergreen-it-dev/folio/tree/main/skills/folio-wiki) | Search, read and carefully update a Folio team wiki (pages, data tables, whiteboards) through its MCP server. |
