@@ -358,6 +358,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [SocialClaw](https://github.com/ndesv21/socialclaw/tree/main/skill) | Schedule and publish social posts through SocialClaw; requires a configured workspace and active plan. |
 | [songguo-wechat-formatter](https://github.com/co-pine/songguo-skills/tree/main/skills/songguo-wechat-formatter) | Format Markdown into WeChat Official Account inline HTML with 14 themes, callouts and footnoted links, using the author's songguo npm CLI. |
 | [spritefx](https://github.com/HoangLong256/spritefx) | Generate pixel-art VFX sprite sheets (explosions, smoke, magic) from a JSON spec, audited against pixel-art rules. |
+| [storelight-screenshots](https://github.com/miskov-ruslan/app-store-screenshots-skill/tree/main/skills/storelight-screenshots) | Build App Store and Google Play screenshots and a listing from app screens via the StoreLight MCP server; needs an account, building spends credits. |
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [tabretake](https://github.com/gnawbit/tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from JSON steps or recordings. |
 | [ultrafast](https://github.com/ultrafastmov/ultrafast/tree/main/skills/ultrafast) | Write a video as a JSON document, check it, look at its frames, render on a Metal or Vulkan GPU and export MP4, or ProRes through ffmpeg. |
