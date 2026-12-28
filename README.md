@@ -488,6 +488,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [humanizer-ru](https://github.com/ilyautov/humanizer-ru) | Edit Russian prose for its audience while preserving facts, voice, and protected text. |
 | [humanizer-zh-tw](https://github.com/nagameTW/formosa-humanizer) | Remove AI writing patterns from Traditional Chinese text, replace mainland Chinese terms with Taiwan usage, and keep full-width punctuation. |
 | [humanizing-writing](https://github.com/AshwinSathian/humanize-writing-skill) | Edit prose for generic structure, filler, weak claims, and repeated writing patterns. |
+| [ieee-paper](https://github.com/allen1407/ieee-paper-generator/tree/main/skills/ieee-paper) | Turn a code repository into an IEEE-format paper in Word, PDF or LaTeX, with verified references and traced results. |
 | [internal-comms][internal-comms] | Draft updates, newsletters, and other internal communications. |
 | [jd-decoder](https://github.com/landedjobs/ai-job-hunt-os/tree/main/skills/jd-decoder) | Read a job posting for real requirements, salary signals, and ghost-listing risk before applying. |
 | [keenable-web](https://github.com/keenableai/keenable-claude-plugin/tree/main/plugins/keenable/skills/keenable-web) | Search the web and read pages as markdown with cited sources through Keenable's hosted MCP server; keyless but rate-limited. |
