@@ -210,6 +210,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [enterprise-architect](https://github.com/rafalr100/enterprise-architect-skill/tree/main/skills/enterprise-architect) | Plan target architectures, capability maps, decision records, and technology roadmaps. |
 | [erupt-admin](https://github.com/plinian/erupt-skill) | Scaffold a Java admin app with the erupt framework, H2, CRUD, and permission models. |
 | [figma-design-extract](https://github.com/jeltehomminga/figma-design-skills/tree/main/skills/figma-design-extract) | Extract Figma values into a design specification mapped to the project tokens. |
+| [fix-ai-slop](https://github.com/spectivfz/fix-ai-slop/tree/main/skills/fix-ai-slop) | Score frontend code out of 100 for AI-looking design habits with a local checker, then fix the copy, color, layout and states it flags. |
 | [game-build-team](https://github.com/Varalix-Digitech-Solutions/game-build-team-skill/tree/main/skills/game-build-team) | Build Godot game features with agent roles, headless tests, visual review, and resumable progress. |
 | [i18n-localization](https://github.com/PraiseTechzw/i18n-localization-skill) | Internationalize apps: ICU/CLDR plurals, Intl formatting, RTL-safe layouts, and pseudo-localization QA. |
 | [impresario](https://github.com/Shushant17711/impresario) | Invent a subject-specific concept and build an animated website from one sentence, then screenshot and revise it. |
