@@ -38,6 +38,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 | Skill | Use it to |
 | --- | --- |
+| [ats-resume-audit](https://github.com/poetsc/ats-resume-templates/tree/main/skills/ats-resume-audit) | Audit .docx/.pdf resumes for ATS traps and flag AI-invented metrics offline via zero-dep Python CLI. |
 | [claude-slides-skill](https://github.com/jdfiss/claude-slides-skill) | Plan a ghost deck with sourced numbers, then build an animated web deck and editable PPTX. Windows only; in Traditional Chinese. |
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
