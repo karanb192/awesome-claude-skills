@@ -224,6 +224,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [multi-stack-mcp](https://github.com/VovikP/multi-stack-mcp) | Generate hero, pricing, features, and CTA sections for Next.js, Flutter, WordPress, or Vue from shared tokens. |
 | [nopekit](https://github.com/neuman/nopekit/tree/main/skills/nopekit) | Turn physical design claims into checks that must prove they can fail, for CAD, 3D printing, structures, and thermal. |
 | [opc-atlas](https://github.com/AniChikage/opc-harness-skills/tree/main/skills/opc-atlas) | Build or adapt a static resource-directory website from the Atlas template, with search, category filters and bookmarks saved in the browser. |
+| [outprinted](https://github.com/outprinted/outprinted/tree/main/plugin/skills/outprinted) | Design parametric 3D-printable CAD parts in Python (build123d), check printability and physics locally, slice with OrcaSlicer, and send prints via MCP; open-source (AGPL-3.0), no account required. |
 | [overhaul](https://github.com/jupiutrera/overhaul/tree/main/skills/overhaul) | Audit every route of a web app in a real browser against a UI/UX rulebook, propose three art directions as working HTML, then restyle and re-audit. |
 | [pit-stop](https://github.com/Finn763/pit-stop) | Find a small repository maintenance fix, support it with evidence, and review the patch. |
 | [postgres-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/postgres-pro) | Analyze PostgreSQL queries, replication, JSONB, extensions, and database maintenance. |
