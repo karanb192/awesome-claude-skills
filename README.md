@@ -420,6 +420,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [website-traffic-lookup](https://github.com/vaneform/vaneform-mcp/tree/main/skills/website-traffic-lookup) | Look up third-party estimates of a site's monthly visits, traffic sources and top countries, or compare domains, via Vaneform's API (free key). |
 | [weread-trial-card-list](https://github.com/C-s-salute/weread-trial-card-list) | Scrape WeRead category and rank pages into a deduplicated list of trial-card readable books, exported as HTML and Excel. |
 | [youtube-full](https://github.com/ZeroPointRepo/youtube-skills/tree/main/skills/youtube-full) | Fetch YouTube transcripts, search results, channel data, and playlists through TranscriptAPI; requires an API key. |
+| [**milearc-flight-miles**](https://github.com/victorjones2027/flight-miles-geodesic/tree/main/skills/milearc-flight-miles) | Compute WGS-84 Vincenty flight distances, block time, aircraft range, and EU261/UK261 distance tiers via free REST API, MCP, or JS/Go libraries. |
 
 <a id="-finance--tax"></a>
 
