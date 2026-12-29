@@ -159,6 +159,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [requesting-code-review][requesting-review] | Request a review before work proceeds or merges. |
 | [roomtalk-setup](https://github.com/mvkozyrev-star/claude-messenger/tree/main/plugin/roomtalk) | Publish a private team-chat artifact in your Claude account; calls open on the author's hosted page and buttons can use your Gmail and Calendar. |
 | [Satori](https://github.com/MetcalfSolutions/Satori) | Guide reflective conversations about emotions, relationships, and purpose, with professional-care boundaries. |
+| [scrutifai-team](https://github.com/scrutifai/scrutifai/tree/main/integrations/claude-code-plugin/skills/scrutifai-team) | Split a job between a lead agent and workers, each on its own Linux desktop, while you watch every screen live. |
 | [session-handoff](https://github.com/alapha888/session-handoff-kit) | Toolkit for coding agents providing a SKILL.md protocol, context-hygiene checklist, and handoff-note template for structured session transitions. |
 | [shipreel](https://github.com/theBstar/shipreel/tree/main/plugins/shipreel/skills/shipreel) | Render a narrated PR walkthrough with diagrams, code panels, and optional app recordings. |
 | [simple-man](https://github.com/Maksim-Burtsev/simple-man/tree/master/skills/simple-man) | Shorten agent replies while preserving findings, fixes, checks, and required facts. |
@@ -295,6 +296,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [project-planning-journaling](https://github.com/mh-mansouri/Project-Planning-Journaling/tree/main/project-planning-journaling) | Scope a project and maintain a resumable journal of decisions, progress, and open work. |
 | [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) | Scan Terraform, CDK, or CloudFormation for RDS PostgreSQL 11 to 14 and estimate Extended Support surcharges. |
 | [readme-atlas](https://github.com/chromoany/readme-atlas) | Write, rewrite, review, and translate project READMEs from repository evidence, dropping claims the repository cannot support. |
+| [scrutifai-computers](https://github.com/scrutifai/scrutifai/tree/main/integrations/claude-code-plugin/skills/scrutifai-computers) | Do a job on a separate Linux desktop with a browser, LibreOffice and Python instead of on your own machine. |
 | [swarmvault](https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault) | Maintain a local Markdown knowledge vault with graph navigation, search, review, and optional model-backed synthesis. |
 | [trace-my-code](https://github.com/kgohil/trace-my-code/tree/main/skills/trace-my-code) | Maintain domain flows, architecture notes, and reuse patterns with code-drift checks. |
 
