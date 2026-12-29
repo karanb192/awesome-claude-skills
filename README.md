@@ -158,6 +158,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [receiving-code-review][receiving-review] | Evaluate review feedback and work through requested changes. |
 | [requesting-code-review][requesting-review] | Request a review before work proceeds or merges. |
 | [roomtalk-setup](https://github.com/mvkozyrev-star/claude-messenger/tree/main/plugin/roomtalk) | Publish a private team-chat artifact in your Claude account; calls open on the author's hosted page and buttons can use your Gmail and Calendar. |
+| [sardine-mode](https://github.com/matthewsardeng/sardine-stack/tree/main/skills/sardine-mode) | Enforce vertical-slice TDD, formal code comments, real-artifact verification, and stop-gates across coding agents. |
 | [Satori](https://github.com/MetcalfSolutions/Satori) | Guide reflective conversations about emotions, relationships, and purpose, with professional-care boundaries. |
 | [session-handoff](https://github.com/alapha888/session-handoff-kit) | Toolkit for coding agents providing a SKILL.md protocol, context-hygiene checklist, and handoff-note template for structured session transitions. |
 | [shipreel](https://github.com/theBstar/shipreel/tree/main/plugins/shipreel/skills/shipreel) | Render a narrated PR walkthrough with diagrams, code panels, and optional app recordings. |
