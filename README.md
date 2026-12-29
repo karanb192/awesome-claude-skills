@@ -284,6 +284,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [devops-engineer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/devops-engineer) | Configure CI/CD, containers, infrastructure templates, deployment checks, and rollback plans. |
 | [docs-to-book](https://github.com/EliaTolin/docs-to-book-skills/tree/main/docs-to-book) | Crawl technical documentation and compile an offline PDF book with Typst, optionally translated. |
 | [famulor-assistants-history](https://github.com/bekservice/Famulor-Skill/tree/main/claude-store/skills/famulor-assistants-history) | Read Famulor assistant settings and interaction history through its restricted MCP profile. |
+| [fanruan-v11](https://github.com/sidleo/fanruan-v11) | Operate a FineReport V11 server via frcli11: inspect reports and datasets, export PDF/Excel, edit CPT templates, and manage schedules and RPC. |
 | [folio-wiki](https://github.com/evergreen-it-dev/folio/tree/main/skills/folio-wiki) | Search, read and carefully update a Folio team wiki (pages, data tables, whiteboards) through its MCP server. |
 | [githubcard](https://github.com/ghcardhq/skills/tree/main/plugins/githubcard/skills/githubcard) | Publish GitHub profile and repo card images on GitHubCard's hosted service with the ghcard CLI and embed them in READMEs; needs an API key. |
 | [handhold](https://github.com/bharv410/handhold/tree/main/skills/handhold) | Do browser or desktop setup tasks with computer-control tools, handing the user one step at a time for 2FA, password or payment blockers. |
