@@ -228,6 +228,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [pit-stop](https://github.com/Finn763/pit-stop) | Find a small repository maintenance fix, support it with evidence, and review the patch. |
 | [postgres-pro](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/postgres-pro) | Analyze PostgreSQL queries, replication, JSONB, extensions, and database maintenance. |
 | [prodready](https://github.com/human-stuff/prodready/tree/main/skills/prodready) | Take an app from localhost to production with a clean-room Docker check, migration checks, a tested deploy manual, and live checks. |
+| [quiet-craft-ui](https://github.com/Silvren/quiet-craft-ui) | Design borderless minimalist UIs with calibrated dual themes, floating morphing sidebars, 28 anti-AI redlines, and 4-viewport visual QA. |
 | [regulex-plus](https://github.com/PipeDream941/regulex-plus) | Render JavaScript regular expressions as SVG, PNG, or Mermaid diagrams through a CLI. |
 | [scrollytelling-brand-site](https://github.com/abdelrhman2007/scrollytelling-brand-site/tree/main/skills/scrollytelling-brand-site) | Build scroll-told company websites with WebGL print-on-scroll 3D, performance budgets, responsive QA, and an optional CMS. |
 | [sdd](https://github.com/fpapleux/sdd-skill/tree/main/skill/sdd) | Specify changes, record operator approvals, implement test-first with evidence, and maintain living specifications. |
