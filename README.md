@@ -271,6 +271,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [security-reviewer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/security-reviewer) | Review code and infrastructure for security issues and produce prioritized remediation guidance. |
 | [unthrottled-route-check](https://github.com/edtrackai/ship-ready-skills/tree/main/skills/unthrottled-route-check) | Flag Next.js API routes that call OpenAI, Anthropic or Stripe Checkout with no rate limiter before abuse runs up the bill. |
 | [wp-security-audit](https://github.com/mwstech/wp-security-audit-skill) | Audit WordPress configuration, plugin vulnerabilities, and indicators of compromise. |
+| [llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer) | Zero-token deterministic repair for truncated or malformed LLM JSON tool calls (TypeScript & Python, Apache-2.0). |
+| [zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard) | Zero-dependency local secret/PII scanner & redactor (`batchin-guard`) plus RFC-0002 hedged TTFT stream racing (Apache-2.0). |
 
 <a id="-documentation--automation"></a>
 
