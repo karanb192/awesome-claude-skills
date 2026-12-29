@@ -652,6 +652,7 @@ Browse these repositories when you want a related set of skills.
 | [Systematic Review Skills](https://github.com/pinjun99/systematic-review-skills) | Health-intervention systematic reviews from protocol to PRISMA reporting, with human approval at five milestones. |
 | [Taskade skills](https://github.com/taskade/skills) | Plan, check and fix Taskade Genesis apps, AI agents and automations through the hosted Taskade MCP server; AI builds need a paid plan's credits. |
 | [taste-engineering](https://github.com/frde4c/taste-engineering) | Record your defaults, put irreversible actions behind checks, agree on a goal brief, keep a failure ledger, and test which instructions to delete. |
+| [thinkwithblack 365 marketing skills](https://github.com/backtrue/thinkwithblack-skill) | 365 marketing skills in Traditional Chinese and English: ad budgets, discount and margin math, SEO/AEO, copywriting, CRM and email for small shops. |
 | [Vibe Coding Rules skills](https://github.com/getvibekits/vibe-coding-rules/tree/main/skills) | Explain errors, add a page, commit, review changes, apply design rules, guard database changes, and run an SEO check. |
 | [VibeFounder](https://github.com/useCallback/vibefounder-skills) | Customer discovery, pricing, sales, fundraising, hiring, and US company setup for startup founders. |
 | [Wondel.ai Skills](https://github.com/wondelai/skills) | Apply product, UX, marketing, and software frameworks from published books and style guides. |
