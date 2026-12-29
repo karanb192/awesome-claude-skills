@@ -262,6 +262,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [priorart](https://github.com/KhomDev/priorart/tree/main/skills/priorart) | Check a smart-contract audit finding against saved prior audits, known issues and bounty scope with the priorart CLI or MCP, quoting evidence. |
 | [realism-gate](https://github.com/KhomDev/realism-gate/tree/main/skills/realism-gate) | Check whether a Foundry smart-contract exploit PoC supports the claims in its audit finding, using the realism-gate CLI. |
 | [regulatory-threat-model](https://github.com/Ansvar-Systems/regulatory-threat-model-skill) | Build evidence-cited threat models and selected EU obligation screens through Ansvar Gateway. |
+| [remmap-agent-config-audit](https://github.com/remmapai/remmap/tree/main/skills/remmap-agent-config-audit) | Audit MCP server configs, agent skills, and instruction files for security issues and review proposed fixes. |
 | [safetycard](https://github.com/safetycard/safetycard/tree/main/skills/safetycard) | Safety-check MCP servers and AI agents against the OWASP agentic Top 10, and get the safest setup to run them. |
 | [scan-before-install](https://github.com/spellwarden-ai/agent-plugin/tree/main/plugins/spellwarden/skills/scan-before-install) | Scan a skill, plugin or MCP server with the open-source Spellwarden scanner before installing it. |
 | [seatbelt](https://github.com/HYDERMAA/seatbelt/tree/main/skills/seatbelt) | Check an AI-built app for exposed keys and open database rules before launch, with plain-English fixes for non-developers. |
