@@ -346,6 +346,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [puzzlegenio](https://github.com/fruitwyatt/puzzlegenio-claude-skill) | Choose a puzzle type and build prefilled links to PuzzleGenio browser tools for creating printable puzzles. |
 | [reels-setup](https://github.com/VishiATChoudhary/reels/tree/main/skills/reels-setup) | Install and verify a Remotion studio that builds 9:16 story reels cut to a song's drop. |
 | [reference-to-video-prompts](https://github.com/refvid/awesome-reference-to-video-prompts/tree/main/skills/reference-to-video-prompts) | Write multi-shot Kling, Seedance, Wan or Vidu prompts that keep the same person, pet or product from reference photos. |
+| [retina](https://github.com/ohernandezdev/retina/tree/main/skills/retina) | Inspect and QA video with FFmpeg-compatible commands: contact sheets, scene scans, and native-resolution crops; needs the Retina CLI. |
 | [roundimals](https://github.com/rofldark/roundimals/tree/main/roundimals) | Draw flat, rounded animal mascots as SVG for quiz hosts, game guides and chat avatars, in ten poses and natural or fantasy colors (never gray). |
 | [rubato](https://github.com/andreolf/rubato/tree/main/skills/rubato) | Vary a video's speed by content with ffmpeg: faster through dull stretches and pauses, slower for key parts. |
 | [runapi-cli](https://github.com/runapi-ai/cli-skill/tree/main/skills/runapi-cli) | Generate media and run model jobs through the RunAPI CLI; requires configured billing and authentication. |
