@@ -117,6 +117,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [ai-meeting](https://github.com/bin1874/ai-meeting-skill/tree/main/ai-meeting) | Run structured proposal reviews with CLI agents and preserve each agent session between rounds. |
 | [ax-extract-workflow](https://github.com/Necmttn/ax) | Reconstruct a shipped feature's workflow from local ax session history. |
 | [backlog-triage](https://github.com/MaxKarasha/pm-kit-ua/tree/main/skills/backlog-triage) | Triage a backlog in Ukrainian: merge duplicates with reporter counts, log why items are parked or declined, read ClickUp/Jira/GitLab exports. |
+| [b2b-sdr-agent-template](https://github.com/iPythoning/b2b-sdr-agent-template) | Run a 10-stage B2B outbound sales pipeline across email, WhatsApp, and Telegram with structured memory and 14 pipeline checks. |
 | [beautyos](https://github.com/ai-beauty-bot/beauty-os-skill/tree/main/skills/beautyos) | Run a beauty salon in the hosted BeautyOS CRM (account needed): services, staff, clients, online booking and an AI receptionist, changes confirmed. |
 | [before-you-build](https://github.com/bin1874/before-you-build-skill) | Check demand, distribution, scope, and failure risks before building a product or feature. |
 | [boss](https://github.com/mefayed/boss-skill/tree/main/skills/boss) | Route coding tasks to Haiku, Sonnet, or Opus subagents by difficulty, review every diff, and report back in a few lines. |
