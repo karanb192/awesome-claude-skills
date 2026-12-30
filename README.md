@@ -186,6 +186,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [agentic-ux-atlas](https://github.com/himanshuvedgupta-debug/agentic-ux-atlas) | Pick and review UX patterns for AI agent screens: approvals, autonomy, citations, memory, cost and errors, from 233 patterns. |
 | [anti-ai-slop-ui](https://github.com/CarGod/ai-ui-design-skills/tree/main/skills/anti-ai-slop-ui) | Enforce 14 concrete layout, concentric radius, typography, and surface rules to avoid generic AI-looking UI. |
 | [anti-slop-design](https://github.com/wwewtech/anti-slop-design/tree/main/skills/anti-slop-design) | Review and refine UI typography, color tokens, interactions, and accessibility. |
+| [anti-slop-ui](https://github.com/rayeeene/anti-slop-ui) | Audit and rebuild web UI with local Playwright + axe-core hard gates (honesty, a11y, contrast, 320px reflow, runtime, content) across 4 modes. |
 | [anti-ui-slop](https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop) | Define product-specific UI decisions, cover required states, and review rendered interfaces. |
 | [api-designer](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/api-designer) | Design REST and GraphQL contracts with resource models, OpenAPI specifications, and validation. |
 | [architecture-diagrams](https://github.com/manaf-dev/architect-diagrams/tree/main/skills/architecture-diagrams) | Draw architecture diagrams with real AWS, Azure, GCP, Kubernetes and Fabric icons as draw.io plus SVG/PNG. |
