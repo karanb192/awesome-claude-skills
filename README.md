@@ -573,6 +573,7 @@ Browse these repositories when you want a related set of skills.
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
 | [Business Agent Skills](https://github.com/incredible-one/business-agent-skills) | 50 MIT-licensed business workflows for inbox, finance, sales, ops, HR, and founders with human approval gates. |
 | [Car Rental Business Skills](https://github.com/sergebulaev/car-rental-skills) | Price exotic and Turo cars and scan competitors with the free CarRentalList MCP server; draft agreements, inspections, listings, review replies. |
+| [ChargebackDesk](https://github.com/dheerajitbhu/chargebackdesk-plugin) | Inspect Stripe chargebacks, gather evidence from your own records, and review responses via remote MCP; responses send from the website. |
 | [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) | 22 Chinese-language skills for code review, READMEs, changelogs, API tests and skill translation, plus a list of 470+ skills, agents and plugins. |
 | [claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) | Local video editing: cut, caption, grade, mix and deliver reels, vlogs and podcasts with FFmpeg and Whisper. |
 | [CorpusIQ Skills](https://github.com/CorpusIQ/corpusiq-claude-skills) | Answer metric questions, investor decks and monthly reviews from Stripe, QuickBooks, Shopify, HubSpot and GA4 via CorpusIQ's hosted MCP; 30-day trial. |
