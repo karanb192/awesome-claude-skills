@@ -295,6 +295,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [project-planning-journaling](https://github.com/mh-mansouri/Project-Planning-Journaling/tree/main/project-planning-journaling) | Scope a project and maintain a resumable journal of decisions, progress, and open work. |
 | [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) | Scan Terraform, CDK, or CloudFormation for RDS PostgreSQL 11 to 14 and estimate Extended Support surcharges. |
 | [readme-atlas](https://github.com/chromoany/readme-atlas) | Write, rewrite, review, and translate project READMEs from repository evidence, dropping claims the repository cannot support. |
+| [repoquest](https://github.com/metraflaxtech-png/repoquest/tree/main/skills/repoquest) | Turn a local repository into a playable, offline pixel-art map of its files and imports. |
 | [swarmvault](https://github.com/swarmclawai/swarmvault/tree/main/skills/swarmvault) | Maintain a local Markdown knowledge vault with graph navigation, search, review, and optional model-backed synthesis. |
 | [trace-my-code](https://github.com/kgohil/trace-my-code/tree/main/skills/trace-my-code) | Maintain domain flows, architecture notes, and reuse patterns with code-drift checks. |
 
