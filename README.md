@@ -559,6 +559,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 
 ## Skill Collections
 
+- **[blackice-skills](https://github.com/MoonlightClarity/blackice-skills)** - 156 portable reasoning, verification, root-cause debugging, research, and first-principles (`fp-*`) Agent Skills exported from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`, Apache-2.0) with full version provenance (`PROVENANCE.json`).
 Browse these repositories when you want a related set of skills.
 
 | Collection | Focus |
