@@ -324,6 +324,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [globestudio](https://github.com/alevizio/globestudio/tree/main/skills/globestudio) | Make and embed dotted world maps and animated 3D globes with the free Globestudio app, with brand colors and data points joined by arcs. |
 | [harmonic-mixing](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/harmonic-mixing) | Look up tempo and musical key to plan playlists and DJ transitions. |
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
+| [home-tour-video](https://github.com/ritu-dadhwal4/home-tour-video) | Turn room photos into a 3D animated home tour video in four styles; no floor plan needed. |
 | [how-to](https://github.com/mykhailus/how-to-skill/tree/main/skills/how-to) | Build a one-page interactive instruction: steps plus an ink drawing the reader operates by hand. |
 | [i2v-models](https://github.com/i2v-ai/i2v-skills/tree/main/i2v-models) | Generate images and videos through the paid i2v.ai API, with a USD quote before each task; needs an i2v.ai API key or MCP sign-in. |
 | [identify-song](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/identify-song) | Identify a track from a link or audio file through Song Finder. |
