@@ -69,6 +69,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [clean-code](https://github.com/jonax1337/clean-code-skill/tree/main/skills/clean-code) | Keep agent diffs in scope and tested, applying Clean Code where it fits and the codebase's conventions where they differ. |
 | [clousd](https://github.com/Clousd-Android/clousd-sdk/tree/main/skills/clousd) | Test Android apps on cloud phones: run plain-language tasks or drive the screen step by step. |
 | [design-fidelity-verify](https://github.com/jeltehomminga/figma-design-skills/tree/main/skills/design-fidelity-verify) | Compare measured values in a running app with a Figma design specification. |
+| [did-it-lie](https://github.com/romiluz13/did-it-lie/tree/main/skills/did-it-lie) | Check the success claims in your Claude Code logs against the commands that were really run. |
+| [did-it-lie](https://github.com/romiluz13/did-it-lie/tree/main/skills/did-it-lie) | Check the success claims in your Claude Code logs against the commands that were really run. |
 | [figma-design-compare](https://github.com/WST2002/claude-code-skills/tree/main/skills/figma-design-compare) | Check a built web or mobile screen against its Figma frame and get each mismatch with Figma value, built value, file:line and fix. |
 | [fresh-review](https://github.com/roman-s8o/workflow-pack-free/tree/main/.claude/skills/fresh-review) | Review code or a plan against acceptance criteria with an agent that has not seen the conversation, then label each finding. |
 | [ironloop](https://github.com/edouard-claude/ironloop/tree/main/skills/engineering/ironloop) | Plan Rust work through specifications, tests, simulation, and authorized security checks. |
