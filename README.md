@@ -568,6 +568,7 @@ Browse these repositories when you want a related set of skills.
 | [Agents Handbook](https://github.com/0xrome/agentshandbook) | Playbooks for jobs done with agents: starting prompt, steps, human checkpoints and known failures; asks before posting run reports to its site. |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
 | [Arabic Creator Kit skills](https://github.com/moathalherani/arabic-creator-kit/tree/main/skills) | Arabic reel scripts, hooks, keyword captions, carousels, X threads, YouTube titles, comment replies, and brand pitches. |
+| [AskPull](https://github.com/askpull/askpull-plugin) | Collect answers from Doubao, DeepSeek, ChatGPT and more, then report brand mentions and citations via AskPull; needs an account, paid per use. |
 | [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills) | App Store and Google Play keyword research, ranks, competitor keywords, reviews and listing audits; data skills need a paid ASOScan API plan. |
 | [Attritect AI kit](https://github.com/khaledkamara/attritect-ai-kit) | Build .NET 10 CRUD apps on Attritect: pages, lookups, rules, security, multi-tenancy, and Arabic/English translations. |
 | [Awesome Agent Skills](https://github.com/khasky/awesome-agent-skills) | Code review, read-only security and performance audits, test writing, debugging, design docs, and git history work. |
