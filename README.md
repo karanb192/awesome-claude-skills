@@ -361,6 +361,8 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [table-sheet](https://github.com/netmobster/unstuck-games/tree/main/plugins/table-sheet) | Turn a D&D Beyond character sheet into a play guide and pre-session checklist. |
 | [tabretake](https://github.com/gnawbit/tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from JSON steps or recordings. |
 | [ultrafast](https://github.com/ultrafastmov/ultrafast/tree/main/skills/ultrafast) | Write a video as a JSON document, check it, look at its frames, render on a Metal or Vulkan GPU and export MP4, or ProRes through ffmpeg. |
+| [unshade](https://github.com/romiluz13/unshade/tree/main/skills/unshade) | Measure how a WebGL or WebGPU page draws an effect, then rebuild the effect with new content. |
+| [unshade](https://github.com/romiluz13/unshade/tree/main/skills/unshade) | Measure how a WebGL or WebGPU page draws an effect, then rebuild the effect with new content. |
 | [vidmoat-editing](https://github.com/fredabila/vidmoat-skill) | Edit existing footage in the hosted Vidmoat video editor over MCP: pacing, captions, motion and sound; needs a Vidmoat account with credits. |
 | [viral-hooks](https://github.com/kumard3/viral-hooks-skill) | Write short-video hooks from 358 measured hooks in 16 niches, with proof and source links. |
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
