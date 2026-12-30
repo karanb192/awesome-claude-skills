@@ -326,6 +326,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [hitpost](https://github.com/Lihaila/hitpost-skill/tree/main/skills/hitpost) | Write three X posts or threads per idea, length-checked the way X counts, with share links. |
 | [how-to](https://github.com/mykhailus/how-to-skill/tree/main/skills/how-to) | Build a one-page interactive instruction: steps plus an ink drawing the reader operates by hand. |
 | [i2v-models](https://github.com/i2v-ai/i2v-skills/tree/main/i2v-models) | Generate images and videos through the paid i2v.ai API, with a USD quote before each task; needs an i2v.ai API key or MCP sign-in. |
+| [idea-grasp](https://github.com/ideagrasp/idea-grasp-marketplace/tree/main/plugins/idea-grasp/skills/idea-grasp) | Generate AI videos, 2K–8K images, voiceovers, music, and 3D GLB assets through the Idea Grasp MCP server; needs an account with credits. |
 | [identify-song](https://github.com/songfinder-dev/songfinder-skills/tree/main/skills/identify-song) | Identify a track from a link or audio file through Song Finder. |
 | [keyword-icons](https://github.com/ruthless-coder-ai/keyword-icons) | Create several simple SVG icon concepts and inspect transparent PNG renders at small sizes. |
 | [kugu-screenshots](https://github.com/kugu-ai/kugu-cli/tree/main/skills/kugu-screenshots) | Generate 1320x2868 iPhone App Store screenshots from an App Store URL or three captures through Kugu's paid service ($0.97 per image). |
