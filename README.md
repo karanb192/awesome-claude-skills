@@ -654,6 +654,7 @@ Browse these repositories when you want a related set of skills.
 | [taste-engineering](https://github.com/frde4c/taste-engineering) | Record your defaults, put irreversible actions behind checks, agree on a goal brief, keep a failure ledger, and test which instructions to delete. |
 | [Vibe Coding Rules skills](https://github.com/getvibekits/vibe-coding-rules/tree/main/skills) | Explain errors, add a page, commit, review changes, apply design rules, guard database changes, and run an SEO check. |
 | [VibeFounder](https://github.com/useCallback/vibefounder-skills) | Customer discovery, pricing, sales, fundraising, hiring, and US company setup for startup founders. |
+| [Vibesmena Skills](https://github.com/skarndb/vibesmena-skills) | Five MIT-licensed skills for pair kickoff (240-char partner intros), MVP scoping, AGENTS.md, rage-loop debugging, and clean handoffs. |
 | [Wondel.ai Skills](https://github.com/wondelai/skills) | Apply product, UX, marketing, and software frameworks from published books and style guides. |
 | [writing-with-agents](https://github.com/Jeffallan/writing-with-agents) | Draft, structure, edit, and review prose with the Madman, Architect, Carpenter, Judge method; includes SEO, rubric, and research intake skills. |
 | [Yazhi skills](https://github.com/yazhi-lem/yazhi-skills) | 144 skills for a Tamil-first, self-hosted stack: engineering pipeline, Tamil language, security review, design, and ops workflows. |
@@ -663,7 +664,6 @@ Browse these repositories when you want a related set of skills.
 | [ZeroBounce skills](https://github.com/zerobounce/zerobounce-mcp/tree/main/skills) | Validate and clean email lists, find business emails, and run inbox placement and warmup through ZeroBounce's MCP server; spends paid account credits. |
 | [zh-skills](https://github.com/attnstack/zh-skills) | Fourteen Chinese-language developer writing skills: weekly reports, PR and commit messages, code review, SQL tuning, postmortems and official notices. |
 | [ziva-sh/godot-skills](https://github.com/ziva-sh/godot-skills) | Godot 4 skills: Godot 3 to 4 API pitfalls, TileMapLayer, Control layout, signals, scene organization, and checking GDScript with Godot's CLI. |
-| [Vibesmena Skills](https://github.com/skarndb/vibesmena-skills) | Five MIT-licensed skills for pair kickoff (240-char partner intros), MVP scoping, AGENTS.md, rage-loop debugging, and clean handoffs. |
 
 <a id="how-to-install-skills"></a>
 
