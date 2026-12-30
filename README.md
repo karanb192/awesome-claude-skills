@@ -366,6 +366,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [vox-director](https://github.com/Alisa0808/vox-director) | Plan and assemble narrated collage videos through paid Atlas Cloud APIs and local ffmpeg. |
 | [watch-igaming](https://github.com/igamingsychov/watch-igaming) | Review a video link or local screen recording with transcript and scene-change frames, then build a QA table, UX audit or meeting minutes. |
 | [wavegrain](https://github.com/wavegrain/wavegrain-mcp/tree/main/skills/wavegrain) | Make, schedule and post TikTok slideshows and Instagram carousels for a brand through the Wavegrain MCP server; needs a paid Wavegrain plan. |
+| [youtube-clipper](https://github.com/ritu-dadhwal4/youtube-clipper-skill/tree/main/youtube-clipper) | Cut a long YouTube video or podcast into captioned vertical clips with a local preview page. |
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Fetch transcripts, video search results, and playlists through the YouTube Transcript API. |
 | [youtube-transcripts](https://github.com/haljishi/vidwords-mcp/tree/main/skills/youtube-transcripts) | Search and cite YouTube transcripts for one video or a whole channel via the VidWords MCP server; needs a VidWords account, paid plan for channels. |
 
