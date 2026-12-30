@@ -64,6 +64,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [agent-qa-authoring](https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-authoring) | Author and validate agent-qa tests and IDs; source license restricts competing use. |
 | [ai-website-audit](https://github.com/philippkant/kant-dev-skills/tree/main/skills/ai-website-audit) | Run four free kant.dev checks on a public URL (AI visibility, AI crawler access, JavaScript rendering, agent readiness) and report the fixes. |
 | [align](https://github.com/ggrigo/align/tree/main/skills/align) | Collect structured feedback on generated claims in an HTML form and archive corrections for later review. |
+| [artex-pr-review-lite](https://github.com/aerfan/artex-pr-review-lite) | Review one GitHub pull request for bugs, security issues, and missing tests. |
 | [benchmark-yylo](https://github.com/yylo-dev/yylo-skills/tree/main/skills/benchmark-yylo) | Prepare reusable cases, compare models/harnesses and independently evaluate retained outputs. |
 | [checkup](https://github.com/agentvitals/checkup/tree/main/checkup) | Run hosted probes and retrieve server-scored results; full mode uploads approved conversation logs. |
 | [clean-code](https://github.com/jonax1337/clean-code-skill/tree/main/skills/clean-code) | Keep agent diffs in scope and tested, applying Clean Code where it fits and the codebase's conventions where they differ. |
