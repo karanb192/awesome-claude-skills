@@ -391,6 +391,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [checkin-analyzer-lite](https://github.com/Temperbyte/temperbyte-skills./tree/main/skills/checkin-analyzer-lite) | Review a coaching client's weekly check-in with trend math, a hold or adjust call, and red flags. |
 | [claude-ecom](https://github.com/takechanman1228/claude-ecom) | Review ecommerce order CSVs for revenue, retention, and margin patterns. |
 | [claude-persona](https://github.com/takechanman1228/claude-persona/tree/main/skills/persona) | Simulate persona panels and concept interviews, then summarize themes and comparisons for exploratory research. |
+| [company-hiring-signals](https://github.com/danhper/company-hiring-signals/tree/main/skills/company-hiring-signals) | Match up to 500 company domains locally to reviewed Greenhouse, Lever and Ashby careers pages and flag unknown domains. |
 | [computefirst](https://github.com/321zz321/computefirst-skill/tree/main/skills/computefirst) | Run exact checks and conversions (IBAN, dates, CSV, units, statistics) by sending inputs to ComputeFirst's free, no-key hosted MCP or API. |
 | [converly](https://github.com/converlyio/converly-agent) | Configure Converly conversion flows and inspect test events and delivered conversions. |
 | [databuddy-mcp](https://github.com/databuddy-analytics/skills/tree/main/skills/databuddy-mcp) | Query and manage Databuddy analytics, funnels, goals, flags, errors, Web Vitals and replays through its MCP server; needs a Databuddy account. |
