@@ -165,6 +165,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [slop-post](https://github.com/useslop/claude-plugins/tree/main/plugins/slop/skills/slop-post) | Create a private Slop draft from a session with a receipt of model, tools, and commits. |
 | [swarm-coordinator](https://github.com/JwP-O7O/swarm-coordinator-oss) | Coordinate parallel subagents on a file-locked JSONL message board with #seq citations, @mentions, channels, and stall detection. |
 | [syndesy](https://github.com/jwexler10/syndesy-skill/tree/main/skills/syndesy) | Choose between competing approaches using shared criteria, decisive evidence, tradeoffs, and explicit reversal conditions. |
+| [t3-quota](https://github.com/lxwxy62-design/t3code-quota-panel/tree/main/skills/t3-quota) | Query multi-agent quotas (Claude Code, Codex, Copilot, OpenCode Go) and 26 org/relay API balances as sanitized JSON via a local CLI. |
 | [taube-dispatch](https://github.com/lorenzh/taube/tree/main/plugins/taube/skills/taube-dispatch) | Dispatch, follow up on, and collect jobs in other coding-agent harnesses over ACP or a CLI through the Taube CLI. |
 | [tlgr](https://github.com/tlgrcli/tlgr/tree/main/plugin/skills/tlgr) | Read, search, and manage a personal Telegram account through a JSON CLI. |
 | [unpaid-intern](https://github.com/kevinmmiddleton/unpaid-intern/tree/main/skills/unpaid-intern) | Turn meeting transcripts, docs, and tickets into a morning briefing, meeting prep, and follow-ups in plain files you own. |
