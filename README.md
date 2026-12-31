@@ -447,11 +447,11 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [start-a-business](https://github.com/bragoatski/foundit-business-fees/tree/main/skills/start-a-business) | Look up US state formation and annual fees, due dates and official links for LLCs, corporations and nonprofits; suggests services via affiliate links. |
 | [stipend](https://github.com/stipend-sh/stipend) | Manage a self-custodied USDC wallet and x402 payments with configurable spending policies. |
 | [stock-analysis](https://github.com/AlenSarangSatheesh/Indian-Stocks-Fundamental-Analysis-SKILL/tree/main/stock-analysis) | Analyze listed companies using primary filings, sector comparisons, and accounting-quality checks. |
+| [thsfund](https://github.com/Hithink-Tech-Org/ThsFund-Skill) | Query China OTC mutual fund holdings, inspect holding-period redemption-fee tiers, and execute human-confirmed subscriptions, redemptions, or cancellations via the official Tonghuashun iFund CLI. In Chinese. |
 | [value-investor-skill](https://github.com/AhaSignals/value-investor-skill) | Test per-share valuation scenarios, review source cutoffs, and preserve research revisions when evidence changes. |
 | [verify-polish-company](https://github.com/bartosz-kuc/skanfirmy-mcp/tree/main/skill) | Look up Polish company registrations, VAT status, bank accounts, and EU VAT numbers. |
 
 <a id="️-writing--research"></a>
-
 ### Writing & Research
 
 | Skill | Use it to |
