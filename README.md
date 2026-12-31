@@ -433,6 +433,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [cambio-uruguay](https://github.com/eduair94/cambio-uruguay/tree/main/skills/cambio-uruguay) | Find the best Uruguayan casa de cambio for dollars, convert currencies, and check rents, used-car prices and fuel via cambio-uruguay.com's free API. |
 | [creditable](https://github.com/FlicLabs/creditable-mcp/tree/main/skills/creditable) | Find pre-seed and seed pitch routes, then validate or submit a founder-approved application to Creditable's equity-taking program via its MCP. |
 | [factlot](https://github.com/factlot/factlot/tree/main/plugins/factlot) | Size CRE loans and compute lease, CAM, ASC 842, 1031 and return figures through FactLot's free hosted or local MCP calculators. |
+| [factuur-check](https://github.com/jitsedevriend-alt/claude-skills-nl/tree/main/factuur-check) | Check a Dutch invoice against the legal invoice requirements, VAT, the KOR small-business scheme and the totals before sending; in Dutch. |
 | [file-itr](https://github.com/shivprime94/file-itr) | Follow a guided walkthrough of India's income-tax filing portal. |
 | [frugal](https://github.com/fainir/frugal/tree/main/skills/frugal) | Check free tiers, eligibility programs, promo codes and cheaper alternatives before a purchase, citing a source for each price. |
 | [furusato-nozei](https://github.com/tahodev/kurashi-skill/tree/main/furusato-nozei) | Estimate Japan's hometown-tax donation cap with stated assumptions and official sources. |
