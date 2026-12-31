@@ -578,6 +578,7 @@ Browse these repositories when you want a related set of skills.
 | [CorpusIQ Skills](https://github.com/CorpusIQ/corpusiq-claude-skills) | Answer metric questions, investor decks and monthly reviews from Stripe, QuickBooks, Shopify, HubSpot and GA4 via CorpusIQ's hosted MCP; 30-day trial. |
 | [Croftweaver](https://github.com/karero/croftweaver) | Build, test and launch an Astro website on Cloudflare, then check its SEO and, with your own AI API keys, whether AI answers name it. |
 | [dspv/skills](https://github.com/dspv/skills) | Plan checks, code review, loop detection, session cost, token use, worktrees, handoff, resume, and memory. |
+| [electrical-skills](https://github.com/hsinbsj/electrical-skills) | 10 electrical skills: 15-brand VFD fault codes, servo alarms, motor control, cable sizing, maintenance; numeric criteria cite GB/IEC standards or flag experience. |
 | [Event Sponsorship Skills](https://github.com/rdoyle99/event-sponsorship-skills) | Find sponsors for an event, price packages, draft a prospectus, vet a trade show and budget a booth on live ConferenceDB data. |
 | [Firmable GTM skills](https://github.com/Firmable/firmable-mcp-gtm-skills) | Account briefs, lookalike prospect lists, CRM hygiene and market sizing across 22 skills; needs a Firmable account, some lookups spend credits. |
 | [GABBE](https://github.com/andreibesleaga/GABBE) | Take a feature from spec to tested code through gated lifecycle phases, with human approval points. Skills are CC BY-SA 4.0. |
