@@ -41,6 +41,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [claude-slides-skill](https://github.com/jdfiss/claude-slides-skill) | Plan a ghost deck with sourced numbers, then build an animated web deck and editable PPTX. Windows only; in Traditional Chinese. |
 | [cue-omni-reader](https://github.com/sensedeal/cue-skills/tree/main/cue-omni-reader) | Parse documents and web sources into text through the Cue Omni Reader MCP service. |
 | [docx][docx] | Create and edit Word documents with tracked changes and comments. |
+| [easy-seal](https://github.com/youyinian288/easy-seal-opensource/tree/main/skills/easy-seal) | Create electronic seals, company chops, rubber stamps, and 1:1 mm laser-engraving DXF files via remote/stdio MCP, or stamp PDFs locally without server uploads. |
 | [equalang](https://github.com/equalang/equalang-skill) | Translate files or transcribe recordings through Equalang using an API key and credits. |
 | [humanpen](https://github.com/humanpen/humanpen-skill) | Rewrite, translate, shorten, and restyle citations in files through paid HumanPen APIs. |
 | [kordoc](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) | Convert HWP, HWPX, and PDF files to Markdown, fill Korean form templates, and generate official HWPX documents from Markdown. |
