@@ -78,6 +78,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [never-again](https://github.com/malaysherasia-ai/claude-never-again/tree/main/skills/never-again) | Capture repaired bugs as enforceable hooks or brief lessons for future sessions. |
 | [pdp-audit](https://github.com/llizell/pdp-audit) | Audit ecommerce product pages with desktop/mobile evidence and prioritized UX findings. |
 | [playwright-expert](https://github.com/jeffallan/claude-skills/tree/main/plugin/skills/playwright-expert) | Write and debug Playwright browser tests with fixtures, page objects, visual checks, and CI integration. |
+| [playwright-smoke-screenshots](https://github.com/simwai/playwright-smoke-skill) | Smoke-test every route of a web app at phone and desktop sizes and inspect the screenshots. |
 | [prove-it-ran](https://github.com/agentkitco/agentkit-dev-skills/tree/main/skills/prove-it-ran) | Show evidence that tests and builds actually ran and covered the change before calling work done. |
 | [sim (interview-sim)](https://github.com/chrisjacksonn/interview-sim/tree/main/skills/sim) | Practice timed coding interviews with script-managed clocks and hidden-test grading. |
 | [still-signed-in](https://github.com/mandalarules/still-signed-in/tree/main/skills/still-signed-in) | Test whether Claude Code or Codex stay signed in after a restart, refresh, revoke, or early expiry, using the repo's local reference OAuth server. |
@@ -596,6 +597,7 @@ Browse these repositories when you want a related set of skills.
 | [Personify Video Skills](https://github.com/personify-gg/personify-video-skills) | Plan short-form video from a brand's site: 5-hook UGC matrices, creator scripts, HTML/CSS overlays, reel QA; optional paid Personify rendering. |
 | [Plugin Stack](https://github.com/theopenapps/plugin-stack) | Submission checks, listing copy, discoverability audits, widget critique and competitor tracking for AI plugins on OpenApps data; Pro adds history. |
 | [pm-os](https://github.com/avinashgaurav/pm-os/tree/main/plugin) | PRDs, user stories, OKRs, prioritization, funnel reads, competitor profiles, launch checklists and exec updates; prompts label assumed figures. |
+| [Reddit Research Skills](https://github.com/simwai/reddit-research-skills) | Mine Reddit threads for gold nuggets, user pains and prospects, and draft rule-checked outreach replies with human approval. |
 | [roamseo](https://github.com/roamseo/roamseo-plugins) | 13 SEO skills: keyword research, site audits, Google rank tracking and link prospects through RoamSEO's hosted MCP; needs an account and paid credits. |
 | [rstack](https://github.com/robfold/rstack) | Claude Code workflow skills for specs, debugging with a failing test, PR proof and decisions, plus Korean writing skills. |
 | [Rush skills](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud/skills) | Hand tasks to agents in Rush's hosted cloud for PRs, reviews, reports or files; needs a Rush account and, after a free trial, your own model account. |
