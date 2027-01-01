@@ -665,7 +665,7 @@ Browse these repositories when you want a related set of skills.
 | [ziva-sh/godot-skills](https://github.com/ziva-sh/godot-skills) | Godot 4 skills: Godot 3 to 4 API pitfalls, TileMapLayer, Control layout, signals, scene organization, and checking GDScript with Godot's CLI. |
 
 <a id="how-to-install-skills"></a>
-
+| [flagos-ai/skills](https://github.com/flagos-ai/skills) | Multi-chip AI inference and GPU kernel skills for model migration, Triton optimization, verification, and benchmarking. |
 ## Quick Start
 
 Install Anthropic's document skills in Claude Code from your terminal.
