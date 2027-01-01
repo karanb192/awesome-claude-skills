@@ -564,6 +564,7 @@ Browse these repositories when you want a related set of skills.
 | Collection | Focus |
 | --- | --- |
 | [academic-translation-toolkit](https://github.com/Koloyaaa/academic-translation-toolkit) | Translate foreign academic handouts into Chinese HTML, DOCX or PPTX in four editions, keeping formulas; term lookups send single terms to Wikidata. |
+| [ADHD Wise skills](https://github.com/mostafa-drz/adhd-wise-skills) | Shrink an avoided task to a 5-minute first step, decode a worrying message, and turn a brain dump into at most three things for today. |
 | [Agent Primitives (ap)](https://github.com/xgbtxy/ap/tree/main/skills) | Tree-sitter AST symbol read/edit (incl. Solidity & Vyper), SQLite FTS5 log compression, headless CDP QA, and baton handoffs via pure-Rust CLI/MCP. |
 | [Agents Handbook](https://github.com/0xrome/agentshandbook) | Playbooks for jobs done with agents: starting prompt, steps, human checkpoints and known failures; asks before posting run reports to its site. |
 | [Anthropic skills](https://github.com/anthropics/skills) | Document processing, design, development, and skill examples. |
