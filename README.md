@@ -313,6 +313,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [canvas-design][canvas-design] | Create visual designs as PNG and PDF files. |
 | [cliptalk-motion-graphics](https://github.com/Cliptalk/claude-motion-graphics/tree/main/skills/cliptalk-motion-graphics) | Make code-built motion graphics in 64 styles taken from widely shared AI-made videos, as one HTML file checked frame by frame and rendered to MP4. |
 | [cliptude-plan](https://github.com/cliptude/cliptude/tree/main/mcp_server/skills/cliptude-plan) | Plan every shot of a YouTube documentary, then have Cliptude voice, source and render it. |
+| [clone-this-edit](https://github.com/harshmanwani/superframes-skills/tree/main/skills/clone-this-edit) | Cut your footage to the rhythm, zooms and caption placement of a video you like; needs the free Superframes desktop app. |
 | [codixel](https://github.com/mankidev/codixel) | Turn a reference image into animated pixel art sprites, and build pixel effects like fire and smoke in code. |
 | [collage-design](https://github.com/polgarp/collage-design) | Compose collage artwork from licensed or supplied imagery and keep an attribution ledger. |
 | [comment-to-dm-cta](https://github.com/commentkeyword/agent-toolkit/tree/main/skills/comment-to-dm-cta) | Plan the "comment KEYWORD" CTA of an Instagram Reel and create its auto-DM in CommentKeyword, which requires an account and API token. |
