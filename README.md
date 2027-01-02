@@ -344,6 +344,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [pro-motion](https://github.com/jack-reson8/pro-motion/tree/main/plugins/pro-motion/skills/pro-motion) | Audio-first motion-graphics launch, brand and TVC films rendered to MP4 in code, cut to a planned music track. |
 | [publishport](https://github.com/karuha-m/publishport-skill/tree/main/skills/publishport) | Publish and cross-post through connected accounts in the user's PublishPort browser app. |
 | [puzzlegenio](https://github.com/fruitwyatt/puzzlegenio-claude-skill) | Choose a puzzle type and build prefilled links to PuzzleGenio browser tools for creating printable puzzles. |
+| [rage-click](https://github.com/ayushnawghane/rage-click/tree/main/skills/rage-click) | Turn any website URL or local HTML file into a playable offline arcade game where you are the mouse cursor and the page is the level. |
 | [reels-setup](https://github.com/VishiATChoudhary/reels/tree/main/skills/reels-setup) | Install and verify a Remotion studio that builds 9:16 story reels cut to a song's drop. |
 | [reference-to-video-prompts](https://github.com/refvid/awesome-reference-to-video-prompts/tree/main/skills/reference-to-video-prompts) | Write multi-shot Kling, Seedance, Wan or Vidu prompts that keep the same person, pet or product from reference photos. |
 | [roundimals](https://github.com/rofldark/roundimals/tree/main/roundimals) | Draw flat, rounded animal mascots as SVG for quiz hosts, game guides and chat avatars, in ten poses and natural or fantasy colors (never gray). |
