@@ -469,6 +469,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [brand-guidelines][brand-guidelines] | Apply Anthropic's brand colors and typography to artifacts. |
 | [business-name-fit](https://github.com/Elham-Farajnejad/business-name-fit) | Assess a business name across cultures, languages, and target markets. |
 | [buyer-eval-skill](https://github.com/salespeak-ai/buyer-eval-skill) | Evaluate B2B software vendors by checking claims, contradictions, unanswered questions, and purchase requirements. |
+| [career-centre](https://github.com/HopLittleBunny/career-centre/tree/main/plugins/claude-career-centre/skills/career-centre) | Compare a job ad with CV evidence, flag gaps and rehearse one interview answer with feedback. |
 | [caveman-marketing](https://github.com/lodar/caveman-marketing) | Simplify ads, landing pages and signup screens with one picture, at most 15 words and one button. |
 | [check-blindspot](https://github.com/AlexanderCato/check-blindspot) | Check a belief against the evidence: argue both sides, name the fact that would settle it, and flag overconfidence. |
 | [claim-source-checker](https://github.com/sensai-academy/sensai-free-skills/tree/main/.claude/skills/claim-source-checker) | Check draft claims against supplied excerpts and report each claim's verdict, supporting quote and evidence gaps. |
