@@ -788,6 +788,7 @@ Some entries now live inside other skills or use a different name.
 
 - [Claude Code skill guide][skill-guide]
 - [Agent Skills specification](https://agentskills.io/specification)
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to extract DESIGN.md specs, Tailwind v4 tokens, typography, and color palettes from any live page for Claude Code.
 - [How Anthropic designed Skills][skills-deep-dive]
 - [Skills announcement](https://www.anthropic.com/news/skills)
 - [Simon Willison on Claude Skills][simon-skills]
